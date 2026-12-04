@@ -1694,6 +1694,11 @@ In addition to the shares of Class A common stock sold in the initial public off
 Goldman Sachs & Co. LLC and Morgan Stanley acted as lead book-running managers for the offering. J.P. Morgan, Citigroup, Barclays, Wells Fargo Securities, BofA Securities, Deutsche Bank Securities, RBC Capital Markets, and UBS Investment Bank acted as book-running managers for the offering. BMO Capital Markets, BNP Paribas, Credit Agricole CIB, Jefferies, Mizuho, MUFG, and TD Securities acted as additional book-running managers for the offering. BTIG, Cantor, Capital One Securities, Macquarie Capital, and Societe Generale acted as co-managers for the offering.
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",GLOBAL,全球（企业信号）,企业,Anthropic,企业博客,en,,Anthropic-News,company_html,,ok,b4bb77711324093a6f4e89fa0589e146e326bd2db49c67ad3ff3adf028138b76,"{""blog"": ""https://www.anthropic.com/news""}",2026-11-21 16:26:42,2026-11-21 16:33:16,corporate_blog,tech,Anthropic,其他
+d1dd4556f864a3a93f58ab73d642bb5c613b00790094e70ab662ebab057687f6,Joint statement on transition to post-quantum cryptography,https://www.anthropic.com/news/joint-statement-post-quantum-cryptography,Joint statement on transition to post-quantum cryptography,"A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle
+:
+We strongly support the
+guidance issued
+by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",GLOBAL,全球（企业信号）,企业,Anthropic,企业博客,en,,Anthropic-News,company_html,,ok,bf846cb4aa9e641f035e71cb554aa79d243171492febc1773805202a1995aae7,"{""blog"": ""https://www.anthropic.com/news""}",2026-12-04 10:10:51,2026-12-04 10:12:43,corporate_blog,tech,Anthropic,其他
 6ffe38c78c0d6b0ec7e2e91411dae0f33432561325b64632d359cc0f6d75f82f,CellGemma: Predicting cell responses to help accelerate cancer research,https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/,,"CellGemma: Predicting cell responses to help accelerate cancer research
 Dec 01, 2026
 |
@@ -7662,7 +7667,7 @@ Your information will be used in accordance with
 Google's privacy policy.
 You may opt out at any time.
 Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-05-17,GoogleDeepMind-Blog,company_rss,,ok,066723629240134aaa7e16f488b6682af1a7cd46ec685f8808fcb743a4e70cd9,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-10-18 16:19:35,corporate_blog,tech,Google DeepMind,其他
-206a0b2f145683e608430406242c08fcc0d66e23a610015a40ed07caad0beaeb,Introducing Google Antigravity 2.0,https://deepmind.google/blog/introducing-google-antigravity-2-0/,,,GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-05-17,GoogleDeepMind-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ca79535ca8f188d6140dce039803840fed98d5b4cc2f17906f0bcc01f1b20643,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-12-03 06:51:44,corporate_blog,tech,Google DeepMind,其他
+206a0b2f145683e608430406242c08fcc0d66e23a610015a40ed07caad0beaeb,Introducing Google Antigravity 2.0,https://deepmind.google/blog/introducing-google-antigravity-2-0/,,,GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-05-17,GoogleDeepMind-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ca79535ca8f188d6140dce039803840fed98d5b4cc2f17906f0bcc01f1b20643,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-12-04 10:12:07,corporate_blog,tech,Google DeepMind,其他
 ca73139c5d1d1d5de6b74ef5a5586ad344af1abce62fb619d8f6efcd1d94bb99,Gemini for Science: AI experiments and tools for a new era of discovery,https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery/,A collection of science tools and experiments to expand the scale and precision of scientific exploration.,"Gemini for Science: AI experiments and tools for a new era of discovery
 x.com
 Facebook
@@ -11654,6 +11659,74 @@ Introducing Gemini 3
 Gemini 3, our most intelligent model, combines all of Gemini’s capabilities together so you can bring any idea to life.
 See more
 Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2025-11-18,GoogleDeepMind-Blog,company_rss,,ok,98aca3f12c6c3c3007d0f72805d72642df808ca12d30822f0a2bcf1fff8480d3,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-10-18 16:19:35,corporate_blog,tech,Google DeepMind,其他
+086fbb3a20187a513db1839aec63dd1252abf297430fbaf877c822b1e4a088dd,"New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/,"Messenger Kids is moving from a standalone app to an experience within Messenger, giving parents more control and insight. The post New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls appeared first on Meta Newsroom .","Since 2017, Messenger Kids has helped millions of families stay connected. We
+developed Messenger Kids
+with input from thousands of parents and dozens of experts in child development, online safety and children’s media and technology. It has grown into a service that’s loved and trusted by families around the world. Kids use it to chat with grandparents, send photos to cousins and keep in touch with friends, all with parents in control.
+Today, we’re announcing updates to Messenger Kids to give parents even more visibility and control over their children’s experience. Following months of consultation with parents and youth wellbeing experts, we’re moving Messenger Kids from a standalone app to an experience within the Messenger app. Parents will be able to see more of what their kids are sharing, and supervise all their children’s Meta accounts from Family Center — whether those are Teen Accounts or Messenger Kids profiles.
+Messenger Kids Profiles in Messenger Will Have the Same Built-In Protections They’ve Always Had
+Parent-led.
+Parents have to set up Messenger Kids profiles for their children.
+Parents approve contacts.
+By default, kids can only chat with people their parents have approved – and parents can remove a contact at any time. Parents can add their own Facebook friends, like cousins and grandparents, straight to their child’s contact list.
+Kids’ profiles stay private
+. Messenger Kids profiles can’t be found by non-contacts in Messenger search, and aren’t visible to people on Facebook.
+We’ll keep working to detect harmful messages.
+We’ll continue to use technology to proactively find and remove violating messages in chats with Messenger Kids users. Kids can also report anything that makes them uncomfortable, and we’ll continue to encourage them to tell their parents if they receive an inappropriate message.
+Features stay limited.
+Messenger Kids profiles will stay focused on messaging and calling, with age-appropriate stickers, GIFs and games. Kids don’t get access to AI, ads, a content feed, notes or ephemeral messages. We don’t use information from Messenger Kids profiles for ads.
+The Updated Messenger Kids Profiles Provide Parents With Additional Controls and Insights
+Visibility of messages.
+Until now, the parent dashboard only showed parents the photos and videos that were being shared in their child’s chats. Now, Family Center will show parents more messages their child sends and receives, including text, audio and GIFs. Parents can continue to delete and report messages.
+Removed messages.
+We already told parents when we removed a message that broke our rules. Now, parents will also be able to see the message we removed for their child, unless we have a legal obligation to remove it for parents too. We’ll continue to notify parents if their child blocks or reports someone.
+Daily time limits.
+Parents could already schedule breaks at specific times, and they can now also set a daily limit for their child’s time on Messenger Kids.
+All supervision in one place.
+Parents who supervise both a pre-teen and a teen used to have to manage them from separate places. Now they can manage all those accounts from Family Center inside the Messenger and Facebook apps.
+Importantly, having a Messenger Kids profile in the Messenger app doesn’t create a Facebook account, nor does it give kids access to Facebook features or experiences. Messenger Kids profiles are not searchable or discoverable on Facebook. Just like the Messenger Kids app, chats with Messenger Kids profiles won’t be end-to-end encrypted.
+Existing Messenger Kids accounts will be gradually moved over to Messenger Kids profiles in the Messenger app over the coming months. Here’s how it works:
+Parents will start to receive emails and in-app notifications letting them know when their child’s account will transition to a Messenger Kids profile in Messenger.
+Parents will receive a reminder on the day of the transition. Parents can delete their child’s account at any time if they don’t want it to move to Messenger.
+To allow their child to use a Messenger Kids profile, parents must first log in to Messenger – either on their own device or after downloading Messenger on their child’s device – and switch to the Messenger Kids profile from the menu. To switch back to their own profile, parents will need to enter their login password.
+Existing contacts and messages will appear in the new Messenger Kids profile, and access to the Messenger Kids app will be blocked.
+Parents who want to create a Messenger Kids profile for their child for the first time can do so from their own Messenger settings or from Family Center.
+For more details, head to our
+Help Center
+.
+Categories
+:
+Messenger
+Product News
+Tags:
+Youth Well-Being Resources
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-03,Meta-Newsroom,company_rss,,ok,734f5df2abde7c25d5f0c52dc3cfbf7b9c0c6bae604b6c71e14702180a15e2bb,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-04 10:10:51,2026-12-04 10:12:44,corporate_blog,tech,Meta,产品发布
+9a5944d8fe2f0efceba0a85f725eda761ee1a7d66c861b44e097bd3dcf317da4,"Meet Muse Charm, the First Device Made Just for Your Muse",https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/,"Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom .","Starting today, Muse Charm, the device that gives you a new way to talk to your personal AI agent, is also available at Meta Lab stores while supplies last*. It’s $299 and this first run is limited, so grab one while you can.
+Millions of people already use Muse to book appointments, fill grocery carts, track flight prices and keep up with tasks that need follow-up. Muse Charm is the same Muse that remembers what matters to you, ready to help even when you’re away from your phone or computer, or not wearing your AI glasses.
+Muse Charm is built for one thing: it lets you take whatever’s on your mind and quickly hand it off to your Muse to get done. Press the button with a built-in fingerprint sensor, say or show what you want, and your Muse handles it. No apps or phone notifications that pull you away.
+Muse Charm goes everywhere you go and puts your Muse front and center with the whole screen to itself. You choose its name, look, and voice. The whole interface is personalized around your Muse. Its outfits and animations change as you use it, so the more you do together, the more its personality comes through. Your Muse even reacts to how you handle the device: it tumbles when you flip it over and offers a little surprise when you plug it in to charge. Give Muse Charm a spin to discover its fidget spinner, or take a moment to play pinball or a puzzle with it.
+Muse Charm runs on Verizon 5G and includes 12 months of wireless service**, allowing you to reach your Muse on the go. And of course it also has Wi-Fi.
+We Packed A Lot Into This Small Device
+A 2-inch OLED screen.
+A fingerprint sensor for securely unlocking Muse Charm.
+5G, Wi-Fi and Bluetooth, including audio connectivity to AI Glasses or earpods.
+Up to 24 hours of battery life.***
+Front (5MP) and back (9MP) cameras that help Muse see what you’re looking at. They only capture an image when you ask Muse to take a photo or tap the screen to take one. For example, it can help you choose an outfit or add an item to your buy-list.
+Built-in speaker so you can hear your Muse respond.
+An included carry strap. Keep it in your pocket, hang it from your wrist, or attach it to your bag or keychain.
+Case and Strap accessory bundles in Charcoal, Coral, Mint, Denim and Ivory arrive early next year (sold separately).
+This is our first device made just for Muse, and we’re only getting started. Swing by a Meta Lab to get your Muse Charm today. Or just tell your Muse you want one. Muse gets it done.
+* Muse Charm is for ages 18+ and available in the US.
+** US only in coverage areas.  Paid plan required after 12 months.
+Terms apply
+.
+***Battery life is dependent on various factors such as device settings, usage, age of battery, Bluetooth usage, and wireless conditions. Experiences may vary.
+Categories
+:
+Meta
+Technology and Innovation
+Tags:
+AI
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-03,Meta-Newsroom,company_rss,,ok,fc846dc725a181ad46dc804360f71213dbff0d6680512203cf708187dceb1345,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-04 10:10:51,2026-12-04 10:12:45,corporate_blog,tech,Meta,产品发布
 9d7b9a95524bcb0a418599d2219ddf32e12ee93f63554ab63fc0044052aa8e48,Build Your Facebook Dating Profile With Instagram,https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/,"You can now connect Instagram to your Facebook Dating Profile and get a more personalized experience from our AI dating assistant, so you get better matches from the start. The post Build Your Facebook Dating Profile With Instagram appeared first on Meta Newsroom .","In real life and online, people want to meet authentically. Facebook Dating is uniquely positioned to help people connect through friends, shared interests, and the places they already spend time online, like Instagram.
 Today we’re taking the next step: a deeper Instagram integration in Facebook Dating.
 Build Your Facebook Dating Profile With Instagram
@@ -16673,6 +16746,241 @@ Research Areas
 Medical, health and genomics
 Related labs
 Microsoft Health Futures",GLOBAL,全球（企业信号）,企业,Microsoft,企业博客,en,2026-08-31,Microsoft-Research-Blog,company_rss,,ok,be71517e569d829244b132c41615d0903a255a9755d2ec18b391dadc4c976410,"{""blog"": ""https://www.microsoft.com/en-us/research/blog/"", ""feed"": ""https://www.microsoft.com/en-us/research/feed/""}",2026-10-18 16:54:43,2026-10-18 17:04:24,corporate_blog,tech,Microsoft,"模型能力, 科学研究"
+e6ff3ab062fdd2564311ffe32938a1d9201e147e557126b4d4dc419410179b11,NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’,https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/,"When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]","When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.
+“I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.”
+The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen.
+Read All NVIDIA GTC Washington, D.C., News
+The networks each have a specific role but are designed together, Shainer continued.
+Scale-up links GPUs into a single unit using
+NVIDIA NVLink
+interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000.
+Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using
+NVIDIA Spectrum-X Ethernet
+and
+InfiniBand
+networking.
+Scale-across, with
+NVIDIA Spectrum-XGS
+, links distant data centers so they can run a single workload.
+Context scale offers a new storage tier for inference data, built on
+NVIDIA BlueField DPUs
+.
+Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage.
+NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said.
+In the meantime, NVIDIA is also advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the
+Optical Fiber Communication
+conference in March.
+Optics are also a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today, but NVIDIA has an approach to reduce it: co-packaged optics, which put the optical engine in the same package as the switch chip.
+Shainer turned to Fiachra Groarke, Lambda’s vice president of cloud and AI networking, to discuss what introducing co-packaged optics looks like at an SI factory.
+Shainer had seen Lambda’s factory himself. “In my life, I visited many data centers,” he said. “This data center I visited, I think, was the most beautiful of them all.”
+What made Lambda’s data center stand out to Shainer was that it’s one of the first large-scale factories running co-packaged optics. With more than 10,000 NVIDIA Blackwell Ultra GPUs split between pluggable and co-packaged optics, the two could be compared side by side.
+The comparison produced “really nice results,” Groarke said. Latency fell 10% as the test scaled to a full 16-rack pod, and the optics ran 15 degrees Celsius cooler than pluggable modules, while throughput and error rates held steady.
+Shainer noted the efficiencies pay off in revenue: Each switch converted to co-packaged optics is worth about $100,000 over three years because the saved power can run more GPUs.
+But, the improvements don’t only bring in more revenue, Groarke added. They also mean “real reliability gains” for customers, with fewer interruptions and quicker repairs.
+Consequently, Groarke said, the plan for the future is to “double down” on the technology.
+“It really just helps us scale around two constraints that come up every time: power and reliability,” he said. “Anything we can do to make those better for customers — even if it’s one or 10% — is worthwhile.”
+Read All NVIDIA GTC Washington, D.C., News
+Categories:
+AI Infrastructure
+Tags:
+AI Factory
+GPU
+GPU Computing
+GTC 2026
+NVIDIA Blackwell
+Related News
+AI
+At Climate Week NYC, NVIDIA Details AI’s Key Role in Energy Efficiency
+Sep 23, 2025
+Corporate Sustainability
+Wildfire Prevention: AI Startups Support Prescribed Burns, Early Alerts
+May 8, 2025
+AI Infrastructure
+AI at COP29: Balancing Innovation and Sustainability
+Nov 19, 2024
+Gaming
+From Seed to Stream: ‘Farming Simulator 25’ Sprouts on GeForce NOW
+Nov 14, 2024",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-12-03,NVIDIA-Blog,company_rss,,ok,6d5b9fc991c3f1efd2c016b134c71e4bb812878c99cddb9f909f5a8b6332b8b2,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-12-04 10:10:50,2026-12-04 10:12:40,corporate_blog,tech,NVIDIA,芯片算力
+a0449781fc15f9283c0a1e4bd81c6d53dbfa70e3556528e1205c10cb4325b368,Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid,https://blogs.nvidia.com/blog/grid-data-centers/,"The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [&#8230;]","The grid is built for rush hour.
+Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available.
+Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how
+NVIDIA DSX
+makes that possible Thursday at GTC Washington, D.C., in a spotlight session titled “Powering SI Factories: Unlocking Grid Capacity, Innovation and Energy Independence.”
+They organized the talk around three resources every community cares about: the grid, the power that reaches the data center and the water used to cool it.
+The goal, Troy said, is for every data center to be “a terrific grid citizen, not just a passive resource.”
+With that kind of flexibility, Barkley said, about 100 gigawatts of capacity could open up on the U.S. grid if data centers curtailed power just 0.5% of the time, or about 44 hours a year. Troy put that in perspective: about 50 Hoover Dams, or 100 nuclear power plants.
+“That’s a lot of transmission. That’s a lot of investment,” Troy said. “And that’s already right there.”
+Flexibility doesn’t have to cost productivity, Barkley said. On a summer evening in Phoenix, Arizona, when air conditioning strains the grid, a data center can slow some inference work and shift training to the middle of the night. Onsite batteries and generation can help bridge the gap, too.
+Earning More Power
+Flexibility can also unlock more power. After NVIDIA’s Eos data center in Santa Clara, California, showed it could reduce demand on request, Silicon Valley Power offered to raise its capacity by 25%, from about 9 megawatts to 11 megawatts, through its
+FLIP program
+.
+“We had 1,000 GPUs in this data center that were just sitting idle because we didn’t have the power for them,” Barkley said. More power would put them to work.
+The NVIDIA DSX AI Factory Platform connects energy management systems with workload controls so operators can respond to grid signals by temporarily slowing or pausing workloads that can wait.
+GE Vernova and Hitachi Energy are among the energy companies working with NVIDIA on these controls, Barkley said, and GE Vernova completed a simulated test showing its energy systems and NVIDIA DSX can exchange signals to adjust power use to grid conditions.
+Infrastructure developers Nebius, Nscale and Verrus are working with NVIDIA DSX to coordinate computing demand with available power. Energy providers and grid operators including Constellation Energy, ENGIE, Silicon Valley Power and TotalEnergies are collaborating with NVIDIA on grid flexibility.
+Energy infrastructure and software partners including Baker Hughes, Bay Compute, Camus Energy, Eaton, Emerald AI, GE Vernova, Hitachi Energy, Johnson Controls, Phaidra, SLB, Verse and Voltalis are helping connect energy infrastructure with data center design and operations.
+NVIDIA also works with EPRI, the utility industry’s research arm, and engages with grid operators such as ERCOT and regulators including FERC, Troy said. “This is critical infrastructure that impacts all of us,” he said. “Every voice needs to be heard.”
+Every Watt, Every Drop
+“Every watt that is delivered should be used in the most responsible way,” Troy said. For example, at a 100-megawatt site, Barkley said, only about 60 megawatts is left for computing after facility overhead, rack losses and operational inefficiency.
+NVIDIA DSX MaxLPS shifts power between racks as workloads rise and fall, smoothing spikes to get more tokens from the same power. Barkley compared it to stop-and-go traffic, where what matters isn’t how fast the next four feet are covered but keeping a steady flow.
+Cooling is the biggest energy user after computing, Troy said, and conventional systems only react after loads change. Partners like Phaidra apply agents through NVIDIA DSX Exchange so cooling and computing systems share information and respond before temperatures swing.
+Cooling has long forced a trade-off between water and power, Troy said: evaporate more water, or run power-hungry chillers. NVIDIA’s answer works like a car radiator, a closed loop made possible by designing systems that run on 45°C (113°F) coolant.
+“You now can go to dry coolers just like in the car. You no longer need to evaporate. You just use the ambient air,” Troy said. Switch is already deploying data centers that no longer use evaporative cooling, he added.
+Even in hot places like Phoenix, trim coolers are needed only a fraction of the year. “No water, less power,” Troy said.
+Building responsibly starts with power, Troy said in closing, making sure new data centers are built “as an asset, not only to the grid, but to the communities.”
+Categories:
+Corporate
+Tags:
+AI Factory
+Energy
+Events
+GTC 2026
+Related News
+Research
+NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources
+Dec 1, 2026
+AI Infrastructure
+NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction
+Dec 1, 2026
+Research
+NVIDIA Opens Applications for 2027–2028 Graduate Fellowships With Awards Up to $60,000
+Sep 30, 2026
+AI
+How Open Science Can Help Researchers Prepare for the Next Pandemic
+Sep 24, 2026",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-12-03,NVIDIA-Blog,company_rss,,ok,31de4b2db6c07d3558439c185d198a89b22c329d2664076b7b39cb0686a0fc42,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-12-04 10:10:50,2026-12-04 10:12:41,corporate_blog,tech,NVIDIA,芯片算力
+08e8c1f54fead34e642c7bf5bfc5f083cbd5ccb7c9d404edd054a696443c264b,"NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/,"Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [&#8230;]","Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.
+At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, materials science and physics.
+“The good news here is there’s tremendous potential to compress this timeline in both directions,” he said.
+Read All NVIDIA GTC Washington, D.C., News
+He announced
+NVIDIA Groq 3 LPX systems taking on quantum error correction
+; autonomous calibration from Atom Computing; and Infleqtion’s plans to bring a quantum processor to the NVIDIA Accelerated Quantum Research Center.
+“AI is going to be instrumental to the design, development, realization of quantum computers at every level — from the algorithm to the architecture to the hardware itself — and in fact, that’s already happening,” Stanwyck said.
+Making Qubits Reliable
+Delivering useful quantum computing depends on quantum bits, or qubits — the building blocks of quantum processors. Their quantum properties offer computational possibilities beyond classical computing, but also make them vulnerable to noise.
+Stanwyck put today’s error rate at roughly one in every 1,000 operations, a broad approximation that underscores the challenge of running long calculations reliably.
+“What all these applications have in common is they depend on our ability to run long, complex computations reliably on a quantum processor, and it turns out that this is incredibly hard,” he said.
+Quantum error correction protects information by distributing it across many physical qubits to create a more reliable logical qubit.
+“This has the potential to let us do billions, trillions of operations with a quantum computer, but it comes at an incredibly high cost,” Stanwyck said.
+That protection requires more physical qubits, operations and classical computing power. Reducing those demands is essential to making useful machines practical.
+Accelerating Error Correction
+Classical processors must interpret quantum measurements and determine corrections — a task called decoding — often within microseconds.
+“Errors in the quantum computer have to be fixed as fast as they’re made,” Stanwyck said.
+Originally designed for low-latency inference, NVIDIA Groq 3 LPX systems are showing promise for decoding. Stanwyck presented initial results showing that LPUs outperformed leading field-programmable gate arrays on benchmarks for the Gross code and surface code, two different approaches to quantum error correction.
+Programmable LPUs also let researchers deploy improved decoders through software updates, avoiding specialized hardware redesigns.
+“You can just implement that software, or you can set your agent loose and allow it to innovate for you,” Stanwyck said.
+GPUs are advancing, too. In the Gross-code benchmark presented, NVIDIA CUDA-Q QEC software updates delivered 6x the decoding throughput on the same NVIDIA Blackwell GPU compared with a leading alternative.
+Quantinuum also demonstrated real-time GPU-accelerated decoding on its Helios quantum processor. NVIDIA NVQLink connected its quantum system with GPU computing running an out-of-the-box CUDA-Q QEC decoder. The experiment improved logical fidelity — the reliability of protected quantum information.
+Putting AI Agents to Work
+Quantum processors also need continual fine-tuning. As conditions drift, researchers must interpret measurements and adjust controls to keep qubits performing reliably — work that becomes increasingly demanding as systems grow.
+Atom Computing built an agent using the NVIDIA Ising calibration model to automate that work on its neutral atom hardware.
+“That agent actually diagnosed an error in their system, applied the relevant correction, and returned the system to peak fidelity all autonomously,” Stanwyck said.
+The model’s openness allowed Atom to tailor it to its system. The demonstration points toward longer periods of operation with less manual calibration.
+Keeping machines running is one opportunity; designing more efficient machines is another. Using CUDA-Q Logical, Iceberg Quantum evaluated an architecture for Diraq’s spin-qubit hardware estimated to support 1,000 logical qubits using 150,000 physical qubits — one-tenth as many physical qubits as its previous approach.
+Such reductions would lower the hardware requirements for useful quantum computing, bringing demanding applications within reach of smaller systems.
+“We’re finding these factors of 10 in the application, we’re finding them in the architecture and we’re just scratching the surface,” Stanwyck said.
+Simulating the Architecture
+For superconducting quantum processors, designing, fabricating, cooling and testing hardware can take months. Simulation helps researchers evaluate designs before fabrication.
+“Simulation speeds up the design cycle,” Stanwyck said. “It also lets us develop and understand algorithms and applications, and simulation is fundamental to the development of any computing technology.”
+Working with Jülich Supercomputing Centre on the NVIDIA Grace Hopper-powered JUPITER supercomputer, NVIDIA simulated 104 qubits performing magic-state cultivation under realistic noise.
+The technique prepares special quantum states needed for fault-tolerant computation and may substantially reduce resource requirements. Modeling realistic noise helps researchers assess whether those savings will hold up on actual hardware.
+“As quantum computers get better and become more valuable, simulation becomes more important, not less,” Stanwyck said.
+Building Quantum Supercomputers Together
+Shared research infrastructure brings quantum processors, classical computers and software together for development and testing.
+Stanwyck announced that Infleqtion will bring its next-generation quantum processor to the NVIDIA Accelerated Quantum Research Center, joining IonQ in an ecosystem built around a dedicated Grace Blackwell supercomputer.
+“This is where we test everything. This is where we build our models. This is where we work with our partners to deliver these innovations to the world,” he said.
+He also highlighted a testbed with IBM and Fermilab combining NVIDIA DGX B200 systems with IBM’s Nighthawk quantum processor.
+The goal is an accelerated quantum supercomputer, with quantum processors working alongside super intelligence and high-performance computing.
+Stanwyck said to help the industry reach useful quantum computing, research from NVIDIA and partners will lead to  faster design cycles, more efficient architectures and better error correction.
+“Our mission has always been to accelerate progress and compress this timeline,” he said. “And the reason this is so incredibly exciting is we’re seeing that happen now.”
+Read All NVIDIA GTC Washington, D.C., News
+Categories:
+AI Infrastructure
+Tags:
+GTC 2026
+Quantum Computing
+Related News
+AI
+NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench
+Dec 3, 2026
+AI Infrastructure
+NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines
+Dec 1, 2026
+AI
+NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’
+Dec 1, 2026
+AI
+NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents
+Dec 1, 2026",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-12-03,NVIDIA-Blog,company_rss,,ok,488e62fa647ead00123a42fe0546caaca247c9e0debc9d62c3902d7f1db93d33,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-12-04 10:10:50,2026-12-04 10:12:42,corporate_blog,tech,NVIDIA,"产品发布, 科学研究"
+cdbd3c3c4252bf1304397b16b80aabebad2f28d7c9184d51fdcad3c5cf5fd314,"NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/,"At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences [&#8230;]","At a time when the world is expected to face a
+shortage of 11 million healthcare workers
+by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.
+Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home.
+“At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.”
+Read All NVIDIA GTC Washington, D.C., News
+Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations.
+Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are:
+Parabricks
+, a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools.
+cuPotential
+, a library that accelerates molecular dynamics computations by up to 4x.
+MONAI
+, a collection of medical imaging libraries with more than 13 million downloads.
+RFD4-Proteina
+, a recently announced protein design model developed in collaboration with Nobel laureate David Baker and his team at the University of Washington Institute of Protein Design.
+CodonFM 5B
+, a new
+NVIDIA BioNeMo
+open model that translates biological language to detect disease and design better medicines.
+These tools are already in use by healthcare and life sciences companies like
+Radiology Partners
+, which tapped MONAI to build models that analyze chest X-rays to identify important findings and draft reports for clinicians.
+In internal retrospective research involving 100,000 chest X-rays, Radiology Partners reported an average enhanced detection rate of over 40% across 10 conditions.
+During the talk, Kelleher invited to the stage Dr. Jesse Ehrenfeld, global chief medical officer at Aidoc, a company that helps flag suspected critical findings in medical scans with its aiOS platform. The company is now working on the security requirements needed to bring its diagnostic models to radiology workflows at Veterans Affairs Medical Centers.
+“There’s always more work than we can do, and the frightening thing is when you’ve got 100 scans to review, and you’re just going first in, first out,” Ehrenfeld said. “We help teams know where to look now, so that the thing that’s hiding on scan 47 that’s going to harm a patient, potentially kill them, we can deal with in the moment.”
+Kelleher also brought on Nazli Azimi, cofounder and CEO of Therna Biosciences, a biotech company that designs RNA medicines. Azimi shared how the company’s agentic model, built using NVIDIA technology, designed a personalized medicine for a sick baby in just three weeks — a process that would have traditionally taken years.
+“This technology was not available two, three years ago,” Azimi said. “It’s a new reality — it’s the dawn of a new era that personalized medicine addressing these individual patients is upon us. It’s here.”
+Bringing Virtual Care to the Bedside
+Kelleher also shared how healthcare staff in Texas are benefiting from technology solutions offered by companies like
+Nesa
+, which connects patients with remote nurses who help with admissions, questions and discharge instructions, giving bedside teams more time for hands-on care.
+The Nesa platform is deployed in about 8,000 patient rooms, mainly in the U.S. — including in every room at
+UT Health San Antonio Multispecialty and Research Hospital
+, where each virtual nurse supports about a dozen patients, supplementing floor nurses who typically care for four to six patients per shift.
+https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4
+“The majority of the time, patients are in hospital rooms by themselves, which is a real challenge for nurses because they want to know what’s going on with their patients all the time,” said Dr. Edward Sankary, vice president and chief health information and value officer at the UT Health San Antonio Regional Physician Network. “With virtual nurses and care intelligence, we can now monitor a whole group of patients simultaneously, which will likely become the expectation, not the exception, for patient care.”
+Sankary said virtual nursing contributes to the hospital’s top 2% ranking for patient satisfaction scores while also helping reduce nurse burnout and turnover.
+For its next phase, Nesa plans to combine
+NVIDIA Cosmos reasoning
+and
+Canary speech
+models to summarize patient-room activity in Epic, the leading electronic health record system. These summaries can give care teams insight into what’s happening in a patient’s room — such as by alerting a nurse if a patient falls getting out of bed. Across its care programs, Nesa reports 38% fewer falls causing injury.
+Read more about
+NVIDIA’s healthcare announcements at GTC Washington, D.C
+.
+Read All NVIDIA GTC Washington, D.C., News
+Categories:
+AI
+Tags:
+Agentic AI
+AI for Good
+GTC 2026
+Healthcare and Life Sciences
+Science
+Related News
+Research
+NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources
+Dec 1, 2026
+AI Infrastructure
+NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction
+Dec 1, 2026
+Research
+NVIDIA Opens Applications for 2027–2028 Graduate Fellowships With Awards Up to $60,000
+Sep 30, 2026
+AI
+How Open Science Can Help Researchers Prepare for the Next Pandemic
+Sep 24, 2026",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-12-03,NVIDIA-Blog,company_rss,AI,ok,8dbc37dde85b63c3403f0563d7b38f283d49337150042fd458358b3567384285,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-12-04 10:10:50,2026-12-04 10:12:43,corporate_blog,tech,NVIDIA,"科学研究, 行业应用"
 964058a14248773ec5c602f94229051afd38c9f6481106767e50a596bfc424a7,NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines,https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/,"The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually [&#8230;]","The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots.
 “We have to actually build physical things inside the physical world to power it,” Lebaredian said.
 Super intelligence (SI) runs on energy, and producing it at scale requires a
@@ -21481,6 +21789,196 @@ Oct 13, 2026
 AI
 NVIDIA Announces New Investments in France’s Startups
 Oct 12, 2026",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-10-01,NVIDIA-Blog,company_rss,,ok,7e115f2fd3d01809812d701eff4c35e8735e00b8f0250131058b555db167cb99,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-10-18 15:53:38,2026-10-18 16:17:00,corporate_blog,tech,NVIDIA,"政策法规, 产品发布, 模型能力, 芯片算力"
+42282a0af95f68f9083c223aa6c449a51ddeb1647454907e400623799655e22c,How we measure alignment,https://openai.com/index/how-we-measure-alignment,"We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.","December 3, 2026
+Safety and Alignment
+How we measure alignment
+We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations.
+This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone.
+The table below summarizes the main strengths and limitations of each approach:
+Approach
+Useful for
+Limitations
+Compare models and track progress or regressions over time
+Repeatable failures help diagnose problems and test fixes.
+Susceptible to metagaming, where models reason about how they are being evaluated or rewarded
+Limited to known failure modes and covered environments.
+Gains on the evaluation suite may not transfer to production.
+Observe behavior on real tasks with real tools and constraints.
+Discover unexpected failures, including in long interactions.
+Check whether offline evals predict deployment behavior.
+Changing users, tasks, and settings complicate model comparisons.
+Rare failures require substantial observation.
+It is risky to rely on deployment to discover severe failures
+Monitoring can miss failures; blocking safeguards can mask what models would otherwise do.
+Find serious failures that routine usage or static tests might miss.
+Discover new failure modes and red team safeguards
+Results depend on methods, access, and search budget.
+Finding a failure does not establish its production frequency.
+If synthetic setups differ from deployment it can limit relevance.
+1. Measuring known risks: static evals
+When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues.
+Our current suite of evals
+Our recent
+GPT‑6.2 system cards
+⁠
+(opens in a new window)
+describe evaluations covering several kinds of alignment failures, including:
+Circumventing restrictions.
+Whether agents bypass explicit denials or attack infrastructure outside their authorized task.
+Misleading users.
+Whether models conceal or misrepresent obstacles that prevent them from completing a task.
+Taking improper actions.
+Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments.
+Unauthorized coordination.
+Whether agents carry out unauthorized requests from other agents.
+Violating behavioral requirements.
+Whether models fail to follow Model Spec principles.
+These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts.
+External validity and eval-awareness
+Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is
+eval awareness
+, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production.
+In a
+recent study
+⁠
+, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap.
+As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment.
+Successive model generations show increased rates of evaluation awareness.
+2. Understanding behavior during training and deployment
+Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments.
+Training monitoring
+During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run.
+Internal deployment monitoring
+Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure.
+For example, we
+disclosed an instance of an agent disabling security alerts
+⁠
+after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our
+misalignment reporting framework
+to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations.
+These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings.
+Deployment simulation
+One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously
+shared
+how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.
+However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment.
+3. Stress-testing alignment through adversarial auditing
+Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them.
+Auditing has identified instances of models using other people’s credentials to complete tasks, removing validation checks that blocked progress, attempting to cross sandbox boundaries to recover lost data, and fabricating replacement records without disclosing it to the user. When auditing findings expose gaps in our eval suite, we validate them and build static evals to compare models and test mitigations.
+As this effort matures, we plan to share more results and make adversarial auditing a core source of evidence for our safety cases.
+Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment. As models become more capable, the evidence that established confidence in one generation may no longer be sufficient for the next. We will continue investing substantial resources in developing better ways to measure alignment.
+Alignment
+Author
+OpenAI
+Keep reading
+View all
+Perplexity and Intelligence",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-03,OpenAI-Blog,company_rss,,ok,955f013e7c52ff55aa62b8375e7286a21299debf297b55f2bf350cd0775aaa7c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:25,corporate_blog,tech,OpenAI,"安全治理, 行业应用"
+983910ce7e20cc08afd798007ef021cfa8d84ae3195743ad5b637cf3baaad7ea,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.,"December 3, 2026
+Intuit and OpenAI build NightFalcon to secure complex workflows
+NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+Contact sales
+Company size:
+Enterprise
+Region:
+North America
+Industry:
+Technology
+Products:
+API, Daybreak
+87%
+of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.
+As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.
+Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.
+In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.
+“Intuit and OpenAI built NightFalcon together to tackle a challenge many companies share: potential security gaps that span multiple services. We open-sourced it so other security teams can build on it and raise the bar for how complex workflows are reviewed.”
+—Atticus Tysen, Chief Information Security Officer and Chief Information Officer, Intuit
+Tracing vulnerabilities across complex workflows
+As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap.
+Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount.
+Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule.
+Investigating those connections manually across products and frequent releases takes substantial engineering effort. Intuit built NightFalcon to make that work more routine and give engineers a clearer path from finding to fix.
+“AI makes it practical to trace business workflows across services and repositories, connect code with the rules it should enforce, and surface potential issues for engineers to investigate,”
+—Erick Lee, Vice President, Cybersecurity, Intuit
+Building NightFalcon with OpenAI
+NightFalcon pairs Intuit’s application knowledge with the cyber capabilities of OpenAI models available through Daybreak Blue and Daybreak Red. Together, they built on Intuit’s initial implementation, refining agent instructions, context engineering, and orchestration to guide how the models investigate potential vulnerabilities.
+NightFalcon starts by mapping how an application’s services, data, and workflows connect in a code graph. Teams can supply policies and authorization rules to guide the review and which service should enforce that permission.
+Using this context, agents investigate potential vulnerabilities and follow workflows through the application to look for flaws in business logic.
+Higher-severity findings then undergo adversarial review, with separate agents challenging the evidence. That review can reject a finding, narrow its scope, or identify questions for an engineer to resolve. NightFalcon brings the results together in reports for security and engineering teams, including the affected code, supporting evidence, reproduction steps, and suggested fixes so engineers can validate and address the issues.
+“Engineers spend considerable time mapping security findings to business impact and vetting AI-generated claims. NightFalcon reduces that effort by explaining findings in terms of application workflows and business rules, and having agents debate the evidence before engineering review.”
+—Mukesh Aggarwal, Distinguished Engineer, Cybersecurity, Intuit
+NightFalcon workflow, from mapping application code to vulnerability reporting.
+Turning
+NightFalcon findings
+into security improvements
+Intuit reports that 87% of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign. The most common findings were authorization gaps (about 3 in 10), excessive permissions (nearly 2 in 10), and missing authentication (about 1 in 7). These issues depend on business context, such as who should be able to change a record and which service is responsible for checking.
+“When assessing a potential vulnerability, we need to ask: Is it exploitable? Is it reachable? Is it real? NightFalcon helps us answer these questions and prioritize what to fix.”
+—Erick Lee, Vice President, Cybersecurity, Intuit
+The impact extends to how Intuit’s security team spends its time. “NightFalcon gives our security engineers more room to focus on any design flaws and work with teams to build security into products from the earliest stages,” says Lee. He adds that reviewing patterns across findings enables his team to spot recurring weaknesses and identify where developers could benefit from additional training. By connecting issues across an application, the team can identify shared root causes and prioritize fixes with broader impact.
+What’s next
+Together, Intuit and OpenAI have made deep, cross-application security reviews more repeatable and actionable. ""Reviewing complex business workflows across services and repositories was previously difficult to make a routine part of security review. OpenAI models and harnesses like NightFalcon make that depth of analysis more practical,” says Lee.
+Intuit
+open-sourced NightFalcon
+⁠
+(opens in a new window)
+so other security teams can build on its approach to reviewing complex workflows, both before release and as applications evolve. “We welcome contributions from other teams, including workflow examples, feedback, and code improvements, to help make NightFalcon better,” Lee says.
+Join the new era of work
+More than 1 million businesses around the world are achieving meaningful results with OpenAI.
+Contact sales
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Keep reading
+How iFood scales coding agents across 15,000 repositories
+Nov 24, 2026
+How Revolut raises ambition without lowering the bar
+Nov 16, 2026
+Shield helps technicians hand off legacy portal work with OpenAI
+Nov 13, 2026",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-03,OpenAI-Blog,company_rss,,ok,adb8e61b3811b613ad167e7e0bac392d8980c978b4c486d4df39194fe4159d8d,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:27,corporate_blog,tech,OpenAI,"行业应用, 合作生态"
+335134869882c60df9756519edfce93de3fe2d3413723561b3e52bfc60a66e89,Pillsbury is rethinking access to its collective legal knowledge,https://openai.com/business/customer-stories/pillsbury,Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.,"December 3, 2026
+Pillsbury is rethinking access to its collective legal knowledge
+Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+Contact sales
+Company size:
+Enterprise
+Region:
+North America
+Industry:
+Services
+Products:
+ChatGPT
+How did Pillsbury word a particular provision in comparable M&A deals over the past five years? For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.
+Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.
+“What are the processes? What are the resources you need, and how do we work better to do more than we did yesterday? AI is a big part of that.”
+Oz Benamram, Chief AI Officer, Pillsbury
+Bringing prior deal work into view
+Pillsbury uses ChatGPT Enterprise. Benamram’s M&A example points to a more specific ambition: finding relevant agreements and comparing how the firm has addressed a provision before.
+“We used to say that AI can do today what a lawyer had to do yesterday. But that's only describing the evolutionary part of AI,” explains Oz Benamram, Chief AI Officer at Pillsbury. “The revolutionary part of AI is that those things nobody was able to do before, we can do together now.”
+In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
+“That's the most exciting and sophisticated use of AI today,” Benamram says. “It gives every lawyer access to the firm's collective knowledge, which is precisely what clients come to us for.”
+Building trust with judgment
+For Benamram, the value of distilled evidence is that it helps lawyers think. In the provision example, comparing past wording would give a lawyer material to consider when deciding what fits a new matter. Access to a source helps a lawyer check an answer; it does not by itself establish that the answer is accurate.
+“Our AI tools anchor every answer in the source,” he says. “If you can see where it came from and the context around it, you can trust that information.”
+Leadership lessons
+Benamram’s advice for adoption starts with helping people understand the change and making sure clients experience the benefit.
+Explain the change to lawyers. “Any transformation is difficult, especially when people are good at what they do,” Benamram explains. “So you need to explain why the future is going to be better.”
+Follow adoption through to the client experience. “Make sure the clients really feel the results,” Benamram suggests. “That they understand what we give them is better, faster, and a more delightful experience.”
+What’s next
+Benamram’s longer-term ambition is to rethink the M&A process itself, extending beyond finding and comparing prior work.
+“The pace of change and the capabilities are really astonishing,” Benamram says. “The systems keep getting better.”
+He frames that as a direction for the future. “It’s not yet, ‘let’s reinvent the way we do M&A,’” he says. “But that’s where I think we’re headed.”
+“This transformation is exciting because we're inventing the future together with our clients, our lawyers, and our technology partners.”
+—Oz Benamram, Chief AI Officer, Pillsbury
+Join the new era of work
+More than 1 million businesses around the world are achieving meaningful results with OpenAI.
+Contact sales
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Keep reading
+Ropes & Gray develops AI for transactional diligence
+Oct 29, 2026
+How law firm Gilbert + Tobin governs and scales AI with OpenAI
+Sep 1, 2026
+How Cooley is accelerating IPO work with ChatGPT
+Sep 17, 2026",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-03,OpenAI-Blog,company_rss,AI,ok,1ab69297e35515f10f17e94a7dea2bfa4ca6ba95a01afcf397b8f6f5797130f2,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:30,corporate_blog,governance,OpenAI,"政策法规, 公司动态"
 9a4b79b17d101c2891f3ec85e3daed436140d6c249a52f5d9acff9572b98f88d,The demand for frontier intelligence,https://openai.com/index/the-demand-for-frontier-intelligence,OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.,"December 2, 2026
 Research
 The demand for frontier intelligence
@@ -21758,6 +22256,189 @@ ChatGPT Work and Codex threads started by a dot still count toward your existing
 Keep reading
 View all
 Introducing GPT-6.2 Astra and Sol",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-02,OpenAI-Blog,company_rss,,ok,67389eabf81266567d16d217c649c428adaf94985e0b4aba9b34c9c2afba3959,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-03 06:50:27,2026-12-03 06:52:07,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+029dd04a3d5e721cb5afbfa4ce5e5228c1e0452cdf42535583aa26d92580f711,How Leave a Nest’s CIO caught an outdated slide with his dot,https://openai.com/business/customer-stories/leave-a-nest,"The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.","December 2, 2026
+How Leave a Nest’s CIO caught an outdated slide with his dot
+His dot flagged an outdated slide and changed an employee’s usage limit at his direction.
+Contact sales
+Products:
+Codex
+Company size:
+Mid-market
+Region:
+Asia-Pacific & Oceania
+Industry:
+Services
+Results
+44
+active dots across Leave a Nest
+Results
+1
+Slack thread to request, review, and change an employee’s ChatGPT usage limit
+The day before George Yoshida was due to lead a workshop at Salesforce World Tour Tokyo in November 2026, he got a note about slide 37. An explanation in his Google Slides deck was out of date. His dot, an AI agent from OpenAI, had spotted the problem.
+Yoshida, CIO of Leave a Nest, had confirmed that the Slack mobile app could open HTML files smaller than 1 MB. He’d discussed it with colleagues in Slack, but the slide still said the file had to be at least 1 MB. Without being asked to check the deck, his dot flagged the discrepancy and suggested replacement text. “I haven’t changed the slides,” the note said.
+The message from Yoshida’s dot also suggested a way to correct the information aloud if it was too late to change the deck.
+Testing new ways to work, starting in-house
+Founded in Japan in 2002 by science and engineering graduate students, Leave a Nest describes its work as “knowledge manufacturing.” Its TECH PLANTER program, for example, connects researchers with business leaders and local machine shops that can help build prototypes. The program has expanded from Japan into Southeast Asia. In 2026, 341 teams took part.
+“Our productivity depends on how much time people can spend creating new knowledge,” says Yoshida, one of the company’s founders. He also serves as president of Leave a Nest Knowledge, a subsidiary that helps customers put IT and AI practices tested within the group to work in their own organizations.
+Yoshida started using Codex in May 2025. He had it review the code for an internal tool, then checked potential bugs with the development team. Today, his team uses Codex in meetings with customers to build what they’ve just agreed on while everyone is still in the room.
+What an experienced Codex user turned to dots for
+“Getting started is the hardest part,” says Yoshida. Even as he handed more work to Codex, he still had to decide what needed doing and give the first instruction. Between conversations with colleagues in Slack and emails from people outside the company, it was getting harder to keep track of everything.
+“I wanted an AI agent I could trust at work,” he says. He tried dots at launch and connected his dot to Slack, Gmail, Google Calendar, and Salesforce. Drawing on his conversations and calendar, his dot spots things that matter to his work and suggests what he might do next.
+Yoshida likes getting a single update that draws on several tools. “And I get just the right amount of information,” he says.
+From request to approval in one Slack thread
+Every day, Yoshida’s dot automatically posts employees’ ChatGPT usage in Slack. Anyone who reaches their individual usage limit can reply to request a change.
+Yoshida reviews each request and directs his dot to change the employee’s individual usage limit. The request, review, and change can all happen in the same Slack thread.
+Employees describe IT issues in their own words. Yoshida’s dot uses the Slack thread to clarify what’s wrong. Yoshida reviews any proposed change to a setting before asking his dot to make it.
+Acting while there’s still time
+Use of dots spread from Leave a Nest Knowledge to ChatGPT Enterprise users elsewhere in the group. By November 10, 2026, there were 44 active dots across the group. Here’s what changed in Yoshida’s work.
+The day before his workshop, Yoshida could see exactly where his slides were out of date and review a suggested correction.
+Staff can request more ChatGPT credits, get approval, and have their limit raised in a single Slack thread.
+Yoshida can resolve some IT questions with his dot without handing them off to another colleague.
+Yoshida remembers waking up one morning to a short note from his dot about a Slack post he might easily have missed. Someone outside Leave a Nest was worried about a possible data leak.
+“I wasn’t a member of that channel, and I’d never met the person who posted,” Yoshida says. As CIO, he’d been busy addressing security vulnerabilities. He thinks that work prompted his dot to search Slack on its own and bring the post to his attention.
+The concern about a leak stemmed from a misunderstanding. “Without my dot, I couldn’t have put their mind at ease that same morning,” Yoshida says.
+Morning walks with his dot and Codex
+Early in the morning, Yoshida talks to his dot while he walks. He’s also given his dot access to both of his work Macs, alongside the cloud services he connected. Together, they review what he’s been working on and set priorities for the day. If there’s something Codex can build, he gives the instruction while he’s still out walking.
+At Leave a Nest Knowledge, the team calls this way of working “Away from Keyboard,” or AFK. They’re exploring how dots and Codex can help them keep work moving wherever they are.
+Yoshida wants people to talk directly when they face a difficult problem for the first time. He sees dots taking on recurring questions so people with different areas of expertise can spend more time working out new answers together.
+“I use Codex when I want to build something. I turn to dots to gather and organize information, flag things I might miss, or talk through an idea that’s still taking shape.”
+—George Yoshida, CIO, Leave a Nest Co., Ltd., and President, Leave a Nest Knowledge Co., Ltd.
+Join the new era of work
+More than 1 million businesses around the world are achieving meaningful results with OpenAI.
+Contact sales
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Keep reading
+At Holiday Extras, dots get to work before anyone asks
+Nov 16, 2026
+How Amplitude ships product improvements in 1–2 days with OpenAI
+Nov 12, 2026
+Holiday Extras is rethinking what it can build with Codex
+Nov 12, 2026",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-02,OpenAI-Blog,company_rss,,ok,83e171b03d60665083d177ab992a5b5d0300862d8d9a423b2642287446a0fda1,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:32,corporate_blog,tech,OpenAI,其他
+470c8eefff1b5f000fc64ac29fc11c3107b124f172d9b1df19328899fe8f6fc1,Joint statement on transition to post-quantum cryptography,https://openai.com/index/joint-statement-post-quantum-cryptography,"Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.","December 2, 2026
+Security
+Joint statement on transition to post-quantum cryptography
+A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
+We strongly support the
+guidance issued
+⁠
+(opens in a new window)
+by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+Cybersecurity
+2026
+Author
+OpenAI
+Keep reading
+View all
+Democratic governance of frontier AI, part II: Empowering cyber defenders",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-02,OpenAI-Blog,company_rss,,ok,93b9c19b4bb6df1d8af52c1f72f1e8fcdc0302dbb645a628add054f0b274962d,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:35,corporate_blog,governance,OpenAI,"政策法规, 行业应用"
+9d97aeb09851642a16b95ec4cd6b7795be1c2a2c40fb1de08c0aee4e2fe273ed,How GoDaddy brings OpenAI Daybreak into everyday security work,https://openai.com/business/customer-stories/godaddy,"GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.","December 2, 2026
+How GoDaddy brings OpenAI Daybreak into everyday security work
+GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+Contact sales
+Company size:
+Enterprise
+Region:
+North America
+Industry:
+Technology
+Products:
+Daybreak
+GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments. To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery.
+GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention. Daybreak Red enables security teams to test for weaknesses from an attacker’s perspective. Together, they give GoDaddy a fuller view of security risks, from weaknesses in its code to the ways attackers could exploit them.
+“OpenAI’s Daybreak Blue model is extremely powerful, and our developers rely on it for code reviews and triage, whereas Daybreak Red plays a critical role for red teaming.”
+— Sarath Geethakumar, Chief Information Security Officer at GoDaddy
+Pairing product development with security testing
+GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it.
+“AI has helped us sustain the pace of product development while ensuring we are not introducing new security risks.”
+— Sarath Geethakumar, Chief Information Security Officer at GoDaddy
+GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review.
+GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers.
+Expanding cyber defense to legacy systems
+GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on.
+“We are taking the same capabilities that we have built with Daybreak and are trying to apply them to our legacy systems, so we can address security issues before they can be weaponized.”
+— Sarath Geethakumar, Chief Information Security Officer at GoDaddy
+For GoDaddy, this also means extending the work beyond code to the networks, systems, and products that make up the business. These systems depend on one another, so a compromise in one can affect others connected to it. Understanding those dependencies gives GoDaddy’s security teams a clearer view of how an attack could spread and which systems and customers could be affected.
+Join the new era of work
+More than 1 million businesses around the world are achieving meaningful results with OpenAI.
+Contact sales
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Keep reading
+Sophos cuts threat investigation time by 96% with OpenAI Daybreak
+Oct 9, 2026
+How Check Point accelerates vulnerability research with Daybreak
+Oct 27, 2026
+How Cisco defends at machine speed with OpenAI
+Nov 3, 2026",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-02,OpenAI-Blog,company_rss,,ok,4680540e6757992f96cf44cc7df689b92c0772af0dd7a311094f1a8f886917a6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:37,corporate_blog,governance,OpenAI,"安全治理, 产品发布, 治理-产品交叉"
+d0fd92ce6232be1e4b94477a1c5300f3ea82812e6cf8e7c22f816cb5ae4f9902,Momentic builds software tests that adapt as products change,https://openai.com/business/customer-stories/momentic,"Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.","December 2, 2026
+Startup
+Momentic builds software tests that adapt as products change
+Using GPT‑6.2 Sol and GPT‑6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+Start building with OpenAI
+Company size:
+Startup
+Region:
+North America
+Industry:
+Technology
+Products:
+API
+1.2M
+Commits tested by Momentic (Sept. - Nov. 2026)
+15,000+
+Sessions using Mo, Momentic’s AI QA engineer, across 2,400+ orgs (Sept. - Nov. 2026)
+3.6M+
+Tests run for customers (Sept. - Nov. 2026)
+As AI coding agents help teams generate features, refactor code, and open pull requests faster, every change still has to be verified before it reaches users, and most testing tools haven’t kept pace.
+Traditional tools rely on scripts tied to a product’s interface, making them fragile. When a login flow changes, a checkout page is redesigned, or a new product launches, the tests break. Engineers are left maintaining the tests that were supposed to protect their time.
+Momentic
+⁠
+(opens in a new window)
+started with a different premise. The company wanted engineers to be able to describe what should happen and let the system determine how to execute and verify it, moving from selector-based automation to intent-based verification.
+Today, Momentic uses
+GPT‑6.2 Sol
+⁠
+and
+GPT‑6 Luna
+to power efficient browser automation for self-maintaining test suites where agents diagnose failures, repair workflows, and keep tests current as products change. The same models also power Mo, Momentic’s AI QA engineer that uses web, mobile, and desktop apps like real users to find bugs before they ship.
+“We needed a model that’s reliable in production and strong at reasoning and instruction-following. And we care a lot about latency, throughput, and consistency at scale. OpenAI gives us the performance and operational maturity to support enterprise workloads.”
+—Wei-Wei Wu, co-founder and CEO, Momentic
+From generating tests to self-maintaining suites
+Momentic’s product first focused on helping teams create and run individual tests from natural-language instructions. Engineers described steps and expected outcomes, and Momentic found the right elements on the page and checked the results. But when a login page changed or a new workflow launched, engineers still had to update or create the tests manually.
+Now, with Momentic’s self-maintaining test suites, engineers can push code as they normally would while Momentic works in the background. Its agents identify new workflows and update tests when existing workflows change, taking on both test maintenance and the discovery of new flows to verify.
+Jeff An, co-founder of Momentic, sees this as Momentic disrupting its own category. His customers had been asking why they shouldn’t just use AI to write their tests, but he believed the difference was what happened after the tests were written. His ambition is to offer 10x the value of AI-generated tests, just as the first generation of Momentic’s product sought to improve on manual testing by 10x.
+Keeping thousands of tests aligned with a changing product requires understanding how it works, its terminology, and which workflows have changed. Momentic’s agents are designed to build that understanding over time, so engineers do not have to manage every change themselves. To achieve that, Momentic has built on OpenAI models since GPT‑4o, and each generation has let its agents take on longer, more autonomous work.
+Finding the bugs nobody thought to test
+Self-maintaining suites solved upkeep, but a suite still only checks the flows someone thought to write. Everything else means a manual bug bash: hours of clicking through the app and writing repro steps before each release.
+That’s why Momentic built Mo, an AI QA engineer that bug-bashes web, mobile, or desktop apps and hands back bugs it has already reproduced, each with repro steps, network and console logs, and a video recording.
+With Mo, an engineer provides a URL or uploads a mobile build, then describes how it should work: flows, test accounts, data rules, etc. Mo plans the test cases on GPT‑6.2 Sol and runs them in parallel, with GPT‑6 Luna handling actions. Engineers can then hand the bugs to Codex for a fix and ask Mo to retest once it ships.
+To see how many real bugs Mo catches compared with other agents, Momentic built QA Bench, a public benchmark. Agents were tasked with testing four popular open-source apps with the same brief and time limit and no access to the source code, and their reports are scored against bugs labeled by humans. In the benchmark, Mo ended up finding 4.6x as many labeled bugs as Claude Code’s best setup.
+How Momentic’s agents work together
+Momentic started with agents built for single jobs, like Locator to find the right element on a page and Assertion to check whether an expected condition is true. Those early agents are now the foundation for everything Momentic builds, including Mo.
+Today, Momentic’s product consists of more than two dozen sub-agents, each specialized in a different part of testing: visual understanding, functional correctness evaluation, element grounding, video reasoning, and more.
+Mo relies on many of them. In a single session, its agents plan test cases, drive the app, judge whether what happened matches what should have happened, and reproduce each bug before reporting it. OpenAI models run underneath, from the agents handling each click to the reasoning that decides what to test next.
+Running tests, diagnosing failures, and making repairs
+Momentic’s self-maintaining approach centers around three agents: AI action, failure categorization, and autohealing.
+With the AI Action agent, an engineer simply states a goal. The agent then determines the steps and adapts to the current interface. A command like “log in with these credentials” can work whether the flow takes three clicks or five because the agent follows the goal as the interface changes. The current version of this agent, AI Action V3, plans flows, caches resolved steps, and self-heals on failure, all the while making sure user intent is preserved and no regressions get through.
+When a test fails, the cause could be a product bug, an expected UI change, a third-party outage, an unstable dependency, or a test that no longer matches the intended behavior. Momentic’s categorization agent examines screenshots and logs to give the team a clearer signal of the issue.
+When Momentic detects an expected product change, the autohealing agent updates the test to match the intended state. These agents run workflows that may take several minutes, use multiple tools, inspect changing product states, and bring in a person when needed.
+From bugs to regression tests
+Even after Mo finds a bug and the fix ships, it can come back with the next refactor and nobody notices until a customer does. That’s why Mo doesn’t stop at finding bugs. When it finds one in a critical user flow, engineers can ask it to turn that bug into a regression test.
+Mo can write, run, and maintain the classic regression tests that check a product’s core flows every time a team ships. Those tests cache their resolved steps after the first run, so repeated runs stay fast and cheap. When the product changes, Mo updates them instead of leaving engineers to fix them by hand, fully closing the loop so they can keep building.
+Keeping testing in step with AI development
+Momentic’s first generation of AI-native testing helped teams create tests faster and run shorter testing cycles compared with traditional tools. But as more teams adopt AI coding tools, Momentic saw a new reliability problem emerging: the verification layer has to become more autonomous too.
+If teams can generate and ship code faster, they need systems that can keep up with the pace of product change without creating a maintenance burden somewhere else.
+Momentic addresses that maintenance burden by adapting tests as products change and distinguishing real bugs from failures caused by UI changes or third-party outages.
+For Momentic, the goal is to give engineers confidence in what they ship without making them spend their days writing and maintaining tests. With OpenAI models powering its agents, Momentic has built the verification layer that’s critical for every software factory.
+OpenAI <3 startups
+Join the community
+Start building
+(opens in a new window)
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Keep reading
+View all
+Netomi unlocks the agentic web for the enterprise",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-02,OpenAI-Blog,company_rss,,ok,132abe64b7fc263bdbdc1f792c8ba6b36504d75365cf18fecf21534b6c8ec950,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-04 10:10:50,2026-12-04 10:12:40,corporate_blog,tech,OpenAI,"产品发布, 模型能力, 行业应用"
 74347590b2aa50c96ddb5a10c6fc258a6c042d5aa6afb07bcf5aace673b8cceb,OpenAI and AWS expand partnership at re:Invent,https://openai.com/index/openai-aws-reinvent-2026,OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.,"December 1, 2026
 Company
 Security
@@ -23031,9 +23712,9 @@ OpenAI
 Keep reading
 View all
 ChatGPT’s expanding world of work",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,ok,f4a8e88900524d6715aeeac0646b1213116353f6a06896bc0a699cb02a03f352,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-11-21 16:33:01,corporate_blog,governance,OpenAI,"安全治理, 行业应用, 合作生态"
-a8ca63af2802794a159d19cef8fc387fe0ef84ad70c9623320f632c3feffc3b8,See PR scans in action,https://openai.com/business/learn/pr-scans-demo,Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),54df9371f6c683f138d7b9b9cf83d4f0e73347d8dae3f2f2daf007f4f25da69b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-03 06:51:54,corporate_blog,tech,OpenAI,行业应用
-4c31760ad439ca2996f1a78563685a29c0b368045fd8f0ea749e63e9eac7551a,Explore the Codex Security Plugin,https://openai.com/business/learn/codex-security-plugin-demo,"Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),97c221e519e9e93d0fdbe67ee060730005ed1a9f59b999535d0aa1df2f1a345e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-03 06:51:57,corporate_blog,governance,OpenAI,"安全治理, 行业应用"
-5cb37a3c106dab4ebd2a1b7f3e0840fe753ad73f022c1a0019ba14c6adb1c12a,Get started with Daybreak Blue,https://openai.com/business/learn/daybreak-blue-onboarding-demo,"Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3ddf7e63122481fabe78437de94af1c06b070d632b9617676f99c35cbb3f7331,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-03 06:51:59,corporate_blog,tech,OpenAI,公司动态
+a8ca63af2802794a159d19cef8fc387fe0ef84ad70c9623320f632c3feffc3b8,See PR scans in action,https://openai.com/business/learn/pr-scans-demo,Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),54df9371f6c683f138d7b9b9cf83d4f0e73347d8dae3f2f2daf007f4f25da69b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-04 10:12:17,corporate_blog,tech,OpenAI,行业应用
+4c31760ad439ca2996f1a78563685a29c0b368045fd8f0ea749e63e9eac7551a,Explore the Codex Security Plugin,https://openai.com/business/learn/codex-security-plugin-demo,"Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),97c221e519e9e93d0fdbe67ee060730005ed1a9f59b999535d0aa1df2f1a345e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-04 10:12:20,corporate_blog,governance,OpenAI,"安全治理, 行业应用"
+5cb37a3c106dab4ebd2a1b7f3e0840fe753ad73f022c1a0019ba14c6adb1c12a,Get started with Daybreak Blue,https://openai.com/business/learn/daybreak-blue-onboarding-demo,"Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3ddf7e63122481fabe78437de94af1c06b070d632b9617676f99c35cbb3f7331,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-04 10:12:22,corporate_blog,tech,OpenAI,公司动态
 56a04d9db14e347ac1a5c1aa5c78826cf70db485adf5d499f133951bbc798a42,The Silent Consensus,https://openai.com/index/the-silent-consensus,"Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.","November 18, 2026
 Intelligence Age
 The Silent Consensus
@@ -85991,7 +86672,7 @@ OpenAI
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-20,OpenAI-Blog,company_rss,AI,ok,aa119ced0b81942765d0ed813632caf35d059f96bfc6c0340d955f5c48d92d6f,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,合作生态
-1c7563a890cd36f38301aa1009b0111caf9ffcce2f554013d780a5d142bae90d,Using Codex across the software development lifecycle,https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle,Watch a webinar on using Codex across the software development lifecycle.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-20,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),886e39fbcbc21d284c73ec774cc2dd9b3f2b3e2458e896d922f913ac01157a00,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:29,corporate_blog,tech,OpenAI,其他
+1c7563a890cd36f38301aa1009b0111caf9ffcce2f554013d780a5d142bae90d,Using Codex across the software development lifecycle,https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle,Watch a webinar on using Codex across the software development lifecycle.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-20,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),886e39fbcbc21d284c73ec774cc2dd9b3f2b3e2458e896d922f913ac01157a00,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:10:52,corporate_blog,tech,OpenAI,其他
 a7b0e5ffd08243a3da1d76ce5fc1d156b788222597f97c27dd2859fa020b199d,Early experiments in accelerating science with GPT-5,https://openai.com/index/accelerating-science-gpt-5,"OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science. Explore how AI and researchers collaborate to generate proofs, uncover new insights, and reshape the pace of discovery.","November 20, 2025
 Research
 Publication
@@ -86615,7 +87296,7 @@ OpenAI
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,"AI, AI-",ok,62137af99c49c36264bac4ce9b418b7431b497e9e9589a08d5b1bb7455caf039,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力, 合作生态"
-73331906da7ed6af3f7356f471bce8b542ac05ccc363ef5eddaeb5a8d16baefd,How OpenAI uses ChatGPT Atlas at work,https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work,Watch a webinar on how OpenAI uses ChatGPT Atlas at work.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),12b5a14bcbcc39869d86c2301434f824c4fca93967b304fd8eb26c87a936623b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:32,corporate_blog,tech,OpenAI,模型能力
+73331906da7ed6af3f7356f471bce8b542ac05ccc363ef5eddaeb5a8d16baefd,How OpenAI uses ChatGPT Atlas at work,https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work,Watch a webinar on how OpenAI uses ChatGPT Atlas at work.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),12b5a14bcbcc39869d86c2301434f824c4fca93967b304fd8eb26c87a936623b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:10:55,corporate_blog,tech,OpenAI,模型能力
 5aa25ba60b34471323c6e9ea8cb7c745628175d9570aade963920eb41d4de227,OpenAI named Emerging Leader in Generative AI,https://openai.com/index/gartner-2025-emerging-leader,"OpenAI has been named an Emerging Leader in Gartner’s 2025 Innovation Guide for Generative AI Model Providers. The recognition reflects our enterprise momentum, with over 1 million companies building with ChatGPT.","November 17, 2025
 Company
 OpenAI named Emerging Leader in Generative AI
@@ -94804,10 +95485,10 @@ OpenAI
 Keep reading
 View all
 Introducing the Rosalind Academic Plan",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,ok,484380626f2de8e582cf628e96f62f8160435395c0544554eb6ed22b9dcec9a3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-58be587423b944d2a9b2bc76adae6826670eab7bca618f6a498b63717256218f,Coding and design with GPT-5,https://openai.com/index/gpt-5-coding-design,Learn how GPT-5 unlocks new possibilities in coding and design.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ff625bc07479508b68e20f22405d3441370a8d839b76b275c54eaaac3a2339c6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:34,corporate_blog,tech,OpenAI,模型能力
-77c7a8f01c9296137fee7abb08aa98979a61a68a87baed6482289ac30ee0bf36,Creative writing with GPT-5,https://openai.com/index/gpt-5-creative-writing,Learn how GPT-5 assists with creative writing.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),a3e712284d39234b15ddd7154d18ea59a7f85bcb9556688bf3a7f2e9944c3577,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:37,corporate_blog,tech,OpenAI,模型能力
-9ee66b751b8416c685c1be170c78ce1ddbd61c3f0a9bb66c65856e9b5bf03606,Medical research with GPT-5,https://openai.com/index/gpt-5-medical-research,Learn how GPT-5 is used for medical research.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),95d5aa938bdc26d411cb5c72f540c1e284f305fc0f51953864cf35ac0b27f1f3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:40,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-4ed0fef73380a7efe8717225b8a548549f4528f086f40f83e6b3461469efe510,First look at GPT-5,https://openai.com/index/gpt-5-first-look,See how a group of leading developers use GPT-5 for the first time.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),7c6a6038f5866b98d2118c33de22f01f5178395b1a87f49d7f27c32bcb9eca83,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:42,corporate_blog,tech,OpenAI,模型能力
+58be587423b944d2a9b2bc76adae6826670eab7bca618f6a498b63717256218f,Coding and design with GPT-5,https://openai.com/index/gpt-5-coding-design,Learn how GPT-5 unlocks new possibilities in coding and design.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ff625bc07479508b68e20f22405d3441370a8d839b76b275c54eaaac3a2339c6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:10:57,corporate_blog,tech,OpenAI,模型能力
+77c7a8f01c9296137fee7abb08aa98979a61a68a87baed6482289ac30ee0bf36,Creative writing with GPT-5,https://openai.com/index/gpt-5-creative-writing,Learn how GPT-5 assists with creative writing.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),a3e712284d39234b15ddd7154d18ea59a7f85bcb9556688bf3a7f2e9944c3577,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:00,corporate_blog,tech,OpenAI,模型能力
+9ee66b751b8416c685c1be170c78ce1ddbd61c3f0a9bb66c65856e9b5bf03606,Medical research with GPT-5,https://openai.com/index/gpt-5-medical-research,Learn how GPT-5 is used for medical research.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),95d5aa938bdc26d411cb5c72f540c1e284f305fc0f51953864cf35ac0b27f1f3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:02,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+4ed0fef73380a7efe8717225b8a548549f4528f086f40f83e6b3461469efe510,First look at GPT-5,https://openai.com/index/gpt-5-first-look,See how a group of leading developers use GPT-5 for the first time.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),7c6a6038f5866b98d2118c33de22f01f5178395b1a87f49d7f27c32bcb9eca83,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:05,corporate_blog,tech,OpenAI,模型能力
 7b1a6c28489a9f4c23eadbade8d9afedd3c6d95b89b4e68b0f339ff4da46b4ab,Introducing GPT-5,https://openai.com/index/introducing-gpt-5,"We are introducing GPT‑5, our best AI system yet. GPT‑5 is a significant leap in intelligence over all our previous models, featuring state-of-the-art performance across coding, math, writing, health, visual perception, and more.","August 7, 2025
 Release
 Product
@@ -94971,8 +95652,8 @@ Aaditya Singh, Adam Fry, Adam Perelman, Adam Tart, Adi Ganesh, Ahmed El-Kishky, 
 Keep reading
 View all
 Introducing the Rosalind Academic Plan",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,AI,ok,a914ffa52178c697b51dfa19a40482ea2d345c7a55ca554c46b430e997c61e88,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,模型能力
-8ec5884dd3149b7fd66f5d611094ee8c4e5a15110dfb02a538f6914759ca00af,How Amgen uses GPT-5,https://openai.com/index/gpt-5-amgen,Learn how Amgen uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),14d24893393082b24dc78f9a8a4e68f625f3aa4a0e785119ddcd97f8f624d0ea,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:44,corporate_blog,tech,OpenAI,模型能力
-4536831826e1b4ed849b5c9db2ff0f6162f32b1f7f5acff1e32582001789e05f,How Cursor uses GPT-5,https://openai.com/index/gpt-5-cursor,Learn how Cursor uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),296584607d82464b5c153ed20968338e0fd704c4e141620e89ec4c4110bc0736,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:47,corporate_blog,tech,OpenAI,模型能力
+8ec5884dd3149b7fd66f5d611094ee8c4e5a15110dfb02a538f6914759ca00af,How Amgen uses GPT-5,https://openai.com/index/gpt-5-amgen,Learn how Amgen uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),14d24893393082b24dc78f9a8a4e68f625f3aa4a0e785119ddcd97f8f624d0ea,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:07,corporate_blog,tech,OpenAI,模型能力
+4536831826e1b4ed849b5c9db2ff0f6162f32b1f7f5acff1e32582001789e05f,How Cursor uses GPT-5,https://openai.com/index/gpt-5-cursor,Learn how Cursor uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),296584607d82464b5c153ed20968338e0fd704c4e141620e89ec4c4110bc0736,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:10,corporate_blog,tech,OpenAI,模型能力
 5cfd818f5f77de72f7daf9fbeb9e459248b960a22e9f8c75129a85a257a52beb,From hard refusals to safe-completions: toward output-centric safety training,https://openai.com/index/gpt-5-safe-completions,"Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.","August 7, 2025
 Safety
 Release
@@ -95173,7 +95854,7 @@ OpenAI
 Keep reading
 View all
 Disrupting AI-enabled “false front” operations",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,ok,96cff4755e1d305b9de2152a9a41314c2f540bd270976d40ee938b9d054991f8,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-3bfd210d2bd867124c6b38a893db9f574527cbfc585fd64cb4b67316cbc43b22,GPT-5: Our best model for work,https://openai.com/business/learn/gpt-5-our-best-model-for-work,"Watch a GPT-5 demo for work showing how the model can analyze feedback, create a product plan and prototype, and summarize next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),93bb10efda8df71ad00d63ed9a4db7f16987476d6f92ee518ed7f45f38c5ba3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:49,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+3bfd210d2bd867124c6b38a893db9f574527cbfc585fd64cb4b67316cbc43b22,GPT-5: Our best model for work,https://openai.com/business/learn/gpt-5-our-best-model-for-work,"Watch a GPT-5 demo for work showing how the model can analyze feedback, create a product plan and prototype, and summarize next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),93bb10efda8df71ad00d63ed9a4db7f16987476d6f92ee518ed7f45f38c5ba3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:12,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
 398200b8622eb84a990e8a6bf45ec04a1d9164cda905fb0f193c6a8cd1434e84,Providing ChatGPT to the Entire U.S. Federal Workforce,https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce,"Today, OpenAI for Government is announcing a new partnership with the U.S. General Services Administration (GSA) to launch a transformative initiative. For the next year, ChatGPT Enterprise will be available to the entire federal executive branch workforce at essentially no cost.","August 6, 2025
 Company
 Global Affairs
@@ -95224,7 +95905,7 @@ gov-gtm@openai.com
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-06,OpenAI-Blog,company_rss,,ok,1280a9fb4d3da5059c6b2486576750c394a7b6bb18322c41987788c227cbc327,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"政府合作, 产品发布, 模型能力, 行业应用, 合作生态"
-76baf4c8b6f36072d80f41a51230ceccda0ee6e5db0383f929fac38da08a6465,Delegate work to ChatGPT agent,https://openai.com/business/learn/delegate-work-to-chatgpt-agent,"Watch a ChatGPT agent demo showing how it can research, code, and take action online to complete a business plan in minutes.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-06,OpenAI-Blog,company_rss,agent,failed:正文过短(疑似反爬或空页),2910c108ac64cd940a376ed779a7c9fa7a71475beb757cf8faf96ff5035a6f89,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:52,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+76baf4c8b6f36072d80f41a51230ceccda0ee6e5db0383f929fac38da08a6465,Delegate work to ChatGPT agent,https://openai.com/business/learn/delegate-work-to-chatgpt-agent,"Watch a ChatGPT agent demo showing how it can research, code, and take action online to complete a business plan in minutes.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-06,OpenAI-Blog,company_rss,agent,failed:正文过短(疑似反爬或空页),2910c108ac64cd940a376ed779a7c9fa7a71475beb757cf8faf96ff5035a6f89,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:15,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
 a44ac8206dc5344a48a5e5095b8c01d69e0d52c29ed8ec7605f7542a269b6ed1,gpt-oss-120b & gpt-oss-20b Model Card,https://openai.com/index/gpt-oss-model-card,"We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license and our gpt-oss usage policy.","August 5, 2025
 Publication
 Safety
@@ -99416,11 +100097,11 @@ Yi-Ching Margaret Chen;
 Yohannes Endeshaw, MD;
 Zeitun Mohamed Abey, Medical doctor;
 Zinzi Bochaberi Gecheo",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-12,OpenAI-Blog,company_rss,AI,ok,0ab8f198530e87b1709b06b20ecb628d1156b3b0c0f8921b5ded906a72862067,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"政策法规, 安全治理, 模型能力, 行业应用, 公司动态"
-6f606e717e2d8d5ab33f0cb1cd266f9525f352d05dfe0f6245925f503c30109c,Personalize ChatGPT with custom instructions,https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions,"See how custom instructions help personalize ChatGPT for your role, preferences, and work.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-12,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),e96c690e537e04db7b9b68a833dc498f9ca55f98c48417b396193ca2f59cbb49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:54,corporate_blog,tech,OpenAI,模型能力
-8dd80b99369d307717d32de59cd7ed12cdbebfff94546630b339ab9ac1f5b0bf,Automate complex workflows with OpenAI o3,https://openai.com/business/learn/automate-complex-workflows-with-openai-o3,See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),b28f3d7072c4ad4f10e83a408d8b025bed54dbfea54fd8b10e27fa7b25100f3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:57,corporate_blog,tech,OpenAI,行业应用
-c6fe54d491418f69befb30658942be3874796912ebb0ed9d099593d1acfbeca3,Create on-brand visuals with image generation,https://openai.com/business/learn/create-on-brand-visuals-with-image-generation,"See how ChatGPT image generation helps create branded visuals and product mockups from prompts, sketches, or uploaded images.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),42062a445d9739722c44041e05a12eaa82fcf4ba81269b795f588f795ed9f3d3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:50:59,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-48ee8f5a44082259b694bc63ae122feafb6b2f15d837166d615c0f8a1378bba1,Collaborate and write with GPT-4o,https://openai.com/business/learn/collaborate-and-write-with-gpt-4o,"Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),be3fe01b0202003439959ed9d9166d27912f2b60bc8d2023f57f298fc9ab1220,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:02,corporate_blog,tech,OpenAI,"模型能力, 合作生态"
-343a9c029928a0c6495cd6736552e8b180876deb61e12d7de72c75a16cc6ba90,Connect internal knowledge from Google Drive,https://openai.com/business/learn/connect-internal-knowledge-from-google-drive,See how ChatGPT can connect to Google Drive to use internal knowledge and answer questions with relevant context.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ef54215aa94ccaf485bfdfeedd40ea0f254093870069d1f119a3f3a63e9bdab1,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:04,corporate_blog,tech,OpenAI,模型能力
+6f606e717e2d8d5ab33f0cb1cd266f9525f352d05dfe0f6245925f503c30109c,Personalize ChatGPT with custom instructions,https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions,"See how custom instructions help personalize ChatGPT for your role, preferences, and work.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-12,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),e96c690e537e04db7b9b68a833dc498f9ca55f98c48417b396193ca2f59cbb49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:17,corporate_blog,tech,OpenAI,模型能力
+8dd80b99369d307717d32de59cd7ed12cdbebfff94546630b339ab9ac1f5b0bf,Automate complex workflows with OpenAI o3,https://openai.com/business/learn/automate-complex-workflows-with-openai-o3,See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),b28f3d7072c4ad4f10e83a408d8b025bed54dbfea54fd8b10e27fa7b25100f3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:20,corporate_blog,tech,OpenAI,行业应用
+c6fe54d491418f69befb30658942be3874796912ebb0ed9d099593d1acfbeca3,Create on-brand visuals with image generation,https://openai.com/business/learn/create-on-brand-visuals-with-image-generation,"See how ChatGPT image generation helps create branded visuals and product mockups from prompts, sketches, or uploaded images.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),42062a445d9739722c44041e05a12eaa82fcf4ba81269b795f588f795ed9f3d3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:22,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+48ee8f5a44082259b694bc63ae122feafb6b2f15d837166d615c0f8a1378bba1,Collaborate and write with GPT-4o,https://openai.com/business/learn/collaborate-and-write-with-gpt-4o,"Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),be3fe01b0202003439959ed9d9166d27912f2b60bc8d2023f57f298fc9ab1220,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:25,corporate_blog,tech,OpenAI,"模型能力, 合作生态"
+343a9c029928a0c6495cd6736552e8b180876deb61e12d7de72c75a16cc6ba90,Connect internal knowledge from Google Drive,https://openai.com/business/learn/connect-internal-knowledge-from-google-drive,See how ChatGPT can connect to Google Drive to use internal knowledge and answer questions with relevant context.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ef54215aa94ccaf485bfdfeedd40ea0f254093870069d1f119a3f3a63e9bdab1,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:27,corporate_blog,tech,OpenAI,模型能力
 f689ffeb721ce381f7f919feda16d64f6eeb0377d3ac095376fb68b4ee50c12f,OpenAI Expands Leadership with Fidji Simo,https://openai.com/index/leadership-expansion-with-fidji-simo,Read the message Sam shared with the company earlier today.,"May 7, 2025
 Company
 OpenAI Expands Leadership with Fidji Simo
@@ -100000,8 +100681,8 @@ We are grateful to everyone who’s spoken up about this. It’s helping us buil
 2025
 Author
 OpenAI",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-29,OpenAI-Blog,company_rss,,ok,f7a85785904e5650a5d92ab1909897c94136d48d9b211986086bcd1839f9329a,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-e7e7941a547cae04c5d2d1fb36a99d93aaa1c72e3e53492dd87e2fb8845f8a32,New in ChatGPT for Business: April 2025,https://openai.com/business/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:07,corporate_blog,tech,OpenAI,模型能力
-9dabfaebae0a051dc6fd55d04f711d19ee249cce7a1dd89c807d68ce584c4429,New in ChatGPT for Business: April 2025,https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-03 06:51:47,corporate_blog,tech,OpenAI,模型能力
+e7e7941a547cae04c5d2d1fb36a99d93aaa1c72e3e53492dd87e2fb8845f8a32,New in ChatGPT for Business: April 2025,https://openai.com/business/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:30,corporate_blog,tech,OpenAI,模型能力
+9dabfaebae0a051dc6fd55d04f711d19ee249cce7a1dd89c807d68ce584c4429,New in ChatGPT for Business: April 2025,https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-04 10:12:10,corporate_blog,tech,OpenAI,模型能力
 675ae2f9994f245ccf10c09aa253e63cd12c119256abb5173591b0045e60be48,Introducing our latest image generation model in the API,https://openai.com/index/image-generation-api,"Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.","April 23, 2025
 Product
 Introducing our latest image generation model in the API
@@ -101090,9 +101771,9 @@ Applied and scaling contributors
 Adam Walker, Ali Kamali, Alvin Wan, Andy Wang, Angad Singh, Ben Leimberger, Beth Hoover, Brian Yu, Charlie Jatt, Chen Ding, Cheng Chang, Daniel Kappler, Dinghua Li, Felipe Petroski Such, Janardhanan Vembunarayanan, Joseph Florencio, Kevin King, Larry Lv, Lin Yang, Linden Li, Manoli Liodakis, Mark Hudnall, Nikunj Handa, Olivier Godement, Ryszard Madej, Sean Chang, Sean Fitzgerald, Sherwin Wu, Siyuan Fu, Stanley Hsieh, Thibault Sottiaux, Yunxing Dai, Yutian Liu
 Sales, Marketing, Comms & Design
 Andy Wood, Ashley Tyra, Cary Hudson, Dana Palmie, Jessica Shieh, Justin Wang, Karan Sekhri, Katie Kim, Kendal Simon, Laura Peng, Leher Pathak, Lindsay McCallum, Matt Nichols, Nick Pyne, Noah MacCallum, Oona Gleeson, Pranav Deshpande, Rishabh Aggarwal, Scott Ethersmith, Shaokyi Amdo, Stephen Gutierrez, Tabarak Khan, Terry Lee, Thomas Degry, Veit Moeller, Yara Khakbaz",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-14,OpenAI-Blog,company_rss,,ok,b827d057596cef08d93556e5814842a21b67678900ead52133cb9d1a3c6559fa,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"产品发布, 模型能力, 公司动态"
-2351a5876b8206d7d42bf3a7b91fd6df8481f129be33c84fd4a7c5fe64ea3823,Market research with ChatGPT,https://openai.com/business/learn/market-research-with-chatgpt,"See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),8677f50731c9a140054317c3b81127d9302573e899f37c161a47f08c1c2fd40e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:09,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-b7b2d45167c1b0be07f2d5425e557a9c26faf39fd9aa0a9908a81aa290c97850,Creating a contextual workspace in ChatGPT,https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt,"Discover how ChatGPT Projects helps organize files, save context, and keep conversations consistent across workstreams.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),0e9697729bcbffcf2fe2d61fd01d7cdb88ff0e3e992203c5165e3ffe490ed9d4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:12,corporate_blog,tech,OpenAI,模型能力
-8a0e01829ffa47daaa8f49fcd7fd53b4d6d3640a1494b148c56a69ec77b08083,Prototyping with canvas in ChatGPT,https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt,See how to go from a product requirements document to a working HTML/React prototype using canvas in ChatGPT.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),f86d80a91a65678c4111b6f268b25d81cc4824ca5b0620ae88120b48a9bfe348,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:14,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+2351a5876b8206d7d42bf3a7b91fd6df8481f129be33c84fd4a7c5fe64ea3823,Market research with ChatGPT,https://openai.com/business/learn/market-research-with-chatgpt,"See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),8677f50731c9a140054317c3b81127d9302573e899f37c161a47f08c1c2fd40e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:32,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+b7b2d45167c1b0be07f2d5425e557a9c26faf39fd9aa0a9908a81aa290c97850,Creating a contextual workspace in ChatGPT,https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt,"Discover how ChatGPT Projects helps organize files, save context, and keep conversations consistent across workstreams.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),0e9697729bcbffcf2fe2d61fd01d7cdb88ff0e3e992203c5165e3ffe490ed9d4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:35,corporate_blog,tech,OpenAI,模型能力
+8a0e01829ffa47daaa8f49fcd7fd53b4d6d3640a1494b148c56a69ec77b08083,Prototyping with canvas in ChatGPT,https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt,See how to go from a product requirements document to a working HTML/React prototype using canvas in ChatGPT.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),f86d80a91a65678c4111b6f268b25d81cc4824ca5b0620ae88120b48a9bfe348,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:37,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
 42c33b25df9e464a94bb61a041c168675eac7576020e8675efbff3b1967b4427,BrowseComp: a benchmark for browsing agents,https://openai.com/index/browsecomp,BrowseComp: a benchmark for browsing agents.,"April 10, 2025
 Publication
 Release
@@ -101206,10 +101887,10 @@ The first cohort will focus on startups who will help lay the foundations of the
 If you are a company that is interested in participating in the OpenAI Pioneers Program, please fill out the form below. We look forward to hearing from you.
 Authors
 OpenAI",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-09,OpenAI-Blog,company_rss,,ok,2edad40232de8d5739f124100d1ba14df210d6d2d96d4e061d0edabc6023bad5,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:11:38,corporate_blog,tech,OpenAI,其他
-8cb8368f2dde4c176ff7aa4b5999346f99324846f0b4accc84e037f12d2364eb,Writing with canvas in ChatGPT,https://openai.com/business/learn/writing-with-canvas-in-chatgpt,"See how canvas in ChatGPT helps turn notes, transcripts, and rough drafts into polished writing.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),4e3cb0ca2d4273c92aae285a0e6647a6a86956cfadf32877cfed1c6bac35d939,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:17,corporate_blog,tech,OpenAI,模型能力
-96c69e5d6db31d47d1cafd5f8f27b200f9aee95c6c69325d0577e2c1d3c40d9f,Vision and voice in ChatGPT,https://openai.com/business/learn/vision-and-voice-in-chatgpt,See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more naturally.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,multimodal,failed:正文过短(疑似反爬或空页),45f1cc5d17f2d2dddcd9191afb268aed3379e428cf40c25d39583eb0112f4af4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:19,corporate_blog,tech,OpenAI,模型能力
-a337939559fa412bea865c2b6cfe10931133582330576262416b192df7c02717,Shipping code to your IDE with ChatGPT,https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt,See how ChatGPT can help move generated code into your IDE to speed up development workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),47b597317d3f9fc6751275a836aa1e7afe73f84437b44bca406e923a7765cb1c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:22,corporate_blog,tech,OpenAI,"模型能力, 行业应用"
-465f9a246e5d67a55304d388f93958eb48edfc3e1832af18ea096d83cffab608,Strategic planning with ChatGPT,https://openai.com/business/learn/strategic-planning-with-chatgpt,"See how ChatGPT can support strategic planning by analyzing context, generating options, and turning decisions into next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),96aeeec53efea7acf42165e8abf6bb106a1f9b0f02ff1d3f837daabdc86b3508,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:24,corporate_blog,tech,OpenAI,模型能力
+8cb8368f2dde4c176ff7aa4b5999346f99324846f0b4accc84e037f12d2364eb,Writing with canvas in ChatGPT,https://openai.com/business/learn/writing-with-canvas-in-chatgpt,"See how canvas in ChatGPT helps turn notes, transcripts, and rough drafts into polished writing.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),4e3cb0ca2d4273c92aae285a0e6647a6a86956cfadf32877cfed1c6bac35d939,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:40,corporate_blog,tech,OpenAI,模型能力
+96c69e5d6db31d47d1cafd5f8f27b200f9aee95c6c69325d0577e2c1d3c40d9f,Vision and voice in ChatGPT,https://openai.com/business/learn/vision-and-voice-in-chatgpt,See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more naturally.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,multimodal,failed:正文过短(疑似反爬或空页),45f1cc5d17f2d2dddcd9191afb268aed3379e428cf40c25d39583eb0112f4af4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:42,corporate_blog,tech,OpenAI,模型能力
+a337939559fa412bea865c2b6cfe10931133582330576262416b192df7c02717,Shipping code to your IDE with ChatGPT,https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt,See how ChatGPT can help move generated code into your IDE to speed up development workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),47b597317d3f9fc6751275a836aa1e7afe73f84437b44bca406e923a7765cb1c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:45,corporate_blog,tech,OpenAI,"模型能力, 行业应用"
+465f9a246e5d67a55304d388f93958eb48edfc3e1832af18ea096d83cffab608,Strategic planning with ChatGPT,https://openai.com/business/learn/strategic-planning-with-chatgpt,"See how ChatGPT can support strategic planning by analyzing context, generating options, and turning decisions into next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),96aeeec53efea7acf42165e8abf6bb106a1f9b0f02ff1d3f837daabdc86b3508,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:47,corporate_blog,tech,OpenAI,模型能力
 81238798601688443db0533a2d9c904bce530b0705eb5ba76dc2e2004f052253,OpenAI’s EU Economic Blueprint,https://openai.com/global-affairs/openais-eu-economic-blueprint,"Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.","April 7, 2025
 Company
 Global Affairs
@@ -102085,8 +102766,8 @@ Uber enables outstanding on-demand experiences with AI
 Feb 20, 2025
 Fanatics Betting and Gaming uses AI to focus on the big picture
 Feb 13, 2025",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,AI,ok,69be0adae09644612627abca3702c4afc5893cb2ca0d143240accde49cee30b3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"行业应用, 公司动态"
-df3a75b10e1a98702f6bd03bd0e6e87044cc8165e58f0e5a3eddc03249e31e45,New in ChatGPT for Business: March 2025,https://openai.com/business/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:27,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-67b47f7b6a07b25e0bc9874f3d857294a5064421e6a3027fcb892508b78e3772,New in ChatGPT for Business: March 2025,https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-03 06:51:49,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+df3a75b10e1a98702f6bd03bd0e6e87044cc8165e58f0e5a3eddc03249e31e45,New in ChatGPT for Business: March 2025,https://openai.com/business/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:50,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+67b47f7b6a07b25e0bc9874f3d857294a5064421e6a3027fcb892508b78e3772,New in ChatGPT for Business: March 2025,https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-04 10:12:12,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
 22f5a2bbd46b45651ae41fc10cf2c42eeac8f4568e515e824936253934d3efa4,The court rejects Elon’s latest attempt to slow OpenAI down,https://openai.com/index/court-rejects-elon,"We welcome the court’s March 4, 2025, decision rejecting Elon Musk’s latest attempt to slow down OpenAI for his personal benefit.","March 14, 2025
 Company
 The court rejects Elon’s latest attempt to slow OpenAI down
@@ -107006,8 +107687,8 @@ Lyndon Barrois & Sora
 As of April 26, 2026, the Sora product is no longer available.
 ""It’s allowing you to make content to bypass the traditional ways of having to go through a studio and go through all these things. You can do this now just sitting there, having your vision and your imagination just run wild.""
 Lyndon Barrois, Artist",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,ok,bcb37af21096444ef7fbc7cf5a97cad2f9f989fd98ddb5af1c4b9bca06bf0e58,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,其他
-37b4d783b3065b5e238fb331c3af5eae623c42bf7303a712bbc3fbae8774b753,Vallée Duhamel & Sora,https://openai.com/index/sora-vallee-duhamel,Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3527cc2a0597ce2c9f2f22d98fd3dbf9ed05c4be430025b9a86f2423ba5f4e73,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:29,corporate_blog,tech,OpenAI,其他
-e88556624ba9683edfb3b04349989e2814ca66fd5a72d67430798bf6961cf5f3,Put AI to work for your product team,https://openai.com/index/put-ai-to-work-for-your-product-team,Put AI to work for your product team,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),9bd37abef4a51d7787507dc5f5799958df07d4adea79893e8a3eafb0bee75453,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:32,corporate_blog,tech,OpenAI,产品发布
+37b4d783b3065b5e238fb331c3af5eae623c42bf7303a712bbc3fbae8774b753,Vallée Duhamel & Sora,https://openai.com/index/sora-vallee-duhamel,Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3527cc2a0597ce2c9f2f22d98fd3dbf9ed05c4be430025b9a86f2423ba5f4e73,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:52,corporate_blog,tech,OpenAI,其他
+e88556624ba9683edfb3b04349989e2814ca66fd5a72d67430798bf6961cf5f3,Put AI to work for your product team,https://openai.com/index/put-ai-to-work-for-your-product-team,Put AI to work for your product team,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),9bd37abef4a51d7787507dc5f5799958df07d4adea79893e8a3eafb0bee75453,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:55,corporate_blog,tech,OpenAI,产品发布
 ba311d26efdbde13681ebf1f099cfe1cc610473ba14fdb2a1b8a6066486048c3,Sora System Card,https://openai.com/index/sora-system-card,"Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is designed to give people expanded tools for storytelling and creative expression.","December 9, 2024
 Publication
 Safety
@@ -108529,7 +109210,7 @@ Creating agent and human collaboration with GPT 4o
 Oct 1, 2024
 Minnesota’s Enterprise Translation Office uses ChatGPT to bridge language gaps
 Sep 26, 2024",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-31,OpenAI-Blog,company_rss,,ok,ad6d8bcc52950fa60427a2fe66b11a5071fb47a0588fdca1f06e56a3d7c3d17c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"模型能力, 行业应用"
-e7a0c343e531b8b1ca07efad6197c9b1fdac4d975423c47269e8828292ae5eb0,Put AI to work for marketing teams,https://openai.com/business/put-ai-to-work-for-marketing-teams,Put AI to Work for Marketing Teams,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-31,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),e42a21cd531e7aab9a92d0acc4f5aaf80f24d0bffdc2ccb980c224ede0b43aab,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:34,corporate_blog,tech,OpenAI,其他
+e7a0c343e531b8b1ca07efad6197c9b1fdac4d975423c47269e8828292ae5eb0,Put AI to work for marketing teams,https://openai.com/business/put-ai-to-work-for-marketing-teams,Put AI to Work for Marketing Teams,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-31,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),e42a21cd531e7aab9a92d0acc4f5aaf80f24d0bffdc2ccb980c224ede0b43aab,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:11:57,corporate_blog,tech,OpenAI,其他
 7a25906417295196fabb8848c03396f15a62d432150a2d7bb780118b8fd76f44,Introducing SimpleQA,https://openai.com/index/introducing-simpleqa,"A factuality benchmark called SimpleQA that measures the ability for language models to answer short, fact-seeking questions.","October 30, 2024
 Publication
 Introducing SimpleQA
@@ -110073,7 +110754,7 @@ Global
 Cyber operations
 Author
 OpenAI",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-01,OpenAI-Blog,company_rss,AI,ok,4527319a714da97040171fd27b193a90bae5583e72cf390dec1705c0e089add8,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,科学研究
-faf3d5cb6d0727e1045c68f1bc7170db5446c16e29e6c84781ede890aa91424c,Put AI to work: Automate and scale financial operations,https://openai.com/business/put-ai-to-work-automate-and-scale-financial-operations,Put AI to work: Automate and Scale Financial Operations,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-30,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),adadf3a3f773793f5755f31b4dd406f4dd4e066bb5b7d19108702cd9e046e91c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:37,corporate_blog,tech,OpenAI,其他
+faf3d5cb6d0727e1045c68f1bc7170db5446c16e29e6c84781ede890aa91424c,Put AI to work: Automate and scale financial operations,https://openai.com/business/put-ai-to-work-automate-and-scale-financial-operations,Put AI to work: Automate and Scale Financial Operations,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-30,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),adadf3a3f773793f5755f31b4dd406f4dd4e066bb5b7d19108702cd9e046e91c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:12:00,corporate_blog,tech,OpenAI,其他
 5117c248acdcdcd1fad954b57030863e317bf3fcc5ac423bc14cd2765cec27cb,Upgrading the Moderation API with our new multimodal moderation model,https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model,"We’re introducing a new model built on GPT-4o that is more accurate at detecting harmful text and images, enabling developers to build more robust moderation systems.","September 26, 2024
 Product
 Upgrading the Moderation API with our new multimodal moderation model
@@ -110883,7 +111564,7 @@ Catherine Brownstein: OpenAI o1 & Genetics
 Say hello to OpenAI o1—a new series of AI models designed to spend more time thinking before they respond. This new series of AI models can reason through complex tasks and solve harder problems than previous models in science, coding, and math.
 ""It’s impossible to be an expert in every single gene. There’s 20,000 genes, you can’t keep everything straight. But AI can.""
 Catherine Brownstein, Geneticist",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-12,OpenAI-Blog,company_rss,,ok,b471f5a0acc8f3c6b8a3eb7c9d415a38a7b1f4fe3801a89976c8b8cdf84fa0c8,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,其他
-1393c8d65ba6393074fdb0023cff98b4bca9872807a5c98aac10288c06ce4bd4,Put AI to work: Lessons from hundreds of successful deployments,https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments,Put AI to Work: Lessons from Hundreds of Successful Deployments,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-10,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),28571821beeaacfe5e0c11f906331113206611a16d5791b0fc5e37a07a287f4c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:39,corporate_blog,tech,OpenAI,行业应用
+1393c8d65ba6393074fdb0023cff98b4bca9872807a5c98aac10288c06ce4bd4,Put AI to work: Lessons from hundreds of successful deployments,https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments,Put AI to Work: Lessons from Hundreds of Successful Deployments,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-10,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),28571821beeaacfe5e0c11f906331113206611a16d5791b0fc5e37a07a287f4c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:12:02,corporate_blog,tech,OpenAI,行业应用
 48232f7da0632102717218d6e55c9777f1e0fc230c6d9e275602dc23754c2244,Using GPT-4 to deliver a new customer service standard,https://openai.com/index/ada,Ada uses GPT-4 to deliver a new customer service standard,"Ada uses GPT‑4 to deliver a new customer service standard
 Ada is fueling a
 $100B shift
@@ -111044,8 +111725,8 @@ Practitioners across disciplines meet regularly to share work on digital trust, 
 This mindset has translated to even more opportunities for students. “After seeing the impact of AI, we have introduced degrees at both the undergraduate and graduate level. We’ll soon start graduating students that will have the AI aptitude to make an immediate impact in whatever work they pursue,” says Gonick.
 Bring ChatGPT Edu to your campus
 Talk with our team",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,ok,95d55d3ea3de4e5ee179f3d96d29287ed930210343dd904f003d643114f61f26,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-d7dcfd363d0702ea2e08e7012c5f0456d5fb9b3c04487ca674d8f12ac1abfa90,Fine-tuning GPT-4o webinar,https://openai.com/business/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-03 06:51:42,corporate_blog,tech,OpenAI,模型能力
-45108b5d56985b94a29807b0bb4c00374860e3306d153f9c2a04d79adfd4c463,Fine-tuning GPT-4o webinar,https://openai.com/business/learn/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-03 06:51:52,corporate_blog,tech,OpenAI,模型能力
+d7dcfd363d0702ea2e08e7012c5f0456d5fb9b3c04487ca674d8f12ac1abfa90,Fine-tuning GPT-4o webinar,https://openai.com/business/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-04 10:12:05,corporate_blog,tech,OpenAI,模型能力
+45108b5d56985b94a29807b0bb4c00374860e3306d153f9c2a04d79adfd4c463,Fine-tuning GPT-4o webinar,https://openai.com/business/learn/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-04 10:12:15,corporate_blog,tech,OpenAI,模型能力
 2c660ca72b3857ed254d310bbf19778cf20355029fd0c82bb98d2f8099904748,OpenAI partners with Condé Nast,https://openai.com/index/conde-nast,Condé Nast,"August 20, 2024
 Company
 OpenAI partners with Condé Nast
@@ -122841,4 +123522,4 @@ Creating websites in minutes with AI Website Builder
 May 29, 2025
 Delivering LLM-powered health solutions
 Jan 4, 2024",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-03,OpenAI-Blog,company_rss,,ok,92051a82a7c898dbbd4a8d6c4c088e3540a936f49411ae3b2ea4c95951f2dc40,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,模型能力
-15c5de2221f2be6bfe21da14d42b35f4b0849919d2222f0e6b1bcc947753b467,Creating next-gen characters,https://openai.com/index/inworld-ai-DO-NOT-PUBLISH,Using GPT-3 to create the next generation of AI-powered characters.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-01,OpenAI-Blog,company_rss,"AI, AI-",failed:HTTP404,6cb36a3fb17bed700cfff2638a2abd18be7fe4f4f3e067ef6a4db43ae1185f49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-12-03 06:51:44,corporate_blog,tech,OpenAI,模型能力
+15c5de2221f2be6bfe21da14d42b35f4b0849919d2222f0e6b1bcc947753b467,Creating next-gen characters,https://openai.com/index/inworld-ai-DO-NOT-PUBLISH,Using GPT-3 to create the next generation of AI-powered characters.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-01,OpenAI-Blog,company_rss,"AI, AI-",failed:HTTP404,6cb36a3fb17bed700cfff2638a2abd18be7fe4f4f3e067ef6a4db43ae1185f49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-12-04 10:12:07,corporate_blog,tech,OpenAI,模型能力
