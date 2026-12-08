@@ -7680,7 +7680,98 @@ Your information will be used in accordance with
 Google's privacy policy.
 You may opt out at any time.
 Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-05-17,GoogleDeepMind-Blog,company_rss,,ok,066723629240134aaa7e16f488b6682af1a7cd46ec685f8808fcb743a4e70cd9,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-10-18 16:19:35,corporate_blog,tech,Google DeepMind,其他
-206a0b2f145683e608430406242c08fcc0d66e23a610015a40ed07caad0beaeb,Introducing Google Antigravity 2.0,https://deepmind.google/blog/introducing-google-antigravity-2-0/,,,GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-05-17,GoogleDeepMind-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ca79535ca8f188d6140dce039803840fed98d5b4cc2f17906f0bcc01f1b20643,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-12-07 17:56:15,corporate_blog,tech,Google DeepMind,其他
+206a0b2f145683e608430406242c08fcc0d66e23a610015a40ed07caad0beaeb,Introducing Google Antigravity 2.0,https://deepmind.google/blog/introducing-google-antigravity-2-0/,,"0:00 / 0:00
+Introducing Google Antigravity 2.0 - Blog
+blog
+Blog
+Introducing Google Antigravity 2.0 - Blog
+Introducing Google Antigravity 2.0
+The Antigravity Team
+Â·
+May 19, 2026
+Â·
+6 min read
+Share on X
+Share on Bluesky
+Share on LinkedIn
+Google Antigravity 2.0 is a new, standalone desktop application that fully delivers on a truly agent-optimized experience, available on macOS, Linux, and Windows (download
+here
+). Users interact with powerful agents both synchronously and asynchronously, and there is no IDE. While it retains many of the core principles of the Antigravity IDEâs Agent Manager surface, it is a completely separate desktop application. It is
+available to enterprises
+,
+powered by the latest Gemini models
+, and orchestrates agents
+capable of completing complex tasks
+.
+Let us walk through the high level of the new features and capabilities. For more demos and deep dives, check out
+this blog post
+.
+At the core is still an agent. You can synchronously have a conversation with an agent, view the artifacts it produces, and provide feedback directly on the artifacts to guide towards your desired outcomes:
+These agents are more powerful than before. Some new capabilities include:
+Dynamic subagents
+: The main agent can dynamically choose to define and invoke subagents to complete focused subtasks, thereby not polluting the main agentsâ context window and allowing for parallelism of work.
+Asynchronous task management
+: Tasks and commands are managed and can run asynchronously to not block the main agent from continuing its work.
+JSON hooks
+: You can now define hooks in a simple JSON format, allowing you to intercept and control the Antigravity agentâs behavior.
+A brand new way of interacting with agents in Antigravity 2.0 is through Scheduled Tasks, where you can define crons to trigger the invocation of Antigravity agents on a predefined schedule. No longer do you need to manually invoke every agent:
+Weâve also removed the tight coupling between agent and repository. Instead of agent conversations being grouped by âworkspaceâ (that is, repository), they are now grouped by âproject,â which can correspond to multiple folders and enforce its own agent settings and permissions. This allows you to let agents access more information and tackle more complex tasks, while still providing the knobs to put appropriate, specific guardrails.
+There is a whole list of new fun slash commands:
+/goal
+: Run until the specified task is completely finished, not asking for intermediate input from the user.
+/grill-me
+: Before starting to implement, ask questions back to align on the specific details of the plan.
+/schedule
+: Run an instruction as a one-time timer in the future or on some recurring schedule (using Scheduled Tasks).
+/browser
+: We heard the feedback that the agents were still not capable enough to determine exactly when to be using the browser. So for now, weâve made it such that an explicit slash command controls these behaviors. When used, the agent diligently uses the browser primitives, and when not, it ignores them.
+One favorite new feature is that the voice input (mic icon next to text input boxes) now does live transcription of your words, as opposed to collecting the raw audio file to pass into the model:
+Live voice transcription.
+And of course, there is a long list of UI polish and performance improvements to make Antigravity 2.0 the most powerful and intuitive way to work with agents: sidebar organization, standalone conversations, a sleek review flow for changes, new UI elements for all of the new agent capabilities, and much more.
+Again, check out
+this deep-dive
+into a number of the new features in Antigravity 2.0.
+Why a 2.0?
+When we launched the Google Antigravity IDE in November 2025, there was no agent-first GUI surface in the market. We wanted to prove that such a surface worked, at least for software development. So, while the core of the Antigravity IDE was a familiar agent-powered IDE, we introduced the Agent Manager, a second surface that stripped away much of the âIDEâ UI. This allowed users to focus on the agent conversations themselves, the artifacts the agents produced, and multi-agent management. Since that launch, millions of developers have adopted the Antigravity IDE, and this agent-first paradigm has become standard across the industry.
+However, we knew the following truths the entire time:
+At some point, coding would expand to knowledge work, both because the models would become better and because naturally there is a ceiling to the overall value we can provide users by accelerating
+just
+coding.
+In such a world, tying together an IDE and agent-first surface in a single application would be confusing and potentially daunting to those less familiar with code and IDEs. Even without this separation, we have been pleasantly surprised how many people have adopted the Agent Manager in the Antigravity IDE for such non-development tasks, but it is not particularly intuitive.
+The product, agent harness, and model layers all had to be co-optimized and co-developed, and while agentic coding is a necessary step towards general model intelligence, it is not sufficient.
+Weâve been busy in the last few months working on the following goals:
+Integrate the Antigravity product agent harness with the Gemini training and evaluation stacks
+Rearchitect the product to be agent-first from the ground up, independent of an IDE or other dev-specific concepts such as repositories
+Round out the Antigravity platform with more surfaces and tooling to be a complete offering (check out the launches for the
+Antigravity CLI
+, the
+Antigravity SDK
+, and more)
+Getting started with Antigravity 2.0
+If you are brand new to Google Antigravity, visit our
+download page
+.
+If you already have installed the Antigravity IDE, when that application next updates, it automatically updates to Antigravity 2.0. At this point, you are asked if you would like to still keep the Antigravity IDE, which is recommended for developers:
+Update screen from the Antigravity IDE to Antigravity 2.0.
+These two applications are differentiated on your machineâs dock by their icon background. Antigravity 2.0 has the logo on a white background while Antigravity IDE has the logo on top of a black grid:
+The Antigravity IDE
+Although Antigravity 2.0 is the future, we wonât disrupt your workflows right away. For now, both the Antigravity IDE application itself
+and
+the Agent Manager in the Antigravity IDE remain available. In an upcoming release, we plan to remove the Agent Manager from the Antigravity IDE, turning the IDE into a purely agent-powered IDE.
+We recommend dual-wielding Antigravity 2.0 with your IDE of choice, whether it is the Antigravity IDE or otherwise. Googlers have already been dual-wielding Antigravity 2.0 with a whole host of IDEs! Compatible extensions and plugins for other popular IDEs are coming shortly.
+Looking forward
+Alongside Antigravity 2.0, we have introduced a
+CLI
+,
+SDK
+,
+API
+, and more. We have built integrations with other Google products and tech stacks. And we have the momentum of the model and agent harness being co-optimized.
+This is just the beginning. We look forward to launching Remote Control, more product integrations, cloud-deployed agents, and much more.
+Download Antigravity App
+Share on X
+Share on Bluesky
+Share on LinkedIn",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-05-17,GoogleDeepMind-Blog,company_rss,,ok,ca79535ca8f188d6140dce039803840fed98d5b4cc2f17906f0bcc01f1b20643,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-12-08 20:04:10,corporate_blog,tech,Google DeepMind,其他
 ca73139c5d1d1d5de6b74ef5a5586ad344af1abce62fb619d8f6efcd1d94bb99,Gemini for Science: AI experiments and tools for a new era of discovery,https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery/,A collection of science tools and experiments to expand the scale and precision of scientific exploration.,"Gemini for Science: AI experiments and tools for a new era of discovery
 x.com
 Facebook
@@ -11672,6 +11763,86 @@ Introducing Gemini 3
 Gemini 3, our most intelligent model, combines all of Gemini’s capabilities together so you can bring any idea to life.
 See more
 Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2025-11-18,GoogleDeepMind-Blog,company_rss,,ok,98aca3f12c6c3c3007d0f72805d72642df808ca12d30822f0a2bcf1fff8480d3,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-10-18 16:19:35,corporate_blog,tech,Google DeepMind,其他
+b5b698b515966491aef7004b7e4417e799b540498ad5498d37bfb8b5a3b1057a,Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents,https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/,We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams. The post Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents appeared first on Meta Newsroom .,"Today, we’re introducing new parent alerts and educational campaigns to help families recognize and respond to sextortion scams. This builds on significant steps we
+announced
+last week, including automatically removing over 1.8 million suspected sextortion accounts from Nigeria and
+Côte d’Ivoire in the last three months, and partnering with law enforcement on a joint operation to fight sextortion criminals in West Africa.
+We’ll continue to aggressively fight sextortion scammers on our apps and prevent them from finding teens, but these scammers are determined and constantly try to get around our protections. That’s why it’s essential to
+help teens and their parents recognize a sextortion scam if they see one.
+Alerting Parents to Possible Sextortion Scams
+We’ve launched new alerts for supervising parents when their teen interacts with a possible sextortion scam account. These are accounts that show some similarities to those we’ve removed for sextortion, but where we haven’t seen evidence of violating behavior. These alerts
+let parents know what happened and provide ways to support their teen.
+The new parent alerts build on the Safety Notices we already send to teens to help them avoid sextortion scams. Now, when we send a teen any of the below Safety Notices, we’ll also send an alert to their supervising parent:
+If a teen tries to follow one of these accounts, we show a pop-up warning reminding them to be cautious of following people they don’t know.
+If a teen is already chatting with one of these accounts, we show a pop-up warning reminding them to be aware of scams and to review profiles carefully.
+We also notify teens if they’ve recently interacted with an account we removed for sextortion, and provide ways to get support. Now, we’ll alert parents at the same time.
+Download image
+Download video
+“Keeping our teens safe online takes a one-two punch. Platform protections provide the first line of defense, and the second punch is teaching our teens how to navigate their online world wisely and spot danger if it shows up. Just as importantly, they must feel safe enough to tell us if it does. If parents haven’t started this ongoing conversation yet, Meta’s new parental alerts give them the perfect opportunity.”
+— Dr. Cam Caswell, Adolescent Psychologist and Certified Parent Coach
+Over several months, we worked closely with parents and experts to help ensure both the timing and content of these alerts are as valuable as possible. These alerts are available on Instagram now for supervising parents in the US, UK, Canada, and Australia, and we hope to roll them out more widely soon. We encourage parents to turn on parental supervision so they can benefit from these alerts, along with other insights and controls.
+“Fighting sextortion scammers takes every tool at our disposal. Our goal is to make it as hard as possible for these criminals to operate, which means constantly working to strengthen our detection, while also helping teens recognize these scams and know what to do if it happens. We want every teen to know that there’s help available and that they’re not alone, while empowering parents with the information they need to support their teen.”
+— Antigone Davis, VP and Global Head of Safety, Meta
+Helping Millions of Teens and Parents Spot Sextortion Scams
+We’ve teamed up with Super Bowl Champion quarterback and CBS Sports Analyst on NFL Today Russell Wilson and
+multi-platinum, GRAMMY-winning global icon
+Ciara to help families recognize
+sextortion scams.
+In a video shared on Instagram today with their combined 45 million followers, Russell and Ciara speak directly to young men and teenage boys — who are usually the targets of sextortion scams — about the warning signs to look out for and what to do if they find themselves targeted by a sextortion scammer. They also offer expert-backed guidance with parents on what they can do to support their teens.
+Our goal is to continue to raise awareness about these scams to as many people as possible and chip away at the stigma and shame that can prevent young people from asking for help.
+“Financial sextortion scams often target young men and teenage boys, and it’s so important to me that, if this happens, they know that they’re not alone and it’s not their fault. Ciara and I are proud to use our platform to help teens and parents know what to look out for, help families start these important conversations early, and remind teens that they can turn to a parent or trusted adult for help without embarrassment or fear.”
+— Russell Wilson
+“As parents, protecting our children and making sure they feel safe, supported, and empowered as they navigate the world around them is always a priority. We’re proud to partner with Instagram on their ongoing efforts to help keep teens safe online, and to give families the information they need to spot and avoid these scams. Knowledge is power, and we want every young person to know how to recognize the warning signs, feel comfortable having conversations about online safety, and understand that they’re never alone.”
+— Ciara
+We also partnered with No Filtr’s Youth Innovation Council, which was founded by Thorn, to create new educational content for teens. Following a workshop to understand what teens know about sextortion, what guidance is missing, and what resonates most, Meta and NoFiltr worked together to develop a
+new online quiz
+, which asks teens how they’d respond if their friend has been targeted by a sextortion scam.
+These are just the latest steps in our ongoing efforts to raise awareness about sextortion. In 2024, we
+showed an educational video
+to millions of teens and young adults in their Instagram Feed, and last year we partnered with Childhelp on a
+first-of-its-kind online safety curriculum
+that’s free for middle schoolers across the US.
+Supporting the Department of Homeland Security’s Know2Protect campaign
+As an official partner of the Department of Homeland Security’s Know2Protect campaign, we’re proud to support their work to educate teens, parents, and policymakers about online exploitation and how to prevent it. Their latest
+PSA
+, which we’re helping amplify across our platforms, aims to take away a sextortion scammer’s power and encourages kids to reach out for help. Today’s announcement builds on these efforts, as we continue to empower families to recognize and avoid potential online harm.
+“Sextortion is a serious crime, and the Know2Protect campaign, led by the DHS Cyber
+Crimes Center (C3), is built on the belief that awareness leads to prevention. By helping teens and parents recognize warning signs, understand common tactics, and know where to turn for help, we can
+reduce opportunities for offenders to exploit young people. We appreciate Meta’s
+continued partnership in empowering families to have supportive, blame-free
+conversations and reinforcing that sextortion is never the victim’s fault.”
+—
+Kimberly Long, Deputy Assistant Director of DHS Cyber Crimes Center
+Today’s updates are part of our ongoing work to help keep teens safe. We recently reached
+a historic agreement
+with 52 attorneys general to set a new industry standard, introducing new protections such as two-hour daily time limits, blocks on using our apps at night, and muting notifications during school hours. We continue to call on YouTube and TikTok to introduce the same protections so teens are protected across the apps they use.
+Categories
+:
+Facebook
+Instagram
+Safety and Expression
+Tags:
+Scams
+Youth Well-Being Resources
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-08,Meta-Newsroom,company_rss,,ok,2a3d5f4408ab079ecd0c24039708e0231d3ecb0143dd66b0796b19ccf165bddc,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-08 20:02:53,2026-12-08 20:04:24,corporate_blog,tech,Meta,其他
+e3ed6750bedc3ace1af55fe70d6c25183242a875163090d129b362741237ea78,Introducing Scam Alert on WhatsApp,https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/,"We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam. The post Introducing Scam Alert on WhatsApp appeared first on Meta Newsroom .","It’s likely happened to you or someone you love, whether by email or on a messaging app: a message from a random number promising easy money, or claiming a parcel you didn’t order is on hold until you pay a fee. Some scams are easy to spot, but scammers count on you being too busy to take a second look.
+That’s why we’re starting to roll out
+Scam Alert on WhatsApp,
+an optional feature that warns you when a message from someone you don’t know might be a scam. Scam Alert will pause the chat and give you more information, like where the sender is messaging you from and any groups you have in common. From there, you decide what happens next: block and report, or mark it as a chat you want to continue having.
+When turned on, Scam Alert runs entirely on your phone, and your personal messages stay private and protected with end-to-end encryption. No one outside the chat, not even WhatsApp, can read it. If you want to go deeper on the tech, head to
+our engineering blog
+to read about how our engineers built Scam Alert.
+To turn this feature on, go to Settings, then Account, then select Scam Alert. We’re starting with countries where English is widely spoken and we’re working to expand into more languages next year.
+Every once in a while, Scam Alert may raise a warning on a chat that turns out to be fine. If that happens, you can mark the chat as trusted, and if you want, send it to WhatsApp to help make Scam Alert better for everyone.
+Scam Alert is another layer of protection we’ve built on WhatsApp. If you ever want to add even more layers, you can always control who can add you to groups, silence unknown callers, and add two-step verification to your account. We’ll never stop working to keep WhatsApp safe for everyone.
+Categories
+:
+Product News
+Safety and Expression
+WhatsApp
+Tags:
+Safety
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-08,Meta-Newsroom,company_rss,,ok,89fde59eeea64185b1cd129c89364588c360d46b32f91e4f1973bb095a8e0683,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-08 20:02:53,2026-12-08 20:04:25,corporate_blog,tech,Meta,其他
 38907f02884c6e0a2621488ee0dfc59f7b75862210d286572103f4e73b37e748,One-year update on Meta’s compliance with Australia’s social media ban,https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/,"Ahead of the first anniversary of Australia&#8217;s social media ban on 10 December, we&#8217;re sharing our latest account removal figures and the improvements we&#8217;ve made this year. In our January 2026 update, we said that ongoing compliance would be &#8220;a multi-layered process that we will continue to refine.&#8221; Understanding age online is not a one-off check. We&#8217;ve continued to innovate and improve the tools and methods we use to identify and remove under-16 accounts. Account removals to date As of 30 November 2026, we&#8217;ve removed access to over 1,530,000 accounts across Facebook and Instagram in Australia that we assessed as belonging to people under 16. This total includes over 500,000 accounts removed during our initial rollout from 4–11 December 2025, alongside the accounts removed in the months since. Platform Number of accounts for which access was removed Instagram 1,059,000 Facebook 477,000 TOTAL 1,536,000 &#160; Our latest cumulative total of over 1,530,000 accounts represents a significant increase on the more than 750,000 reported in our August 2026 update, which covered removals up to 30 June 2026. These figures represent Facebook and Instagram accounts in Australia, not individual people. A person may have more than one account across our services. Improvements in our technology are helping us identify and remove more under-16 accounts. What we&#8217;ve put in place this year Throughout 2026, we&#8217;ve built on our initial approach with a series of improvements: Proactive AI enforcement. We use AI to analyse accounts for a wider range of contextual clues that an account may belong to someone under 16. Easier reporting. We&#8217;ve made it simpler for parents and the community to report suspected underage accounts, both in our apps and through our Facebook and Instagram Help Centres. AI-supported review of reports. We supplement human review of suspected underage-account reports with AI-driven review to help us act more quick","Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year.
 In our
 January 2026 update
@@ -11713,6 +11884,79 @@ Category
 :
 APAC Newsroom
 DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-07,Meta-Newsroom,company_rss,"AI, AI-",ok,26d819554831468381582f4c6a55a973f729169bdf83cc5fad4e7c85ea0fdd6d,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-07 17:54:58,2026-12-07 17:56:29,corporate_blog,governance,Meta,"政策法规, 产品发布, 公司动态, 治理-产品交叉"
+e2354ba559e7e495a7ec9bd8ebddbcd053b038d5b16e86203051e24567324b87,Learn How to Make Your Posts Go Further on Threads,https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/,"We're sharing an overview of how posts get recommended on Threads, with practical guidance to help your posts find an audience. The post Learn How to Make Your Posts Go Further on Threads appeared first on Meta Newsroom .","Threads runs on conversation. We know it isn’t always clear how posts get recommended in feed, so we’re giving you an overview of how we recommend posts and how you can help yours reach the right audience. We’ll keep sharing more about how it all works and what we’re improving.
+Where Your Post Goes
+When you post, it always appears on your profile, but it can also show up in your followers’ feeds and the feeds of those who don’t follow you.
+On Threads, there’s no single ordered list of posts that everyone sees. Each feed is designed for the person reading it and takes into account individual settings and preferences. For your post to reach someone new, it needs to match what that person is interested in.
+How Conversations Travel on Threads
+Replies are posts in their own right. They don’t just live under the original post: they can be recommended in feed to people who don’t follow you or the original author. We value replies that move the conversation forward, whether you’re adding a useful detail, sharing a firsthand experience or offering a different point of view.
+Communities give you another way to find people who care about what you’re posting. If you’re sharing your take on last night’s game, for example, posting in a relevant community can help fans who are already talking about it find your post.
+How We Match Your Post to People
+Any given Threads feed begins with thousands of possible posts, but people often see a few dozen on average when they open the app.
+To narrow it down, we begin with an educated guess about who might want to see your post, based on signals like who they follow, the topics they’ve shown interest in, posts similar to ones they’ve recently engaged with, and what’s happening in their communities.
+We then predict how that person might respond to your post, including liking, replying, saving, sharing, following you, spending time on it, scrolling past, and more. These predictions, together with other signals, help decide whether to show your post to them.
+We also predict what someone would prefer not to see. If we expect a person to skip your post, hide it, or mute you, it may be less likely to appear for them.
+How your post performs early impacts whether it’s recommended more widely.
+What We Pay Attention To
+No single signal determines whether someone sees your post. Among the most significant are:
+Posts a person has liked, shared, replied to, saved or otherwise engaged with
+How often a person has viewed or interacted with someone’s posts previously
+Information about the post itself, including who posted it, its topic and format, and how people are engaging with it
+How People Shape Their Own Feeds
+People’s settings and preferences also shape what they see in feed. People can tap the three dots on any post and select ‘Interested’ or ‘Not interested.’ Selecting ‘Interested’ brings in more posts of that kind. Selecting ‘Not interested’ can reduce how much a person sees from that account, and how much they see of similar posts.
+Dear Algo and Your Algo let people ask to see more or less of a topic in their feeds, and people can also use Hidden Words to filter out posts containing words, phrases or emojis they don’t want to see. They can create custom filters and choose how long they apply.
+These controls help us understand what people want to see and match posts to their interests. They can also limit what someone sees from you.
+How to Make Your Post Go Further
+Share your own perspective.
+If you want your post to find its audience, share your perspective. Post about something you care about and bring your own opinion or experience.
+Reply thoughtfully.
+Your replies are posts too. They can be recommended to people who don’t follow either of you. Adding something useful to a conversation, like a different point of view, a helpful detail or your own experience, is one of the best ways to get discovered.
+Be specific.
+You don’t need to appeal to everyone. A post that resonates with a small, interested audience can be recommended more widely, depending on how people respond early on. Use a relevant community or topic tag to help interested people find your post. If a topic you care about is trending, share your take while it’s timely.
+We’re continuing to improve how posts get recommended on Threads. We can’t promise that any individual post will reach a particular number of people, but we’ll keep sharing updates and explaining what they mean for your posts.
+Category
+:
+Threads
+Tags:
+Creators
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-07,Meta-Newsroom,company_rss,,ok,2ca798da1aaa99c9ae1ce390d719e86122fe7477f003734819bd25f0436ae0d5,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-08 20:02:53,2026-12-08 20:04:27,corporate_blog,tech,Meta,其他
+5289002742f1090336e89153b1a63f2aad34df140d2c45f1bdf7fc1811eb6607,"Meet Muse: Your Personal AI Agent, Now in the EU",https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/,"From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark &#8211; the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans, work through tasks across connected apps and websites, and keep working towards your goal. And with Muse, you’re in control. You choose what it can access, approve important actions before Muse carries them out , and can ask it to remember and or forget something. We built Muse to be private, safe, and secure by design. Every Muse gets its own virtual computer in the cloud, like a laptop that&#8217;s just for you. Your information and logins are kept there, not in Meta&#8217;s other services, and no one else&#8217;s Muse can access them. Let Muse Take Care of Your Tasks Muse works straight away, with no technical experience needed. Unlike other agents, Muse was built to work for billions of people worldwide, so there’s no learning curve. With your oversight, it can take things off your plate and handle tasks like sending an email or booking travel &#8211; or take on bigger goals: share one, and it will build a personalised plan, coordinate your time and resources, then advance the work itself &#8211; opening a browser, filling out forms, even chasing a refund negotiating on your behalf. And Muse can build. A tracker, an itinerary, a study guide, a dashboard &#8211; describe the tool your life is missing and it will make it. For tasks that take more time, Muse keeps working after you close the app, coming back when something changes or it needs your approval. It can get better result","From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU.
+It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by
+Muse Spark
+– the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans, work through tasks across connected apps and websites, and keep working towards your goal.
+And with Muse, you’re in control. You choose what it can access, approve important actions before Muse carries them out , and can ask it to remember and or forget something. We built Muse to be private, safe, and secure by design. Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you. Your information and logins are kept there, not in Meta’s other services, and no one else’s Muse can access them.
+Let Muse Take Care of Your Tasks
+Muse works straight away, with no technical experience needed. Unlike other agents,
+Muse was built to work for billions
+of people worldwide, so there’s no learning curve.
+With your oversight, it can take things off your plate and handle tasks like sending an email or booking travel – or take on bigger goals: share one, and it will build a personalised plan, coordinate your time and resources, then advance the work itself – opening a browser, filling out forms, even chasing a refund negotiating on your behalf.  And Muse can build. A tracker, an itinerary, a study guide, a dashboard – describe the tool your life is missing and it will make it.
+For tasks that take more time, Muse keeps working after you close the app, coming back when something changes or it needs your approval. It can get better results with less effort: selling a car for more, lowering a bill, adjusting a training plan when life shifts.
+Local Brands That Help You Book, Browse and Buy
+Connectors are a big reason Muse can do so much for you. Connect your Instagram and Muse can help you turn a recipe Reel you’ve saved into a shopping list. Connect your email and calendar and it can help you sort your inbox, keep the family diary up to date and make sure nothing slips through the cracks.
+In the EU, Muse launches with popular global connectors alongside local connector partners across markets, bringing together the apps people use around the world with the brands and retailers they rely on closer to home.
+With some services, you can connect your account directly to Muse, and we’re also working with local brands and retailers to make their websites easier for Muse to use, so it can help you shop or book your next trip. Together, these connections help Muse with everyday tasks such as doing the weekly shop or booking your next trip, using services familiar to people in their market.
+You choose which connectors Muse can use and how much access each one gets. You can add or disconnect a service at any time in Settings.
+Make Muse Your Own
+No two Muses are alike. Give yours a name, a look and a personality, and it gets sharper the more you use it. Chat to it wherever suits you – in the Muse app or in WhatsApp – it’s your Muse wherever you call on it, with the same memory of how you like things done.
+We’ve also introduced more ways to make Muse your own. With spaces, you can create your own custom experience inside Muse – like a tracker for your holiday savings, a weekly family planner or a board for your home renovation. Muse builds it, keeps it up to date, and you can pin it where you want in the app so what matters most is always within reach.
+You’re in Control
+To get things done, you can connect Muse to the apps you already use, from your email and calendar to the websites you shop on. We know that’s an act of trust, so you’re in control at every step: you decide which apps Muse connects to and what access it gets, you can see everything it’s done and plans to do next, and you can decide what it remembers. Above all, Muse asks for your go-ahead before important actions, like sending an email or making a purchase.
+Your conversations with Muse, and the data in your virtual machine, aren’t shared with Meta’s advertising systems. Muse also has no visibility into people’s passwords or payment methods. You’ll be able to decide whether we can use your interactions with Muse to train and improve
+AI at Meta
+, and you’ll be able to switch this on and off at any time in Settings. We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models.
+To find out more about the controls you have, read
+Muse Does the Work. You Stay in Control
+. And for more technical detail on how we built safety and control into Muse from the start, see
+How We Built Safety Into Muse
+.
+Available Now
+We think personal superintelligence will be one of the most transformative technologies of a lifetime. Muse is a first step: an agent that takes on more of the work, so people can focus on what matters to them.
+Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai, and is coming to Meta’s AI glasses in the months ahead. It’s free to use for most of what people need, with subscription plans for those who want to do even more.
+We can’t wait to see what people across Europe get done with Muse.
+Category
+:
+Newsroom for Europe, Middle East and Africa
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-07,Meta-Newsroom,company_rss,"AI, agent",ok,388c4486bb8d5e0302d1cdcc739fe92828bb9dce75a334f595fd6f886d0e3271,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-08 20:02:53,2026-12-08 20:04:28,corporate_blog,tech,Meta,"产品发布, 模型能力, 芯片算力, 科学研究, 公司动态"
 8cb5e069975a1741952133ebb021dde893d9d4d7a9a15c201fb2f7a7d9297bf4,Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration,https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/,Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months. The post Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration appeared first on Meta Newsroom .,"Financial sextortion is when criminals trick people into sharing intimate images and blackmail them for money. There has been a rise in these horrific scams across the internet, largely driven by scammers in West Africa targeting young men and teenage boys in the US and around the world. These scams can be devastating for victims, and have led to tragic outcomes.
 Today we’re announcing significant new steps in our fight against sextortion criminals, building on years of work to find and remove their accounts, support law enforcement in prosecuting them, and prevent them from reaching teens.
 A Targeted Effort to Disrupt Sextortion Criminals in West Africa
@@ -16851,6 +17095,130 @@ Research Areas
 Medical, health and genomics
 Related labs
 Microsoft Health Futures",GLOBAL,全球（企业信号）,企业,Microsoft,企业博客,en,2026-08-31,Microsoft-Research-Blog,company_rss,,ok,be71517e569d829244b132c41615d0903a255a9755d2ec18b391dadc4c976410,"{""blog"": ""https://www.microsoft.com/en-us/research/blog/"", ""feed"": ""https://www.microsoft.com/en-us/research/feed/""}",2026-10-18 16:54:43,2026-10-18 17:04:24,corporate_blog,tech,Microsoft,"模型能力, 科学研究"
+9f6045fb3421f03ac828709c0275c65437a06e59032f0e149321d643b154efca,NVIDIA Open Models Invite Researchers to Break Ground Across Fields,https://blogs.nvidia.com/blog/neurips-open-models-research/,"Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]","Researchers are best equipped to solve the problems that have long stumped their fields.
+At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris.
+NVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of
+NVIDIA Nemotron-Labs-Sigma
+reveals a new approach to text generation that unlocks speed for agents, while a workshop on
+NeMo User Sim
+features new ways to test them. And NVIDIA researchers won an award for
+best paper
+at NeurIPS for
+Nemotron-Cascade
+, a family of open reasoning models.
+In
+physical AI
+, NVIDIA is presenting tools and datasets that tackle one of the field’s most stubborn problems: a shortage of real-world training data. At the same time, open models give researchers a foundation to advance navigation, manipulation and safety testing.
+Researchers will also present
+STRATA
+, an open model that lets scientists simulate the planet’s atmosphere with unprecedented energy efficiency.
+Beyond these highlights, NVIDIA researchers are presenting more than 150 papers, talks and workshops at the conference, featuring projects that span medical research, efficient reasoning, 3D vision and world models.
+Faster, Safer Agents
+The award-winning
+Nemotron-Cascade
+paper demonstrates a new way of training models one domain at a time, rather than blending all domains together in a single run, which make tuning harder.
+The research showed models rarely lost skills from earlier stages and could even improve on them using a cascading approach. The 14-billion-parameter model outperforms its teacher, DeepSeek-R1-0528, on coding benchmarks and reached silver-medal performance at the 2025 International Olympiad in Informatics.
+The
+models and training data
+are openly available on Hugging Face.
+Existing language models write one word at a time, and each word has to wait for the one before it. Nemotron-Labs-Sigma takes a different approach.
+It writes a block of text at once, starting from noise and sharpening it into text, the way image generators make a picture. It’s the first model in the 8-billion-parameter range built on
+Nemotron models
+,
+datasets
+and
+tools
+and openly released on
+Hugging Face
+.
+Writing in blocks translates into real speed. Sigma writes more than 16 tokens, or word pieces, per pass on math reasoning and coding. This pace changes the game for agentic assistants, which run long loops of thinking, coding and tool calls, with every step waiting on the model. Faster generation shortens every step, allowing agents to finish tasks sooner, explore more solutions to solve harder problems and serve more users or longer tasks on the same hardware.
+Researchers have downloaded the model family more than 40,000 times in the two weeks since its release.
+Agents, however fast, are only as good as their testing.
+NVIDIA is also hosting a workshop at NeurIPS Paris on
+NeMo User Sim
+, an open source framework built on the open
+Nemotron-Personas collection
+that tests agents on simulated users to improve safety and efficiency by catching mistakes before real users do.
+NVIDIA Models and Tools Bring Autonomy to the Real World
+A critical part of machine learning research is physical AI, and researchers at NeurIPS are probing the cutting edge of teaching robots, machines and vehicles to see, reason and act on their own. NVIDIA is meeting them there: At least 288 physical AI papers at the conference report using NVIDIA technologies, including GPUs.
+But key hurdles remain. Advancing physical AI requires building systems that understand their surroundings, predict plausible outcomes and operate safely before real-world deployment, yet gathering enough real-world training data is a challenge.
+To help solve these challenges, researchers are building on
+NVIDIA Cosmos
+, a platform of open world foundation models that simulate the physical world, with
+PhyProbe
+, which tests whether generated videos obey the laws of physics and scores each clip in close agreement with human judgment.
+While Cosmos foundation models tackle physical AI data challenges with large-scale synthetic data generation, this research helps identify which generated videos depict physics worth learning from.
+Long simulations pose another challenge for physical AI training: Video world models can forget what a place looked like after it’s been out of view, so the same room or street may look different when the camera returns.
+WorldTrace
+, a training-free memory framework, helps video world models remember scenes they’ve already generated, so a place looks the same when the camera returns to it.
+Posters on
+Physical AI Smart Spaces
+, a benchmark for tracking objects in 3D across cameras in warehouses and hospitals, and
+TAR and TAR-Bench
+, a dataset for training models to explain traffic incidents, highlight how Cosmos supports synthetic data augmentation and evaluation of physical-world reasoning.
+NVIDIA also supports researchers with open world foundation models and tools for development and evaluation, alongside specialized models for navigation and manipulation:
+NVIDIA
+Alpamayo 2 Edge for robotics
+: A 2-billion-parameter vision language action model that brings reasoning-based navigation to industrial vehicles, humanoids, mobile robots and quadrupeds. It ranks first on INSIGHT-Bench for visual reasoning, VSI-Bench for visual spatial reasoning and VLNVerse for navigation using language instructions.
+NVIDIA
+GR00T 2
+: An open world action model that advances multistep humanoid manipulation and adapts across different robot bodies. It currently ranks first on RoboDojo for dexterity, RoboCasa365 for household task success and G1 Factory for factory work success.
+NVIDIA Halos SAFE autonomous vehicle safety evaluation tools:
+Halos Scenario Transfer
+recreates near misses,
+Halos Safety Reasoner
+explains unsafe maneuvers and
+Halos Data Science
+estimates driving risk.
+Alpamayo, Halos SAFE and Cosmos are openly available on Hugging Face, with recipes and training tools on GitHub. GR00T 2 will join them soon.
+STRATA Advances Storm Simulation Using Less Energy
+STRATA, presented at NeurIPS, is an open model built to imitate a supercomputer simulation of the entire planet’s atmosphere down to individual storms. The first of its kind, the model was developed in collaboration with
+Lawrence Berkeley National Laboratory
+and
+Pacific Northwest National Laboratory.
+Storms shape extreme rainfall, tropical weather patterns and cloud behavior. How these elements change as the planet warms is one of the biggest open questions in climate science. Scientists have run individual global simulations that span decades using physics models to probe this question, but the cost of iteratively developing such models over multiple runs remains prohibitive.
+STRATA produces stable 24-hour global simulations at about 5-kilometer resolution using about 50x less energy. It learns from small tiles of the planet and blends them into a global picture. STRATA is also a step toward efficient climate simulation at kilometer scale as it can generate large ensembles of climate runs that account for uncertainty in climate projections.
+The
+code
+,
+model weights
+and three training datasets —
+sdecadal
+,
+sdy1
+and
+sdy2
+— are publicly available.
+Learn more by joining
+NVIDIA at NeurIPS
+.
+Categories:
+AI
+Research
+Robotics
+Tags:
+Agentic AI
+AI Training
+Artificial Intelligence
+Climate
+Cosmos
+Machine Learning
+Nemotron
+NVIDIA Halos
+NVIDIA NeMo
+Related News
+Research
+NVIDIA Open Models Invite Researchers to Break Ground Across Fields
+Dec 7, 2026
+AI
+Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C.
+Dec 2, 2026
+AI Infrastructure
+NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines
+Dec 1, 2026
+AI
+NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’
+Dec 1, 2026",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-12-07,NVIDIA-Blog,company_rss,machine learning,ok,97bf9c24be3774695cb3343d856c7458809e01adb95ff310fc5c6cf637ec72a4,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-12-08 20:02:53,2026-12-08 20:04:24,corporate_blog,tech,NVIDIA,"模型能力, 科学研究"
 e6ff3ab062fdd2564311ffe32938a1d9201e147e557126b4d4dc419410179b11,NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’,https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/,"When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]","When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.
 “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.”
 The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen.
@@ -23955,9 +24323,9 @@ OpenAI
 Keep reading
 View all
 ChatGPT’s expanding world of work",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,ok,f4a8e88900524d6715aeeac0646b1213116353f6a06896bc0a699cb02a03f352,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-11-21 16:33:01,corporate_blog,governance,OpenAI,"安全治理, 行业应用, 合作生态"
-a8ca63af2802794a159d19cef8fc387fe0ef84ad70c9623320f632c3feffc3b8,See PR scans in action,https://openai.com/business/learn/pr-scans-demo,Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),54df9371f6c683f138d7b9b9cf83d4f0e73347d8dae3f2f2daf007f4f25da69b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-07 17:56:24,corporate_blog,tech,OpenAI,行业应用
-4c31760ad439ca2996f1a78563685a29c0b368045fd8f0ea749e63e9eac7551a,Explore the Codex Security Plugin,https://openai.com/business/learn/codex-security-plugin-demo,"Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),97c221e519e9e93d0fdbe67ee060730005ed1a9f59b999535d0aa1df2f1a345e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-07 17:56:27,corporate_blog,governance,OpenAI,"安全治理, 行业应用"
-5cb37a3c106dab4ebd2a1b7f3e0840fe753ad73f022c1a0019ba14c6adb1c12a,Get started with Daybreak Blue,https://openai.com/business/learn/daybreak-blue-onboarding-demo,"Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3ddf7e63122481fabe78437de94af1c06b070d632b9617676f99c35cbb3f7331,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-07 17:56:29,corporate_blog,tech,OpenAI,公司动态
+a8ca63af2802794a159d19cef8fc387fe0ef84ad70c9623320f632c3feffc3b8,See PR scans in action,https://openai.com/business/learn/pr-scans-demo,Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),54df9371f6c683f138d7b9b9cf83d4f0e73347d8dae3f2f2daf007f4f25da69b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-08 20:04:19,corporate_blog,tech,OpenAI,行业应用
+4c31760ad439ca2996f1a78563685a29c0b368045fd8f0ea749e63e9eac7551a,Explore the Codex Security Plugin,https://openai.com/business/learn/codex-security-plugin-demo,"Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),97c221e519e9e93d0fdbe67ee060730005ed1a9f59b999535d0aa1df2f1a345e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-08 20:04:22,corporate_blog,governance,OpenAI,"安全治理, 行业应用"
+5cb37a3c106dab4ebd2a1b7f3e0840fe753ad73f022c1a0019ba14c6adb1c12a,Get started with Daybreak Blue,https://openai.com/business/learn/daybreak-blue-onboarding-demo,"Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-11-19,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3ddf7e63122481fabe78437de94af1c06b070d632b9617676f99c35cbb3f7331,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-20 16:38:50,2026-12-08 20:04:24,corporate_blog,tech,OpenAI,公司动态
 56a04d9db14e347ac1a5c1aa5c78826cf70db485adf5d499f133951bbc798a42,The Silent Consensus,https://openai.com/index/the-silent-consensus,"Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.","November 18, 2026
 Intelligence Age
 The Silent Consensus
@@ -86915,7 +87283,7 @@ OpenAI
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-20,OpenAI-Blog,company_rss,AI,ok,aa119ced0b81942765d0ed813632caf35d059f96bfc6c0340d955f5c48d92d6f,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,合作生态
-1c7563a890cd36f38301aa1009b0111caf9ffcce2f554013d780a5d142bae90d,Using Codex across the software development lifecycle,https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle,Watch a webinar on using Codex across the software development lifecycle.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-20,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),886e39fbcbc21d284c73ec774cc2dd9b3f2b3e2458e896d922f913ac01157a00,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:54:59,corporate_blog,tech,OpenAI,其他
+1c7563a890cd36f38301aa1009b0111caf9ffcce2f554013d780a5d142bae90d,Using Codex across the software development lifecycle,https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle,Watch a webinar on using Codex across the software development lifecycle.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-20,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),886e39fbcbc21d284c73ec774cc2dd9b3f2b3e2458e896d922f913ac01157a00,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:02:54,corporate_blog,tech,OpenAI,其他
 a7b0e5ffd08243a3da1d76ce5fc1d156b788222597f97c27dd2859fa020b199d,Early experiments in accelerating science with GPT-5,https://openai.com/index/accelerating-science-gpt-5,"OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress across math, physics, biology, and computer science. Explore how AI and researchers collaborate to generate proofs, uncover new insights, and reshape the pace of discovery.","November 20, 2025
 Research
 Publication
@@ -87539,7 +87907,7 @@ OpenAI
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,"AI, AI-",ok,62137af99c49c36264bac4ce9b418b7431b497e9e9589a08d5b1bb7455caf039,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力, 合作生态"
-73331906da7ed6af3f7356f471bce8b542ac05ccc363ef5eddaeb5a8d16baefd,How OpenAI uses ChatGPT Atlas at work,https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work,Watch a webinar on how OpenAI uses ChatGPT Atlas at work.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),12b5a14bcbcc39869d86c2301434f824c4fca93967b304fd8eb26c87a936623b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:02,corporate_blog,tech,OpenAI,模型能力
+73331906da7ed6af3f7356f471bce8b542ac05ccc363ef5eddaeb5a8d16baefd,How OpenAI uses ChatGPT Atlas at work,https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work,Watch a webinar on how OpenAI uses ChatGPT Atlas at work.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),12b5a14bcbcc39869d86c2301434f824c4fca93967b304fd8eb26c87a936623b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:02:57,corporate_blog,tech,OpenAI,模型能力
 5aa25ba60b34471323c6e9ea8cb7c745628175d9570aade963920eb41d4de227,OpenAI named Emerging Leader in Generative AI,https://openai.com/index/gartner-2025-emerging-leader,"OpenAI has been named an Emerging Leader in Gartner’s 2025 Innovation Guide for Generative AI Model Providers. The recognition reflects our enterprise momentum, with over 1 million companies building with ChatGPT.","November 17, 2025
 Company
 OpenAI named Emerging Leader in Generative AI
@@ -95728,10 +96096,10 @@ OpenAI
 Keep reading
 View all
 Introducing the Rosalind Academic Plan",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,ok,484380626f2de8e582cf628e96f62f8160435395c0544554eb6ed22b9dcec9a3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-58be587423b944d2a9b2bc76adae6826670eab7bca618f6a498b63717256218f,Coding and design with GPT-5,https://openai.com/index/gpt-5-coding-design,Learn how GPT-5 unlocks new possibilities in coding and design.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ff625bc07479508b68e20f22405d3441370a8d839b76b275c54eaaac3a2339c6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:04,corporate_blog,tech,OpenAI,模型能力
-77c7a8f01c9296137fee7abb08aa98979a61a68a87baed6482289ac30ee0bf36,Creative writing with GPT-5,https://openai.com/index/gpt-5-creative-writing,Learn how GPT-5 assists with creative writing.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),a3e712284d39234b15ddd7154d18ea59a7f85bcb9556688bf3a7f2e9944c3577,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:07,corporate_blog,tech,OpenAI,模型能力
-9ee66b751b8416c685c1be170c78ce1ddbd61c3f0a9bb66c65856e9b5bf03606,Medical research with GPT-5,https://openai.com/index/gpt-5-medical-research,Learn how GPT-5 is used for medical research.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),95d5aa938bdc26d411cb5c72f540c1e284f305fc0f51953864cf35ac0b27f1f3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:09,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-4ed0fef73380a7efe8717225b8a548549f4528f086f40f83e6b3461469efe510,First look at GPT-5,https://openai.com/index/gpt-5-first-look,See how a group of leading developers use GPT-5 for the first time.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),7c6a6038f5866b98d2118c33de22f01f5178395b1a87f49d7f27c32bcb9eca83,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:12,corporate_blog,tech,OpenAI,模型能力
+58be587423b944d2a9b2bc76adae6826670eab7bca618f6a498b63717256218f,Coding and design with GPT-5,https://openai.com/index/gpt-5-coding-design,Learn how GPT-5 unlocks new possibilities in coding and design.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ff625bc07479508b68e20f22405d3441370a8d839b76b275c54eaaac3a2339c6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:02:59,corporate_blog,tech,OpenAI,模型能力
+77c7a8f01c9296137fee7abb08aa98979a61a68a87baed6482289ac30ee0bf36,Creative writing with GPT-5,https://openai.com/index/gpt-5-creative-writing,Learn how GPT-5 assists with creative writing.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),a3e712284d39234b15ddd7154d18ea59a7f85bcb9556688bf3a7f2e9944c3577,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:02,corporate_blog,tech,OpenAI,模型能力
+9ee66b751b8416c685c1be170c78ce1ddbd61c3f0a9bb66c65856e9b5bf03606,Medical research with GPT-5,https://openai.com/index/gpt-5-medical-research,Learn how GPT-5 is used for medical research.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),95d5aa938bdc26d411cb5c72f540c1e284f305fc0f51953864cf35ac0b27f1f3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:04,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+4ed0fef73380a7efe8717225b8a548549f4528f086f40f83e6b3461469efe510,First look at GPT-5,https://openai.com/index/gpt-5-first-look,See how a group of leading developers use GPT-5 for the first time.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),7c6a6038f5866b98d2118c33de22f01f5178395b1a87f49d7f27c32bcb9eca83,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:07,corporate_blog,tech,OpenAI,模型能力
 7b1a6c28489a9f4c23eadbade8d9afedd3c6d95b89b4e68b0f339ff4da46b4ab,Introducing GPT-5,https://openai.com/index/introducing-gpt-5,"We are introducing GPT‑5, our best AI system yet. GPT‑5 is a significant leap in intelligence over all our previous models, featuring state-of-the-art performance across coding, math, writing, health, visual perception, and more.","August 7, 2025
 Release
 Product
@@ -95895,8 +96263,8 @@ Aaditya Singh, Adam Fry, Adam Perelman, Adam Tart, Adi Ganesh, Ahmed El-Kishky, 
 Keep reading
 View all
 Introducing the Rosalind Academic Plan",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,AI,ok,a914ffa52178c697b51dfa19a40482ea2d345c7a55ca554c46b430e997c61e88,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,模型能力
-8ec5884dd3149b7fd66f5d611094ee8c4e5a15110dfb02a538f6914759ca00af,How Amgen uses GPT-5,https://openai.com/index/gpt-5-amgen,Learn how Amgen uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),14d24893393082b24dc78f9a8a4e68f625f3aa4a0e785119ddcd97f8f624d0ea,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:14,corporate_blog,tech,OpenAI,模型能力
-4536831826e1b4ed849b5c9db2ff0f6162f32b1f7f5acff1e32582001789e05f,How Cursor uses GPT-5,https://openai.com/index/gpt-5-cursor,Learn how Cursor uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),296584607d82464b5c153ed20968338e0fd704c4e141620e89ec4c4110bc0736,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:17,corporate_blog,tech,OpenAI,模型能力
+8ec5884dd3149b7fd66f5d611094ee8c4e5a15110dfb02a538f6914759ca00af,How Amgen uses GPT-5,https://openai.com/index/gpt-5-amgen,Learn how Amgen uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),14d24893393082b24dc78f9a8a4e68f625f3aa4a0e785119ddcd97f8f624d0ea,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:09,corporate_blog,tech,OpenAI,模型能力
+4536831826e1b4ed849b5c9db2ff0f6162f32b1f7f5acff1e32582001789e05f,How Cursor uses GPT-5,https://openai.com/index/gpt-5-cursor,Learn how Cursor uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),296584607d82464b5c153ed20968338e0fd704c4e141620e89ec4c4110bc0736,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:12,corporate_blog,tech,OpenAI,模型能力
 5cfd818f5f77de72f7daf9fbeb9e459248b960a22e9f8c75129a85a257a52beb,From hard refusals to safe-completions: toward output-centric safety training,https://openai.com/index/gpt-5-safe-completions,"Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.","August 7, 2025
 Safety
 Release
@@ -96097,7 +96465,7 @@ OpenAI
 Keep reading
 View all
 Disrupting AI-enabled “false front” operations",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,ok,96cff4755e1d305b9de2152a9a41314c2f540bd270976d40ee938b9d054991f8,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-3bfd210d2bd867124c6b38a893db9f574527cbfc585fd64cb4b67316cbc43b22,GPT-5: Our best model for work,https://openai.com/business/learn/gpt-5-our-best-model-for-work,"Watch a GPT-5 demo for work showing how the model can analyze feedback, create a product plan and prototype, and summarize next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),93bb10efda8df71ad00d63ed9a4db7f16987476d6f92ee518ed7f45f38c5ba3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:19,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+3bfd210d2bd867124c6b38a893db9f574527cbfc585fd64cb4b67316cbc43b22,GPT-5: Our best model for work,https://openai.com/business/learn/gpt-5-our-best-model-for-work,"Watch a GPT-5 demo for work showing how the model can analyze feedback, create a product plan and prototype, and summarize next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),93bb10efda8df71ad00d63ed9a4db7f16987476d6f92ee518ed7f45f38c5ba3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:14,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
 398200b8622eb84a990e8a6bf45ec04a1d9164cda905fb0f193c6a8cd1434e84,Providing ChatGPT to the Entire U.S. Federal Workforce,https://openai.com/index/providing-chatgpt-to-the-entire-us-federal-workforce,"Today, OpenAI for Government is announcing a new partnership with the U.S. General Services Administration (GSA) to launch a transformative initiative. For the next year, ChatGPT Enterprise will be available to the entire federal executive branch workforce at essentially no cost.","August 6, 2025
 Company
 Global Affairs
@@ -96148,7 +96516,7 @@ gov-gtm@openai.com
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-06,OpenAI-Blog,company_rss,,ok,1280a9fb4d3da5059c6b2486576750c394a7b6bb18322c41987788c227cbc327,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"政府合作, 产品发布, 模型能力, 行业应用, 合作生态"
-76baf4c8b6f36072d80f41a51230ceccda0ee6e5db0383f929fac38da08a6465,Delegate work to ChatGPT agent,https://openai.com/business/learn/delegate-work-to-chatgpt-agent,"Watch a ChatGPT agent demo showing how it can research, code, and take action online to complete a business plan in minutes.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-06,OpenAI-Blog,company_rss,agent,failed:正文过短(疑似反爬或空页),2910c108ac64cd940a376ed779a7c9fa7a71475beb757cf8faf96ff5035a6f89,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:22,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+76baf4c8b6f36072d80f41a51230ceccda0ee6e5db0383f929fac38da08a6465,Delegate work to ChatGPT agent,https://openai.com/business/learn/delegate-work-to-chatgpt-agent,"Watch a ChatGPT agent demo showing how it can research, code, and take action online to complete a business plan in minutes.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-06,OpenAI-Blog,company_rss,agent,failed:正文过短(疑似反爬或空页),2910c108ac64cd940a376ed779a7c9fa7a71475beb757cf8faf96ff5035a6f89,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:17,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
 a44ac8206dc5344a48a5e5095b8c01d69e0d52c29ed8ec7605f7542a269b6ed1,gpt-oss-120b & gpt-oss-20b Model Card,https://openai.com/index/gpt-oss-model-card,"We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license and our gpt-oss usage policy.","August 5, 2025
 Publication
 Safety
@@ -100340,11 +100708,11 @@ Yi-Ching Margaret Chen;
 Yohannes Endeshaw, MD;
 Zeitun Mohamed Abey, Medical doctor;
 Zinzi Bochaberi Gecheo",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-12,OpenAI-Blog,company_rss,AI,ok,0ab8f198530e87b1709b06b20ecb628d1156b3b0c0f8921b5ded906a72862067,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"政策法规, 安全治理, 模型能力, 行业应用, 公司动态"
-6f606e717e2d8d5ab33f0cb1cd266f9525f352d05dfe0f6245925f503c30109c,Personalize ChatGPT with custom instructions,https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions,"See how custom instructions help personalize ChatGPT for your role, preferences, and work.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-12,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),e96c690e537e04db7b9b68a833dc498f9ca55f98c48417b396193ca2f59cbb49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:25,corporate_blog,tech,OpenAI,模型能力
-8dd80b99369d307717d32de59cd7ed12cdbebfff94546630b339ab9ac1f5b0bf,Automate complex workflows with OpenAI o3,https://openai.com/business/learn/automate-complex-workflows-with-openai-o3,See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),b28f3d7072c4ad4f10e83a408d8b025bed54dbfea54fd8b10e27fa7b25100f3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:27,corporate_blog,tech,OpenAI,行业应用
-c6fe54d491418f69befb30658942be3874796912ebb0ed9d099593d1acfbeca3,Create on-brand visuals with image generation,https://openai.com/business/learn/create-on-brand-visuals-with-image-generation,"See how ChatGPT image generation helps create branded visuals and product mockups from prompts, sketches, or uploaded images.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),42062a445d9739722c44041e05a12eaa82fcf4ba81269b795f588f795ed9f3d3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:29,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-48ee8f5a44082259b694bc63ae122feafb6b2f15d837166d615c0f8a1378bba1,Collaborate and write with GPT-4o,https://openai.com/business/learn/collaborate-and-write-with-gpt-4o,"Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),be3fe01b0202003439959ed9d9166d27912f2b60bc8d2023f57f298fc9ab1220,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:32,corporate_blog,tech,OpenAI,"模型能力, 合作生态"
-343a9c029928a0c6495cd6736552e8b180876deb61e12d7de72c75a16cc6ba90,Connect internal knowledge from Google Drive,https://openai.com/business/learn/connect-internal-knowledge-from-google-drive,See how ChatGPT can connect to Google Drive to use internal knowledge and answer questions with relevant context.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ef54215aa94ccaf485bfdfeedd40ea0f254093870069d1f119a3f3a63e9bdab1,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:34,corporate_blog,tech,OpenAI,模型能力
+6f606e717e2d8d5ab33f0cb1cd266f9525f352d05dfe0f6245925f503c30109c,Personalize ChatGPT with custom instructions,https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions,"See how custom instructions help personalize ChatGPT for your role, preferences, and work.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-12,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),e96c690e537e04db7b9b68a833dc498f9ca55f98c48417b396193ca2f59cbb49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:19,corporate_blog,tech,OpenAI,模型能力
+8dd80b99369d307717d32de59cd7ed12cdbebfff94546630b339ab9ac1f5b0bf,Automate complex workflows with OpenAI o3,https://openai.com/business/learn/automate-complex-workflows-with-openai-o3,See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),b28f3d7072c4ad4f10e83a408d8b025bed54dbfea54fd8b10e27fa7b25100f3c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:22,corporate_blog,tech,OpenAI,行业应用
+c6fe54d491418f69befb30658942be3874796912ebb0ed9d099593d1acfbeca3,Create on-brand visuals with image generation,https://openai.com/business/learn/create-on-brand-visuals-with-image-generation,"See how ChatGPT image generation helps create branded visuals and product mockups from prompts, sketches, or uploaded images.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),42062a445d9739722c44041e05a12eaa82fcf4ba81269b795f588f795ed9f3d3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:24,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+48ee8f5a44082259b694bc63ae122feafb6b2f15d837166d615c0f8a1378bba1,Collaborate and write with GPT-4o,https://openai.com/business/learn/collaborate-and-write-with-gpt-4o,"Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine, and adjust tone faster.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),be3fe01b0202003439959ed9d9166d27912f2b60bc8d2023f57f298fc9ab1220,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:27,corporate_blog,tech,OpenAI,"模型能力, 合作生态"
+343a9c029928a0c6495cd6736552e8b180876deb61e12d7de72c75a16cc6ba90,Connect internal knowledge from Google Drive,https://openai.com/business/learn/connect-internal-knowledge-from-google-drive,See how ChatGPT can connect to Google Drive to use internal knowledge and answer questions with relevant context.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-05-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ef54215aa94ccaf485bfdfeedd40ea0f254093870069d1f119a3f3a63e9bdab1,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:29,corporate_blog,tech,OpenAI,模型能力
 f689ffeb721ce381f7f919feda16d64f6eeb0377d3ac095376fb68b4ee50c12f,OpenAI Expands Leadership with Fidji Simo,https://openai.com/index/leadership-expansion-with-fidji-simo,Read the message Sam shared with the company earlier today.,"May 7, 2025
 Company
 OpenAI Expands Leadership with Fidji Simo
@@ -100924,8 +101292,8 @@ We are grateful to everyone who’s spoken up about this. It’s helping us buil
 2025
 Author
 OpenAI",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-29,OpenAI-Blog,company_rss,,ok,f7a85785904e5650a5d92ab1909897c94136d48d9b211986086bcd1839f9329a,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-e7e7941a547cae04c5d2d1fb36a99d93aaa1c72e3e53492dd87e2fb8845f8a32,New in ChatGPT for Business: April 2025,https://openai.com/business/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:37,corporate_blog,tech,OpenAI,模型能力
-9dabfaebae0a051dc6fd55d04f711d19ee249cce7a1dd89c807d68ce584c4429,New in ChatGPT for Business: April 2025,https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-07 17:56:17,corporate_blog,tech,OpenAI,模型能力
+e7e7941a547cae04c5d2d1fb36a99d93aaa1c72e3e53492dd87e2fb8845f8a32,New in ChatGPT for Business: April 2025,https://openai.com/business/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:32,corporate_blog,tech,OpenAI,模型能力
+9dabfaebae0a051dc6fd55d04f711d19ee249cce7a1dd89c807d68ce584c4429,New in ChatGPT for Business: April 2025,https://openai.com/business/learn/new-in-chatgpt-for-business-april-updates-2025,"Watch hands-on demos of the lastest in ChatGPT for Business: o3, image generation, enhanced memory, and internal knowledge.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-24,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),9185e15e7583983783bda66a1906c65a2620555fdbf605fd08febc87f9dd1a91,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-08 20:04:12,corporate_blog,tech,OpenAI,模型能力
 675ae2f9994f245ccf10c09aa253e63cd12c119256abb5173591b0045e60be48,Introducing our latest image generation model in the API,https://openai.com/index/image-generation-api,"Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.","April 23, 2025
 Product
 Introducing our latest image generation model in the API
@@ -102014,9 +102382,9 @@ Applied and scaling contributors
 Adam Walker, Ali Kamali, Alvin Wan, Andy Wang, Angad Singh, Ben Leimberger, Beth Hoover, Brian Yu, Charlie Jatt, Chen Ding, Cheng Chang, Daniel Kappler, Dinghua Li, Felipe Petroski Such, Janardhanan Vembunarayanan, Joseph Florencio, Kevin King, Larry Lv, Lin Yang, Linden Li, Manoli Liodakis, Mark Hudnall, Nikunj Handa, Olivier Godement, Ryszard Madej, Sean Chang, Sean Fitzgerald, Sherwin Wu, Siyuan Fu, Stanley Hsieh, Thibault Sottiaux, Yunxing Dai, Yutian Liu
 Sales, Marketing, Comms & Design
 Andy Wood, Ashley Tyra, Cary Hudson, Dana Palmie, Jessica Shieh, Justin Wang, Karan Sekhri, Katie Kim, Kendal Simon, Laura Peng, Leher Pathak, Lindsay McCallum, Matt Nichols, Nick Pyne, Noah MacCallum, Oona Gleeson, Pranav Deshpande, Rishabh Aggarwal, Scott Ethersmith, Shaokyi Amdo, Stephen Gutierrez, Tabarak Khan, Terry Lee, Thomas Degry, Veit Moeller, Yara Khakbaz",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-14,OpenAI-Blog,company_rss,,ok,b827d057596cef08d93556e5814842a21b67678900ead52133cb9d1a3c6559fa,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"产品发布, 模型能力, 公司动态"
-2351a5876b8206d7d42bf3a7b91fd6df8481f129be33c84fd4a7c5fe64ea3823,Market research with ChatGPT,https://openai.com/business/learn/market-research-with-chatgpt,"See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),8677f50731c9a140054317c3b81127d9302573e899f37c161a47f08c1c2fd40e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:39,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-b7b2d45167c1b0be07f2d5425e557a9c26faf39fd9aa0a9908a81aa290c97850,Creating a contextual workspace in ChatGPT,https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt,"Discover how ChatGPT Projects helps organize files, save context, and keep conversations consistent across workstreams.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),0e9697729bcbffcf2fe2d61fd01d7cdb88ff0e3e992203c5165e3ffe490ed9d4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:42,corporate_blog,tech,OpenAI,模型能力
-8a0e01829ffa47daaa8f49fcd7fd53b4d6d3640a1494b148c56a69ec77b08083,Prototyping with canvas in ChatGPT,https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt,See how to go from a product requirements document to a working HTML/React prototype using canvas in ChatGPT.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),f86d80a91a65678c4111b6f268b25d81cc4824ca5b0620ae88120b48a9bfe348,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:44,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+2351a5876b8206d7d42bf3a7b91fd6df8481f129be33c84fd4a7c5fe64ea3823,Market research with ChatGPT,https://openai.com/business/learn/market-research-with-chatgpt,"See how ChatGPT can plan, search, read sources, and compile a detailed research report to support market analysis.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),8677f50731c9a140054317c3b81127d9302573e899f37c161a47f08c1c2fd40e,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:34,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+b7b2d45167c1b0be07f2d5425e557a9c26faf39fd9aa0a9908a81aa290c97850,Creating a contextual workspace in ChatGPT,https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt,"Discover how ChatGPT Projects helps organize files, save context, and keep conversations consistent across workstreams.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),0e9697729bcbffcf2fe2d61fd01d7cdb88ff0e3e992203c5165e3ffe490ed9d4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:37,corporate_blog,tech,OpenAI,模型能力
+8a0e01829ffa47daaa8f49fcd7fd53b4d6d3640a1494b148c56a69ec77b08083,Prototyping with canvas in ChatGPT,https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt,See how to go from a product requirements document to a working HTML/React prototype using canvas in ChatGPT.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-13,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),f86d80a91a65678c4111b6f268b25d81cc4824ca5b0620ae88120b48a9bfe348,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:40,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
 42c33b25df9e464a94bb61a041c168675eac7576020e8675efbff3b1967b4427,BrowseComp: a benchmark for browsing agents,https://openai.com/index/browsecomp,BrowseComp: a benchmark for browsing agents.,"April 10, 2025
 Publication
 Release
@@ -102130,10 +102498,10 @@ The first cohort will focus on startups who will help lay the foundations of the
 If you are a company that is interested in participating in the OpenAI Pioneers Program, please fill out the form below. We look forward to hearing from you.
 Authors
 OpenAI",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-09,OpenAI-Blog,company_rss,,ok,2edad40232de8d5739f124100d1ba14df210d6d2d96d4e061d0edabc6023bad5,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:11:38,corporate_blog,tech,OpenAI,其他
-8cb8368f2dde4c176ff7aa4b5999346f99324846f0b4accc84e037f12d2364eb,Writing with canvas in ChatGPT,https://openai.com/business/learn/writing-with-canvas-in-chatgpt,"See how canvas in ChatGPT helps turn notes, transcripts, and rough drafts into polished writing.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),4e3cb0ca2d4273c92aae285a0e6647a6a86956cfadf32877cfed1c6bac35d939,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:47,corporate_blog,tech,OpenAI,模型能力
-96c69e5d6db31d47d1cafd5f8f27b200f9aee95c6c69325d0577e2c1d3c40d9f,Vision and voice in ChatGPT,https://openai.com/business/learn/vision-and-voice-in-chatgpt,See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more naturally.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,multimodal,failed:正文过短(疑似反爬或空页),45f1cc5d17f2d2dddcd9191afb268aed3379e428cf40c25d39583eb0112f4af4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:49,corporate_blog,tech,OpenAI,模型能力
-a337939559fa412bea865c2b6cfe10931133582330576262416b192df7c02717,Shipping code to your IDE with ChatGPT,https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt,See how ChatGPT can help move generated code into your IDE to speed up development workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),47b597317d3f9fc6751275a836aa1e7afe73f84437b44bca406e923a7765cb1c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:52,corporate_blog,tech,OpenAI,"模型能力, 行业应用"
-465f9a246e5d67a55304d388f93958eb48edfc3e1832af18ea096d83cffab608,Strategic planning with ChatGPT,https://openai.com/business/learn/strategic-planning-with-chatgpt,"See how ChatGPT can support strategic planning by analyzing context, generating options, and turning decisions into next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),96aeeec53efea7acf42165e8abf6bb106a1f9b0f02ff1d3f837daabdc86b3508,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:54,corporate_blog,tech,OpenAI,模型能力
+8cb8368f2dde4c176ff7aa4b5999346f99324846f0b4accc84e037f12d2364eb,Writing with canvas in ChatGPT,https://openai.com/business/learn/writing-with-canvas-in-chatgpt,"See how canvas in ChatGPT helps turn notes, transcripts, and rough drafts into polished writing.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),4e3cb0ca2d4273c92aae285a0e6647a6a86956cfadf32877cfed1c6bac35d939,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:42,corporate_blog,tech,OpenAI,模型能力
+96c69e5d6db31d47d1cafd5f8f27b200f9aee95c6c69325d0577e2c1d3c40d9f,Vision and voice in ChatGPT,https://openai.com/business/learn/vision-and-voice-in-chatgpt,See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more naturally.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,multimodal,failed:正文过短(疑似反爬或空页),45f1cc5d17f2d2dddcd9191afb268aed3379e428cf40c25d39583eb0112f4af4,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:44,corporate_blog,tech,OpenAI,模型能力
+a337939559fa412bea865c2b6cfe10931133582330576262416b192df7c02717,Shipping code to your IDE with ChatGPT,https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt,See how ChatGPT can help move generated code into your IDE to speed up development workflows.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),47b597317d3f9fc6751275a836aa1e7afe73f84437b44bca406e923a7765cb1c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:47,corporate_blog,tech,OpenAI,"模型能力, 行业应用"
+465f9a246e5d67a55304d388f93958eb48edfc3e1832af18ea096d83cffab608,Strategic planning with ChatGPT,https://openai.com/business/learn/strategic-planning-with-chatgpt,"See how ChatGPT can support strategic planning by analyzing context, generating options, and turning decisions into next steps.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-04-08,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),96aeeec53efea7acf42165e8abf6bb106a1f9b0f02ff1d3f837daabdc86b3508,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:49,corporate_blog,tech,OpenAI,模型能力
 81238798601688443db0533a2d9c904bce530b0705eb5ba76dc2e2004f052253,OpenAI’s EU Economic Blueprint,https://openai.com/global-affairs/openais-eu-economic-blueprint,"Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.","April 7, 2025
 Company
 Global Affairs
@@ -103009,8 +103377,8 @@ Uber enables outstanding on-demand experiences with AI
 Feb 20, 2025
 Fanatics Betting and Gaming uses AI to focus on the big picture
 Feb 13, 2025",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,AI,ok,69be0adae09644612627abca3702c4afc5893cb2ca0d143240accde49cee30b3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"行业应用, 公司动态"
-df3a75b10e1a98702f6bd03bd0e6e87044cc8165e58f0e5a3eddc03249e31e45,New in ChatGPT for Business: March 2025,https://openai.com/business/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:57,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-67b47f7b6a07b25e0bc9874f3d857294a5064421e6a3027fcb892508b78e3772,New in ChatGPT for Business: March 2025,https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-07 17:56:19,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+df3a75b10e1a98702f6bd03bd0e6e87044cc8165e58f0e5a3eddc03249e31e45,New in ChatGPT for Business: March 2025,https://openai.com/business/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:52,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
+67b47f7b6a07b25e0bc9874f3d857294a5064421e6a3027fcb892508b78e3772,New in ChatGPT for Business: March 2025,https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025,"Join us as we share our latest releases and how ChatGPT is becoming more interactive, customized to the way your teams work, and agentic.",,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-03-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),c233d7a9639a450828985ca3fbe63752309fbb3b91ea1df1a31070ecf721bfc0,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-08 20:04:14,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
 22f5a2bbd46b45651ae41fc10cf2c42eeac8f4568e515e824936253934d3efa4,The court rejects Elon’s latest attempt to slow OpenAI down,https://openai.com/index/court-rejects-elon,"We welcome the court’s March 4, 2025, decision rejecting Elon Musk’s latest attempt to slow down OpenAI for his personal benefit.","March 14, 2025
 Company
 The court rejects Elon’s latest attempt to slow OpenAI down
@@ -107930,8 +108298,8 @@ Lyndon Barrois & Sora
 As of April 26, 2026, the Sora product is no longer available.
 ""It’s allowing you to make content to bypass the traditional ways of having to go through a studio and go through all these things. You can do this now just sitting there, having your vision and your imagination just run wild.""
 Lyndon Barrois, Artist",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,ok,bcb37af21096444ef7fbc7cf5a97cad2f9f989fd98ddb5af1c4b9bca06bf0e58,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,其他
-37b4d783b3065b5e238fb331c3af5eae623c42bf7303a712bbc3fbae8774b753,Vallée Duhamel & Sora,https://openai.com/index/sora-vallee-duhamel,Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3527cc2a0597ce2c9f2f22d98fd3dbf9ed05c4be430025b9a86f2423ba5f4e73,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:55:59,corporate_blog,tech,OpenAI,其他
-e88556624ba9683edfb3b04349989e2814ca66fd5a72d67430798bf6961cf5f3,Put AI to work for your product team,https://openai.com/index/put-ai-to-work-for-your-product-team,Put AI to work for your product team,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),9bd37abef4a51d7787507dc5f5799958df07d4adea79893e8a3eafb0bee75453,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:56:02,corporate_blog,tech,OpenAI,产品发布
+37b4d783b3065b5e238fb331c3af5eae623c42bf7303a712bbc3fbae8774b753,Vallée Duhamel & Sora,https://openai.com/index/sora-vallee-duhamel,Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3527cc2a0597ce2c9f2f22d98fd3dbf9ed05c4be430025b9a86f2423ba5f4e73,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:54,corporate_blog,tech,OpenAI,其他
+e88556624ba9683edfb3b04349989e2814ca66fd5a72d67430798bf6961cf5f3,Put AI to work for your product team,https://openai.com/index/put-ai-to-work-for-your-product-team,Put AI to work for your product team,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),9bd37abef4a51d7787507dc5f5799958df07d4adea79893e8a3eafb0bee75453,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:57,corporate_blog,tech,OpenAI,产品发布
 ba311d26efdbde13681ebf1f099cfe1cc610473ba14fdb2a1b8a6066486048c3,Sora System Card,https://openai.com/index/sora-system-card,"Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is designed to give people expanded tools for storytelling and creative expression.","December 9, 2024
 Publication
 Safety
@@ -109453,7 +109821,7 @@ Creating agent and human collaboration with GPT 4o
 Oct 1, 2024
 Minnesota’s Enterprise Translation Office uses ChatGPT to bridge language gaps
 Sep 26, 2024",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-31,OpenAI-Blog,company_rss,,ok,ad6d8bcc52950fa60427a2fe66b11a5071fb47a0588fdca1f06e56a3d7c3d17c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"模型能力, 行业应用"
-e7a0c343e531b8b1ca07efad6197c9b1fdac4d975423c47269e8828292ae5eb0,Put AI to work for marketing teams,https://openai.com/business/put-ai-to-work-for-marketing-teams,Put AI to Work for Marketing Teams,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-31,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),e42a21cd531e7aab9a92d0acc4f5aaf80f24d0bffdc2ccb980c224ede0b43aab,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:56:04,corporate_blog,tech,OpenAI,其他
+e7a0c343e531b8b1ca07efad6197c9b1fdac4d975423c47269e8828292ae5eb0,Put AI to work for marketing teams,https://openai.com/business/put-ai-to-work-for-marketing-teams,Put AI to Work for Marketing Teams,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-31,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),e42a21cd531e7aab9a92d0acc4f5aaf80f24d0bffdc2ccb980c224ede0b43aab,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:03:59,corporate_blog,tech,OpenAI,其他
 7a25906417295196fabb8848c03396f15a62d432150a2d7bb780118b8fd76f44,Introducing SimpleQA,https://openai.com/index/introducing-simpleqa,"A factuality benchmark called SimpleQA that measures the ability for language models to answer short, fact-seeking questions.","October 30, 2024
 Publication
 Introducing SimpleQA
@@ -110997,7 +111365,7 @@ Global
 Cyber operations
 Author
 OpenAI",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-10-01,OpenAI-Blog,company_rss,AI,ok,4527319a714da97040171fd27b193a90bae5583e72cf390dec1705c0e089add8,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,科学研究
-faf3d5cb6d0727e1045c68f1bc7170db5446c16e29e6c84781ede890aa91424c,Put AI to work: Automate and scale financial operations,https://openai.com/business/put-ai-to-work-automate-and-scale-financial-operations,Put AI to work: Automate and Scale Financial Operations,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-30,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),adadf3a3f773793f5755f31b4dd406f4dd4e066bb5b7d19108702cd9e046e91c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:56:07,corporate_blog,tech,OpenAI,其他
+faf3d5cb6d0727e1045c68f1bc7170db5446c16e29e6c84781ede890aa91424c,Put AI to work: Automate and scale financial operations,https://openai.com/business/put-ai-to-work-automate-and-scale-financial-operations,Put AI to work: Automate and Scale Financial Operations,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-30,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),adadf3a3f773793f5755f31b4dd406f4dd4e066bb5b7d19108702cd9e046e91c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:04:02,corporate_blog,tech,OpenAI,其他
 5117c248acdcdcd1fad954b57030863e317bf3fcc5ac423bc14cd2765cec27cb,Upgrading the Moderation API with our new multimodal moderation model,https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model,"We’re introducing a new model built on GPT-4o that is more accurate at detecting harmful text and images, enabling developers to build more robust moderation systems.","September 26, 2024
 Product
 Upgrading the Moderation API with our new multimodal moderation model
@@ -111807,7 +112175,7 @@ Catherine Brownstein: OpenAI o1 & Genetics
 Say hello to OpenAI o1—a new series of AI models designed to spend more time thinking before they respond. This new series of AI models can reason through complex tasks and solve harder problems than previous models in science, coding, and math.
 ""It’s impossible to be an expert in every single gene. There’s 20,000 genes, you can’t keep everything straight. But AI can.""
 Catherine Brownstein, Geneticist",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-12,OpenAI-Blog,company_rss,,ok,b471f5a0acc8f3c6b8a3eb7c9d415a38a7b1f4fe3801a89976c8b8cdf84fa0c8,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,其他
-1393c8d65ba6393074fdb0023cff98b4bca9872807a5c98aac10288c06ce4bd4,Put AI to work: Lessons from hundreds of successful deployments,https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments,Put AI to Work: Lessons from Hundreds of Successful Deployments,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-10,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),28571821beeaacfe5e0c11f906331113206611a16d5791b0fc5e37a07a287f4c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:56:09,corporate_blog,tech,OpenAI,行业应用
+1393c8d65ba6393074fdb0023cff98b4bca9872807a5c98aac10288c06ce4bd4,Put AI to work: Lessons from hundreds of successful deployments,https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments,Put AI to Work: Lessons from Hundreds of Successful Deployments,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-09-10,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),28571821beeaacfe5e0c11f906331113206611a16d5791b0fc5e37a07a287f4c,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:04:04,corporate_blog,tech,OpenAI,行业应用
 48232f7da0632102717218d6e55c9777f1e0fc230c6d9e275602dc23754c2244,Using GPT-4 to deliver a new customer service standard,https://openai.com/index/ada,Ada uses GPT-4 to deliver a new customer service standard,"Ada uses GPT‑4 to deliver a new customer service standard
 Ada is fueling a
 $100B shift
@@ -111968,8 +112336,8 @@ Practitioners across disciplines meet regularly to share work on digital trust, 
 This mindset has translated to even more opportunities for students. “After seeing the impact of AI, we have introduced degrees at both the undergraduate and graduate level. We’ll soon start graduating students that will have the AI aptitude to make an immediate impact in whatever work they pursue,” says Gonick.
 Bring ChatGPT Edu to your campus
 Talk with our team",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,ok,95d55d3ea3de4e5ee179f3d96d29287ed930210343dd904f003d643114f61f26,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-d7dcfd363d0702ea2e08e7012c5f0456d5fb9b3c04487ca674d8f12ac1abfa90,Fine-tuning GPT-4o webinar,https://openai.com/business/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-07 17:56:12,corporate_blog,tech,OpenAI,模型能力
-45108b5d56985b94a29807b0bb4c00374860e3306d153f9c2a04d79adfd4c463,Fine-tuning GPT-4o webinar,https://openai.com/business/learn/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-07 17:56:22,corporate_blog,tech,OpenAI,模型能力
+d7dcfd363d0702ea2e08e7012c5f0456d5fb9b3c04487ca674d8f12ac1abfa90,Fine-tuning GPT-4o webinar,https://openai.com/business/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-08 20:04:07,corporate_blog,tech,OpenAI,模型能力
+45108b5d56985b94a29807b0bb4c00374860e3306d153f9c2a04d79adfd4c463,Fine-tuning GPT-4o webinar,https://openai.com/business/learn/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-08 20:04:17,corporate_blog,tech,OpenAI,模型能力
 2c660ca72b3857ed254d310bbf19778cf20355029fd0c82bb98d2f8099904748,OpenAI partners with Condé Nast,https://openai.com/index/conde-nast,Condé Nast,"August 20, 2024
 Company
 OpenAI partners with Condé Nast
@@ -123765,4 +124133,4 @@ Creating websites in minutes with AI Website Builder
 May 29, 2025
 Delivering LLM-powered health solutions
 Jan 4, 2024",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-03,OpenAI-Blog,company_rss,,ok,92051a82a7c898dbbd4a8d6c4c088e3540a936f49411ae3b2ea4c95951f2dc40,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,模型能力
-15c5de2221f2be6bfe21da14d42b35f4b0849919d2222f0e6b1bcc947753b467,Creating next-gen characters,https://openai.com/index/inworld-ai-DO-NOT-PUBLISH,Using GPT-3 to create the next generation of AI-powered characters.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-01,OpenAI-Blog,company_rss,"AI, AI-",failed:HTTP404,6cb36a3fb17bed700cfff2638a2abd18be7fe4f4f3e067ef6a4db43ae1185f49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-12-07 17:56:14,corporate_blog,tech,OpenAI,模型能力
+15c5de2221f2be6bfe21da14d42b35f4b0849919d2222f0e6b1bcc947753b467,Creating next-gen characters,https://openai.com/index/inworld-ai-DO-NOT-PUBLISH,Using GPT-3 to create the next generation of AI-powered characters.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-01,OpenAI-Blog,company_rss,"AI, AI-",failed:HTTP404,6cb36a3fb17bed700cfff2638a2abd18be7fe4f4f3e067ef6a4db43ae1185f49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-12-08 20:04:09,corporate_blog,tech,OpenAI,模型能力
