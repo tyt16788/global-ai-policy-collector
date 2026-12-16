@@ -232,3 +232,9 @@
 2026-12-16 04:25:13,Anthropic-News,https://www.anthropic.com/news,ok,,29,1
 2026-12-16 04:25:13,Meta-Newsroom,https://about.fb.com/news/feed/,ok,,10,1
 2026-12-16 04:25:14,Microsoft-Research-Blog,https://www.microsoft.com/en-us/research/feed/,ok,,10,1
+2026-12-16 20:29:01,OpenAI-Blog,https://openai.com/news/rss.xml,ok,,1471,1
+2026-12-16 20:29:01,GoogleDeepMind-Blog,https://deepmind.google/blog/rss.xml,ok,,100,1
+2026-12-16 20:29:02,NVIDIA-Blog,https://blogs.nvidia.com/feed/,ok,,18,0
+2026-12-16 20:29:02,Anthropic-News,https://www.anthropic.com/news,ok,,29,1
+2026-12-16 20:29:02,Meta-Newsroom,https://about.fb.com/news/feed/,ok,,10,3
+2026-12-16 20:29:03,Microsoft-Research-Blog,https://www.microsoft.com/en-us/research/feed/,ok,,10,0

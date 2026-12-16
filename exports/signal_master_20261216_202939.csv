@@ -1995,6 +1995,71 @@ here
 Footnotes
 01
 We put square brackets around periods in domain names and IP addresses so that readers don’t visit them by accident. Some could contain malware or be repurposed by threat actors in the future. For the same reason, we link only to archived versions of the operation’s webpages.",GLOBAL,全球（企业信号）,企业,Anthropic,企业博客,en,,Anthropic-News,company_html,,ok,f8b98de3b9829e32cf318608f6fd6e942b13ac457026f080191fa4db870f3e5a,"{""blog"": ""https://www.anthropic.com/news""}",2026-12-16 04:25:13,2026-12-16 04:26:10,corporate_blog,tech,Anthropic,其他
+f0dbc7f0d02ee2fcfeabaf8feea0349b2bca518944d4db18db89db7c0f1cd982,principles for embedding independent evaluators in frontier AI companies,https://www.anthropic.com/news/policy-principles-embedded-evaluators,Policy principles for embedding independent evaluators in frontier AI companies,"01
+Embedded evaluation should focus on a defined set of catastrophic risks from frontier models
+As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our
+policy framework
+called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by
+urging developers
+to embed evaluators inside their companies with access similar to that of internal safety staff. We have since
+embedded a team from METR
+at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation
+should be required
+across the industry, and we urge policymakers to pass such laws in 2027.
+The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help governments stay informed and, if action is needed, base their decisions on empirical evidence and expert judgment.
+This kind of practice is still experimental, and there are many open questions to work through, such as how best to protect security details and trade secrets, and how to build a larger field of qualified IVOs. But with AI capabilities advancing so quickly, governments can’t afford to wait for the field to mature before passing laws.
+Here, we lay out seven principles for what we think makes a good embedded evaluation law. At a minimum, such a law should task IVOs with assessing both the risks a developer’s models pose and how well the developer’s safety practices manage them. It should also give governments authority to step in when these assessments show strong evidence of catastrophic risk. We think embedded evaluation laws should apply to frontier developers that pass set thresholds for either AI revenue or spending on AI development, and cover any of their models trained with more than 10²⁵ FLOPs, although
+we acknowledge
+that this is an imperfect metric.
+Beyond that, we make specific recommendations where we believe the case for them is strong, and outline options where we expect several to work or our thinking is still developing. These principles are a snapshot of our current views. They draw on our experience with outside evaluators, whom we have only recently begun to embed, though the terms of that work don’t exactly match everything we recommend below. We expect our views to evolve—potentially significantly—as we learn more from this work and as AI capabilities continue to advance.
+1. Embedded evaluation should focus on a defined set of catastrophic risks from frontier models
+Embedded evaluation is an intensive form of oversight. IVOs have an ongoing, on-site presence at a developer, where they assess the risks its models pose during training and internal use, as well as after release. This gives outside experts access to a company’s internal systems and sensitive information, and requires significant time from its staff. For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen from inside the company. Laws should have IVOs focus on a limited set of these risks: loss of control, automated AI research and development (including recursive self-improvement), biological weapons, offensive cyber operations, and the security of model weights and other critical technologies that could significantly increase catastrophic risk if stolen.
+There are not enough qualified IVOs today to evaluate each of these risks, in depth, for every frontier developer. While the field grows, governments should be able to choose which risks IVOs prioritize across the industry, and should start with the developers furthest along the frontier. We recommend putting loss of control and automated AI research and development first, since both are highly consequential and especially hard to evaluate from outside a company. Requirements can then expand to the other risks mentioned above as the field builds the expertise to assess them.
+2. IVOs should review developers’ safety practices and make their own assessment of risk
+IVOs should review whether a developer follows its own safety policies. They should also evaluate how well those policies and other safety practices reduce risk. Finally, they should reach their own conclusions about how much catastrophic risk the developer’s models still pose in the areas covered by law.
+How IVOs carry out this work will depend on whether there are clear standards to assess developers against. In some areas, like monitoring AI systems and securing model weights, we think shared standards are possible today, though they will be hard to develop. Governments should support that work, and once strong standards exist, IVOs should verify whether developers meet them.
+In other areas, like alignment, standards are likely further off because the science is still early and there is no agreement on how to measure risk. Until such standards exist, IVOs will have to rely more on their own judgment, and their work will be more subjective than, say, a financial audit. Developers may sometimes reasonably disagree with what they conclude. IVOs should help others weigh their conclusions by being clear about the evidence behind them and how confident they are.
+There are ways to add structure to these assessments besides formal standards. For instance, developers could give IVOs specific safety claims to test, or governments could set common questions for IVOs to answer, which would make findings more comparable across companies. Developing standards for as many areas as possible should still be the long-term goal, but governments should be able to require embedded evaluation and act on what IVOs find without waiting for them.
+3. Governments should be able to act on what IVOs find
+Governments should have the authority to intervene before a catastrophe occurs, and IVOs can give them independent evidence to decide whether action is justified. For that to work, IVOs need to be able to share their findings with governments securely and without fear of retaliation. Their recommendations can inform government decisions, but they should not be binding on their own.
+In most cases, developers should first have a chance to respond to an IVO’s assessment and fix any problems it identifies. As we have
+advocated in the past
+, governments should be able to step in if that response proves insufficient, by seeking either fines or, in the most serious cases, a court order to restrict the development, internal use, or deployment of the affected models. When a risk is too urgent to wait for the developer to respond, there should be a faster path where IVOs can alert governments right away and governments can seek an order quickly.
+There also need to be guardrails so these powers are applied consistently and not misused. Governments should only restrict models when action is needed immediately to address a catastrophic risk to the public, and developers should be able to challenge these decisions, although in an emergency that may have to happen after the fact.
+4. IVOs should have roughly the same access as internal safety staff, with safeguards for sensitive information
+To assess risk effectively, IVOs need access similar to that of internal employees who do comparable risk assessments. Governments will need to define what this means in practice, including a minimum level of access. In our experience so far, a few things have been especially important:
+Internal models:
+IVOs should be able to use and test models that are deployed internally, with the same tools and agent scaffolds employees use.
+Compute and time:
+IVOs will often need to run experiments, like testing safeguards or checking a developer’s results. They should get enough compute and time to do this work, and at least as much as an internal team would.
+Records and communications:
+IVOs should have access to relevant internal documents and discussions. It is hard to know ahead of time what those will be, so this likely means broad access rather than a narrow set of pre-approved items.
+Employee conversations:
+IVOs should be able to ask to speak with any employee, and employees should be free to accept or decline. These conversations should not be subject to extra monitoring or restrictions from the developer. Employees should not face retaliation for their choice, and public reports should not reveal who they are.
+Ease of access:
+IVOs should be able to get relevant information about as easily as internal safety teams can, without burdensome processes. They should also have a point of contact who can explain how relevant systems work.
+Such broad access needs to come with some protections. If leaked or misused, certain information could compromise user privacy, expose security weaknesses, or make it easier for others to develop dangerous AI capabilities. Developers should be able to withhold a few narrow categories entirely, such as privileged material and customer data. For other high-risk information, such as security vulnerabilities and sensitive research, they should be able to set reasonable conditions on how IVOs access it, for instance, by requiring additional approval or limiting access to a small number of evaluators with a clear need. If an IVO believes it has been denied access it needs, it should be able to say so in its reports and bring the dispute to a neutral body, such as an independent board or court, for quick resolution.
+IVOs themselves should be held to strong security and confidentiality requirements, including background checks and security training for their staff. They should only ever use the information they receive to assess risk. Governments should help set these requirements, which could develop into shared standards for the field and inform licensing. There may also need to be rules that prevent sensitive knowledge from moving between companies, such as barring an individual evaluator from working at more than one developer at once, or requiring a waiting period before they can take a job at a developer. In the near term, however, governments may need to weigh these rules against the limited supply of qualified evaluators, since overly strict limits could make it hard to staff IVOs.
+5. IVO reports should be public, neutral, and grounded in evidence
+IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable. Publishing them would help researchers and the public understand the risks frontier models pose and put pressure on developers to address problems.
+IVO reports should focus on what the IVO considers its most important findings, be clear about the evidence behind them, and include substantive information about their methods, confidence, and level of access. Over time, these reports could also help governments assess the quality of IVOs themselves.
+Before a report is published, developers should have enough time to review it and flag anything they consider inaccurate or misleading. IVOs should correct factual errors and consider other feedback, but the final report should reflect their own judgment. If a developer disagrees with a report’s conclusions, it should be able to respond publicly.
+Developers should also be able to redact sensitive information, but not to hide unfavorable findings. There should be clearly defined grounds for redaction, such as public safety, intellectual property, legal obligations, and privacy, and developers should aim to keep redactions to a minimum. Reports should say in general terms what was redacted and why, and IVOs should be able to raise objections to redactions they disagree with. When a finding is dangerous to publish in full, such as a flaw in a safeguard that attackers could exploit, the report should still describe the problem in general terms and say how serious it is, but leave out details that could cause harm.
+Governments may need more detail than a public report can include. If so, they could be allowed to review a less redacted version, but only once strong legal and security protections are in place. A leak could help attackers break into or misuse developers’ systems, or help authoritarian regimes or developers not covered by these laws move toward uncontrolled recursive self-improvement. Any law that gives governments this access should therefore, at a minimum, limit it to a small number of authorized officials, restrict further sharing, exempt the material from public records requests, and only allow access on systems at least as secure as the developer’s own.
+6. IVOs should be independent from the developers they assess
+Embedded evaluation only works if governments and the public can trust that an IVO’s findings reflect its own judgment. If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work. Ideally, IVOs should be funded and selected independently of the developers they assess, for instance, through a pooled fund and a neutral process for assigning them. However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed. If so, there should be strong conflict-of-interest rules. An IVO’s pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits. Evaluators should also not have a financial stake in the developer and should be kept separate from any other work the IVO does for it.
+Developers also need to be able to end an engagement, since they may have legitimate concerns about an IVO’s performance or security practices. To prevent retaliation, they could be required to explain their reasons to the government, have a replacement in place before the outgoing IVO leaves, and provide reasonable severance. If an IVO is responsible for a security breach or serious misconduct, developers should be able to end the engagement right away and explain their reasons afterward.
+Embedded evaluators could also come from government, under laws that apply evenly across the industry. This could be a positive approach, since government evaluators would not depend on developers for funding and could bring national security expertise. However, we are still working through what it might look like in practice, including how to make sure sensitive information stays secure and is only used to assess risk, as well as how governments could coordinate to avoid overlapping or unnecessarily burdensome evaluations.
+7. Policy should help build a larger and more capable field of IVOs
+The success of embedded evaluation depends on having enough capable IVOs to do the work, and today only a handful of organizations have the right mix of AI, auditing, and risk-specific expertise. Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience. But developers should not wait for a mandate; we have already started working with embedded evaluators, and we encourage other developers to do the same.
+Governments should pass laws quickly, even though the field is still small. AI capabilities are advancing fast, and waiting for more IVOs to emerge before acting could leave serious risks unchecked. From the start, IVOs should be able to raise concerns and governments should be able to take action on them. At the same time, laws should not require more evaluation work than the field can realistically take on. Instead, requirements should phase in as more qualified IVOs become available. One idea we find interesting is for governments to start with pilots, on terms negotiated with developers, so that what they learn can shape the requirements.
+Governments will also need ways to make sure IVOs can do high-quality, independent work, without making it unnecessarily difficult for new organizations to enter the field. We think the best way to do this is to license IVOs for the specific risks they are qualified to evaluate, and to renew those licenses based on the quality of their work. These licenses will be valuable, so the process for awarding them should be protected from political influence and should give equal preference to small but qualified evaluators as they do to large firms. Grants, training programs, and liability protection for good-faith findings could also help new IVOs get started. And since the same few IVOs may be in demand in several jurisdictions at once, governments should look for ways to recognize one another’s licenses or ratings.
+Looking ahead
+There remain many open questions, such as what levels of risk and evidence should justify different types of government action, how to judge the quality of an IVO’s work, and who should settle disputes over access and redactions. There are also many areas where we would like to see further technical research, such as tools that let IVOs investigate incidents and test safeguards that involve sensitive data without compromising user privacy.
+We will keep working on these as we learn from our own program, and we welcome input from governments, evaluators, researchers, and other developers. We also plan to share more on how embedded evaluation fits into pacing frontier AI development, as part of our
+Frontier Safety Roadmap
+.
+These open questions are important, but they should not stop governments from acting. We hope these principles can help policymakers pass strong embedded evaluation laws in 2027.",GLOBAL,全球（企业信号）,企业,Anthropic,企业博客,en,,Anthropic-News,company_html,AI,ok,2a359ea58312484c2e8b5421014468343f9e3d8bc6b028012c25dfdc392351aa,"{""blog"": ""https://www.anthropic.com/news""}",2026-12-16 20:29:02,2026-12-16 20:29:33,corporate_blog,governance,Anthropic,政策法规
 4caf894935449d8a00d48827f1cca255e08a3b375ee01acafa45d4912fd7a412,Lyria 4: Evolving music generation into co-production,https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/,,"Lyria 4: Evolving music generation into co-production
 Dec 15, 2026
 |
@@ -2219,6 +2284,159 @@ Your information will be used in accordance with
 Google's privacy policy.
 You may opt out at any time.
 Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-12-15,GoogleDeepMind-Blog,company_rss,,ok,8661023eb41e96de6659ca535754bf2269f8b994f5388273ca6d6d7aa7bd4264,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-12-16 04:25:12,2026-12-16 04:26:11,corporate_blog,tech,Google DeepMind,科学研究
+f8b10aa0724c0fa0dfd52a6b864ee2c19793ccbbb77e0e3723161c917965ec3c,Gemini Decision 2: A frontier decision model,https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/,,"Gemini Decision 2: A frontier decision model
+Dec 15, 2026
+|
+x.com
+Facebook
+LinkedIn
+Mail
+Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business.
+Felix Yu
+Principal Scientist, Google DeepMind
+Sarah McCarthy
+Product Manager, Google DeepMind
+x.com
+Facebook
+LinkedIn
+Mail
+Read AI-generated summary
+We're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks. It lets you score text, images, audio, and video in milliseconds to answer complex questions without output-token fees. You can try it today in Google AI Studio or in public preview with Gemini for business.
+Summaries were generated by Google AI. Generative AI is experimental.
+Today, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the
+Gemini Decisions API
+in
+Google AI Studio
+and in public preview in
+Gemini for business
+, at the same price of $0.10 per 1M input tokens with $0 output tokens.
+Unlike generative models that write out text word by word, a decision model takes your input (text, images, audio, video, or PDFs) along with fixed questions and directly returns probability scores for each option in one step. You can ask hundreds of yes/no, multiple-choice, or rubric-scoring questions against one shared input in milliseconds. Since we launched the Gemini Decisions API last month, teams across Google and external developers have scored more than 30 billion decisions through the API.
+Faster and more accurate
+Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79. It also lowers end-to-end API latency to 120-170 ms. Across our evaluations, it displays the largest gains on multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding, and native multimodal tasks.
+What improves in practice
+Five areas see the biggest practical jump:
+Long-context document and transcript evaluation:
+Better reasoning lets you run dozens of compliance and rubric checks over contracts, PDFs, and multi-turn agent histories with up to 256K tokens in a single request.
+Image and video judgment:
+Stronger visual grounding and video understanding allow agents to verify screen state before clicking and score video frames directly.
+Complex, knowledge-intensive tasks:
+Higher scores on benchmarks like AA-Omniscience-Decision and MMLU-Pro enable fast grading of technical content and routing complex queries.
+Agentic routing and tool selection:
+Better tool-use judgment lets agents decide when to call a tool, route a query to a faster Gemini model, or escalate to deeper reasoning.
+In-context ranking and retrieval:
+Stronger ranking accuracy enables search and RAG pipelines to rerank candidate documents or products in a single request.
+Here is how to evaluate a video across yes/no (noul), multiple-choice (choice), and rubric-scoring (score) questions in one API call:
+from google import genai
+client = genai.Client(http_options={""api_version"": ""v1beta""})
+result = client.decisions.create(
+model=""gemini-decision-2"",
+input=[
+{
+""type"": ""video"",
+""uri"": ""https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4"",
+""mime_type"": ""video/mp4"",
+""resolution"": ""low"",
+},
+],
+questions={
+""has_fire"": {
+""type"": ""noul"",
+""instructions"": ""Does the video show fire or flames?"",
+},
+""format"": {
+""type"": ""choice"",
+""instructions"": ""Classify the video format."",
+""criteria"": {
+""advertisement"": ""Product ad or commercial."",
+""tutorial"": ""How-to guide or walkthrough."",
+""news"": ""News report or interview."",
+},
+""action_intensity"": {
+""type"": ""score"",
+""instructions"": ""Rate the visual action intensity of the clip."",
+""criteria"": [
+""Calm scene with minimal motion."",
+""Moderate movement or cuts."",
+""Fast-paced action with dramatic effects."",
+],
+},
+)
+print(""has_fire:"", round(result.answers[""has_fire""].noul, 2))
+print(""format:"", result.answers[""format""].choice)
+intensity = result.answers[""action_intensity""]
+print(f""intensity={intensity.score:.2f} confidence={intensity.confidence:.2f}"")
+See Gemini Decision 2 in action:
+Gemini Decision 2 scans 100 PDF agreements in under 1 second to flag 97 signed and 3 unsigned contracts drilling into each flagged file and highlighting missing vendor signatures.
+Call Router classifies incoming customer support audio across Billing, IT, Shipping, and Sales in a single forward pass with Gemini Decision 2 routing handoffs without a separate speech-to-text step.
+Gemini Decision 2 evaluates 10 parallel yes/no checks looking for red cars in a video scoring 2,330 decisions in 9.7 seconds to count 10/10 passing red cars.
+Gemini Decision 2 evaluates four multimodal scenarios running yes/no, 4-option choices and rubric checks in parallel to trigger downstream tool calls.
+How teams at Google are building with Gemini Decision 2
+Teams across Google are adopting Gemini Decision 2 to replace custom classifiers and slower generative checks across large-scale production systems:
+Content quality for YouTube recommendations:
+YouTube uses the Decisions API to evaluate content quality signals at scale for its recommendation system. Calibrated probabilities give YouTube faster, more accurate quality signals than generative calls.
+Selecting better offers in Shopping:
+The Google Shopping retrieval team uses the Decisions API to prefer reliable, competitively priced offers over listings with high shipping fees or higher total prices. It turns a long instruction with more than 10 quality preferences into one decision: Is this offer good for buyers?
+How early adopters are using Gemini Decision 2
+Across our Early Access Program on
+Google AI Studio
+via Gemini API and
+Gemini for business
+, teams are already using Gemini Decision 2 on production workflows:
+Sorting through long, mixed documents:
+Teams run parallel policy and triage checks at once across chat threads, emails, smartphone photos, and multi-page PDFs. More reliable confidence scores clear obvious non-matches automatically and cut manual follow-up reviews.
+Reviewing audio calls:
+Operations teams score customer calls directly from audio recordings. They get quality checks, compliance flags, and call routing in one step, without running a separate speech-to-text system first.
+Visual checks and severity grading:
+Engineering teams inspect images and video to grade issue severity and cut false alarms.
+Start building today
+Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a no-cost tier in
+Google AI Studio
+for prototyping. Your shared input is billed once per request regardless of how many questions you evaluate, with no output-token charges or variable thinking-token bills.
+New to Gemini Decision
+: Grab an API key in
+Google AI Studio
+, test your prompts in the
+Decisions API Playground
+, and read the Python, JavaScript, and REST guides in the
+Decisions API documentation
+.
+Existing Gemini Decision users:
+Update your model code to gemini-decision-2 and follow the
+migration guide
+.
+Enterprise teams
+: Try Gemini Decision 2 in public preview in
+Gemini for business
+via the Gemini Decisions API on Google Cloud.
+Developers using third-party frameworks
+: Gemini Decision 2 works with
+OpenRouter
+,
+LangChain
+,
+Vercel
+,
+LiteLLM
+,
+Pydantic AI
+,
+Pipecat
+,
+LiveKit
+, and
+OpenCode
+, alongside the google-genai SDKs.
+Get the latest news from Google in your inbox
+Sign up for our newsletters with product updates, event information, special offers, and more.
+Done. Just one step more.
+Check your inbox to confirm your subscription.
+You can also subscribe with a
+different email address
+.
+Your information will be used in accordance with
+Google's privacy policy.
+You may opt out at any time.
+Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2026-12-15,GoogleDeepMind-Blog,company_rss,,ok,b5fc3c516a14b8227ec32d200930eba6d6b3db83f1d5bfa8e807cbf1d1f2fe39,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-12-16 20:29:01,2026-12-16 20:29:34,corporate_blog,tech,Google DeepMind,模型能力
 29ac10025ac84179c3bc9529f3066e4968de8e0d16f69aa6c893b7a51760c334,Easing power grid congestion,https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/,CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.,"December 11, 2026
 Research
 Easing power grid congestion
@@ -12643,6 +12861,207 @@ Introducing Gemini 3
 Gemini 3, our most intelligent model, combines all of Gemini’s capabilities together so you can bring any idea to life.
 See more
 Posted in:",GLOBAL,全球（企业信号）,企业,Google DeepMind,企业博客,en,2025-11-18,GoogleDeepMind-Blog,company_rss,,ok,98aca3f12c6c3c3007d0f72805d72642df808ca12d30822f0a2bcf1fff8480d3,"{""blog"": ""https://deepmind.google/blog/"", ""feed"": ""https://deepmind.google/blog/rss.xml""}",2026-10-18 15:58:26,2026-10-18 16:19:35,corporate_blog,tech,Google DeepMind,其他
+a2a51a76fc262b76046450a403b83bf7fe077143af38b2a99dd9c1542514f0c4,Disrupting the Connectivity Behind Myanmar-Based Scam Centers,https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/,"Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .","Online scams operate across borders and services to reach people around the world, with criminal centers in Southeast Asia exploiting both digital platforms and internet infrastructure to power their operations. These scams cause real harm — taking people’s savings and undermining trust — and p
+rotecting people requires action against both the perpetrators and the connectivity that powers their crimes.
+The fifth Joint Disruption Week was held in Bangkok from December 2 to 4. Hosted by the Royal Thai Police’s Anti-Cyber Scam Center (ACSC) in partnership with Meta and the FBI, the focus was on
+targeting scam networks operating primarily from Myanmar and disconnecting the infrastructure they use to keep their operations online.
+The Disruption Week brought together
+Thai internet service providers, tech industry partners, and international law enforcement from Thailand, the United States, Australia, Canada, India, Indonesia, Japan, Malaysia, New Zealand, Philippines, Singapore, South Korea, and Taiwan.
+Results of the operation include:
+Digital Disruptions:
+Meta removed more than 245,000 accounts tied to criminal scam networks  from Facebook and Instagram. The operation disrupted unauthorized internet access to more than 18,000 IP addresses, severing telecommunication capabilities along the Thailand–Myanmar border.
+Asset Seizures and Real-World Accountability:
+422 digital wallets linked to criminal scam syndicates were identified, and authorities froze digital assets worth approximately 231 million baht ($6.8 million USD). Leads on 40 scam centers were shared, and law enforcement confirmed the arrests of 50 individuals in connection with 36 online fraud cases, with further investigations ongoing.
+Real-Time Intelligence Gains:
+Information shared during the operation continues to provide new opportunities to deepen investigations, enabling platforms to grow their scale of detection and enforcement against criminals.
+A majority of the disrupted networks appeared to target people in Australia, Canada, Indonesia, Japan, Singapore, South Korea, Taiwan, Thailand, the UK, United States, Poland, and Vietnam.
+https://about.fb.com/wp-content/uploads/2026/12/01_Video.mp4
+“Scammers operate across platforms and across borders.  By working closely together, industry and law enforcement can move faster, and punch back harder, against these vast criminal networks.  Alongside our partners, we recently took the fight directly to scam centers in Myanmar as part of our fifth Joint Disruption Week.  We removed more than 245,000 accounts targeting people on four continents and shared intelligence that helped sever criminal internet access and advance active investigations. In total, we’ve now removed more than 17.7 million accounts connected to criminal scam centers over the past year. We are grateful to the FBI, US Department of Justice, Royal Thai Police, other global law enforcement agencies, and industry partners for working together to hit scammers where it hurts most.  We’ll keep working with law enforcement and industry to pursue scammers wherever they operate.”
+— Chris Sonderby, VP and Deputy General Counsel, Meta
+“This Disruption Week led to 50 arrests across 36 online fraud cases. We identified 422 digital wallets linked to scammers, froze approximately $6.8 million in cryptocurrency, and cut off unauthorized internet access linked to more than 18,286 IP addresses. The ACSC will continue working with partners from all participating countries to follow up on the intelligence we gathered, pursue new leads, identify new sites and networks, and track the relocation of scam compounds. We want to show that when government agencies, the private sector, and international partners work together in earnest, we can disrupt transnational crime at its source.”
+— ⁠Police Lieutenant General Jirabhop Bhuridej Assistant Commissioner General, Royal Thai Police and the Deputy Director of the ACSC
+“
+Through Operation Blackout, the FBI is proud to stand alongside the Royal Thai Police, its Anti-Cyber Scam Center (ACSC), Thailand’s National Broadcasting and Telecommunications Commission (NBTC), Thailand’s telecommunications and internet service providers, and our US private sector partners to shut down internet connectivity to dozens of scam compounds in Myanmar. This is not a temporary disruption but a sustained effort to dismantle these criminal operations, and our message is clear: we will continue to shut down the infrastructure that enables your crimes, there is no safe haven, and justice will find you.”
+— Benjamin Virtue, FBI Bangkok Law Enforcement Attaché
+“As Thailand’s telecom regulator, the Office of the NBTC, worked with every licensed telecom operator in the country to cut off services used by cross-border scam networks. We reduced signal power and removed mobile towers along the border, suspended suspicious mobile numbers, and severed unauthorized fiber-optic lines serving scam compounds across the border. Cutting connectivity is only the first step. We and the operators are ready to share information, in accordance with the law, with the ACSC, the FBI, and other law enforcement partners so they can track down those responsible and dismantle the networks behind these scams.”
+— Mr. Sutisak Tantayotin, Deputy Secretary-General, NBTC
+“Combating transnational fraud requires a collective global response. Taiwan’s Criminal Investigation Bureau is committed to strengthening international law enforcement cooperation and public-private partnerships to combat evolving scam threats. Through this Joint Disruption Week, law enforcement agencies and technology partners have demonstrated the importance of intelligence sharing, technological collaboration, and coordinated action in disrupting transnational criminal networks. Taiwan looks forward to further deepening cooperation with international partners to prevent fraud, protect the public, and build a safer and more trustworthy digital environment for all.”
+— Yeh-Hsien Lin, Deputy Director of the International Criminal Affairs Division, Criminal Investigation Bureau, Taiwan.
+“Scam syndicates operate across borders, exploit global platforms and target victims across the world. No single country or company can defeat them alone. Disruption Week brought law enforcement and industry together to act on shared intelligence at speed and the Royal Malaysia Police was proud to contribute. The leads we developed in Bangkok are already being pursued. This is the model we must continue to build on: sustained international cooperation, trusted partnerships with technology companies and a shared commitment to holding these criminal networks accountable wherever they operate.”
+— Deputy Commissioner Police Dato’ Shamsul Amar bin Ramli, Deputy Director (Cyber Crime), Commercial Crime Investigation Department, Royal Malaysia Police
+“Transnational organized fraud cannot be effectively addressed by the law enforcement agency of any single country. To tackle this challenge, cooperation is essential not only with law‑enforcement agencies such as the Royal Thai Police and the FBI, but also with private-sector partners, including global platform providers such as Meta. The National Police Agency of Japan will further strengthen collaboration with law‑enforcement agencies around the world, as well as with relevant private‑sector partners, in order to combat transnational organized fraud through enhanced international cooperation.”
+—
+Masaya Kobayashi, Director of the Second Organized Crime Division, Organized Crime Department, Criminal Affairs Bureau, National Police Agency, Japan
+“Effective collaboration between law enforcement agencies and industry partners is critical to impose consequences on scam syndicates. The SPF looks forward to continued collaboration with the industry to detect and disrupt scam syndicate operations, and to bring scam offenders to justice.”
+—
+Deputy Assistant Commissioner Gregory Kang, Deputy Commander, Cyber Command, Singapore Police Force
+Stopping Criminals Through Cross-Industry Partnership
+This operation brought together industry partners across online services to coordinate action against the criminal networks using them.
+This included work on scam domains, cryptocurrency assets, and management accounts, with each partner acting on different parts of the attack chain and sharing information.
+“Scam compounds rely on a complex network of digital services and internet infrastructure. Microsoft’s Digital Crimes Unit and LinkedIn helped identify thousands of accounts associated with scam operations and shared intelligence on the infrastructure supporting these criminal networks. That’s the value of Joint Disruption Weeks: bringing industry and law enforcement together to disrupt criminal activity while sharing intelligence that helps us improve our detections and safeguards against future abuse.”
+—
+Steven Masada, Associate General Counsel and General Manager, Digital Crimes Unit, Microsoft
+“Working with the FBI, Meta, the Thai Police Anti Cyber Scam Center, and key partners, this week in Bangkok, Silent Push supported the collaboration with signals on IP addresses used for the main network connectivity of Myanmar scam compounds. We detected a significant degradation of that infrastructure, indicating the compounds are struggling to obtain new connectivity. As the scammers’ single point of failure, cutting off connectivity is essential because without it, they can’t operate.”
+—
+Michael Sweeney, Director, Preemptive Cyber Defense, Silent Push
+“Chainalysis is proud to support Operation Disruption Week Bangkok. We are grateful to Meta, the FBI, and the Royal Thai Police ACSC for hosting and collaborating on this effort. The success of this operation demonstrates what is possible when law enforcement, technology companies, and intelligence providers work together toward a common goal. By connecting intelligence across platforms, infrastructure, and the blockchain, we can move beyond identifying criminal activity and help disrupt the networks that enable it. Scam compounds do not operate in isolation. They rely on an interconnected ecosystem of financial services, telecommunications infrastructure, and online platforms. Bringing together organizations with visibility into different parts of that ecosystem creates opportunities for disruption that no single organization could achieve alone.”
+—
+Tom McLouth, Senior Intelligence Analyst, Chainalysis
+“Disruption Week Bangkok showed what public-private collaboration can do against scam compounds. TRM Labs helped map scam compounds’ internet infrastructure, and authorities and telecom operators used that intelligence to take them offline. Working from intelligence shared by Meta and other companies, we also traced the money these operations generated, allowing law enforcement to freeze millions of dollars in scam proceeds. When law enforcement brings together the right private-sector organizations, each with its own expertise, we can do real damage to these networks.”
+— Chris Wong, Mission Director, TRM Labs
+Making It Harder for Scam Centers to Rebuild
+Scam centers depend on internet access to communicate with victims, using websites to deceive people and accounts to reach new targets and manage their operations. Taking down scam accounts makes it harder for these networks to reach people, while disrupting the communications infrastructure they rely on helps prevent them from easily reconstituting.
+Since last year, Meta has removed more than 17.7 million accounts from Facebook and Instagram associated with criminal scam centers, including through previous Joint Disruption Weeks. In October, Meta
+removed
+more than 3.7 million accounts from Facebook and Instagram as part of a Joint Disruption Week targeting scam centers based in West Africa. In
+June
+, we announced an effort that combined account removals, cryptocurrency freezes, connectivity disruption and arrests. Our
+work with the Singapore Police Force
+has also shown how shared information can help investigators disrupt connected networks before they launch new scam campaigns.
+We’ll keep working with law enforcement and across industry to disrupt these networks and make it harder for them to reach new victims and help protect people on our platforms.
+Category
+:
+Meta
+Tags:
+Scams
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-16,Meta-Newsroom,company_rss,,ok,3f4f91a693636bef2149f4ede705bd70a7827154756bded713124f5c13642a5b,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-16 20:29:02,2026-12-16 20:29:33,corporate_blog,tech,Meta,合作生态
+cf1ed71ea412e6a141f5c02251e4d235477292669b0a859d94081805794ad64a,Muse is Now in India and Connects People with the Brands they Love and Use Daily,https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/,Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .,"Ordering groceries for a dinner party, finding the perfect outfit this wedding season at a discount or planning a long weekend away can mean switching between apps, checking prices and sorting through options. Starting today, people in India can ask Muse, Meta’s personal AI agent, to help with those everyday tasks.
+What you can do with Muse in India
+Muse connects with some of India’s leading consumer and retail brands and can help you access services across food and groceries, shopping, entertainment, travel and more. Tell Muse what you need and let it do the rest, all through services you already use in your everyday lives. You’re always in control, before Muse completes an important task, like sending an email, making a purchase or booking, it shows you what it’s about to do and waits for your approval.
+Connectors and Website Experiences Available At Launch
+Food Delivery and Quick Commerce
+Zomato:
+Muse can help you discover new restaurants or simply order food to be delivered at your doorstep.
+Swiggy:
+With Muse, you can order a meal on Swiggy, get groceries delivered with Instamart or reserve a table at your favourite restaurant with Dineout.
+Blinkit:
+Getting groceries and everyday essentials delivered quickly is now even easier with Muse.
+BigBasket:
+Muse can help you put together a cart of groceries and household essentials for delivery.
+Travel and Entertainment
+MakeMyTrip:
+Muse can find flights and hotels and build itineraries that fit your dates and budget.
+ixigo
+: Find train, bus or flight options for your upcoming trips with Muse now.
+Paytm Travel:
+Muse can now help you search for the best options and book bus, train, or flight tickets for you.
+BookMyShow:
+Ask Muse to find movie showtimes near you or see what concerts and live events are coming up, and it can even pick your seats for you.
+District:
+Plan an evening out with Muse by asking it to find you a place to eat, check movie showtimes or discover live events.
+Shopping
+Aditya Birla Lifestyle Brands Limited:
+Muse can help you find workwear, occasionwear and everyday clothing across its brands like Van Heusen, Louis Philippe, Allen Solly and Peter England.
+Woohoo by Pine Labs
+: Not sure what to gift? Find gift cards across a wide range of brands, with offers, making gifting fun and personal.
+Services
+Urban Company:
+Muse can help you find a trained professional for beauty services, cleaning or repairs and choose a time that works for you.
+Uber Parcel
+: With your Muse, you can arrange for a package to be picked up and delivered using Uber’s on-demand package delivery service.
+Health and Wellness
+cult.fit:
+Muse can help you explore membership options, with fitness class bookings to follow.
+Ultrahuman:
+With Muse, you can now shop for Ultrahuman’s health wearables and accessories. Existing customers can also connect to their Ultrahuman Vision dashboard through Muse.
+Practo
+: Search across the healthcare platform to find and book a doctor’s appointment at your convenience.
+Orange Health Labs
+: At-home lab testing and diagnostics made easy with Muse where you can find and book a lab test.
+Coming soon
+Shop by Razorpay:
+With your Muse, you will be able to discover and shop products from various participating brands, without having to search each store separately.
+We’re working to bring more brands into the Muse experience so they can do even more for you.
+What Our Partners Have to Say
+“We are always open to explore new ways for our customers to engage with our businesses (Zomato, Blinkit, District). We look forward to seeing how customers in India use the Muse interface.”
+–
+Sahibjeet Singh Sawhney, Marketing Head, Zomato
+“Swiggy was among the first in the world to open up its commerce stack through MCP, and Instamart became the first quick commerce platform to do so. Building on that, we’re excited to be a launch partner for Muse. Our goal has always been to make everyday life simpler, and agentic commerce takes that further. A user can tell Muse what they need, whether it’s ingredients for tonight’s dinner, a well-rated biryani or a table on Dineout for Saturday, and Muse can search, compare, build the cart and track the order in one conversation. With Meta’s reach, we can bring this to millions of Indians, and we’ll keep doubling down on it with privacy and security at the core.”
+–
+Madhusudhan Rao, Chief Technology Officer, Swiggy
+“AI agents are fast becoming an integral part of how people discover, decide and plan their everyday lives, and we’re super excited to be part of this evolution. Our collaboration with Meta to bring BookMyShow to Muse takes entertainment discovery a step further, turning a simple ‘what to do this weekend?’ into an opportunity to discover and book everything, from the latest blockbuster to an unmissable live concert, all through one seamless conversation. For us, this is about being much more than just a platform that enables ticketing transactions; it’s about becoming an integral part of how people discover, experience and engage with various forms of entertainment in their everyday lives. We look forward to building more such immersive integrations as AI-led discovery continues to evolve.”
+–
+Noel Curtis, CTO, BookMyShow
+“AI agents are bringing an interesting enhancement to the conversational consumer journey, one that could open up opportunities to accelerate online travel penetration. MakeMyTrip is happy to integrate with Muse to serve customers who prefer to discover travel this way. With MakeMyTrip on Muse, travellers can plan their trips through a conversational interface, with access to our wide range of products.”
+–
+Sanjay Mohan, Group CTO, MakeMyTrip
+“At Urban Company, we’ve always used technology to make getting things done at home simpler and more reliable. Muse understands what your home needs and brings the right help together, without you having to coordinate any of it. We’re proud to partner with Meta to make running a home truly effortless.”
+–
+Raghav Chandra, Executive Director & CTPO, Urban Company
+“Shopping is moving from searching to simply asking. ‘Shop by Razorpay’ connects Indian brands to Muse, so shoppers can discover products and pay for them in the same chat. With 5,000+ brands soon accessible on Muse through a single integration, we’re opening the gateway to AI-led commerce for businesses of every size in India. We believe this can be a gamechanger for India’s e-commerce landscape, giving even the smallest businesses an opportunity to be discovered and compete in a world where AI is becoming a new starting point for shopping.”
+–
+Khilan Haria, Chief Product Officer, Razorpay
+“At ABLBL, we have always been obsessed with serving our customers better. Our customers already move between stores, apps, websites, screens and conversations. AI agents are fast becoming a part of how they shop. Being ready for agentic shopping is a logical next step.
+We have had a great time working closely with the team at Meta over the years. Integrating with Muse is a natural next step, bringing our brands like Louis Philippe, Van Heusen, Allen Solly, Reebok, Peter England and American Eagle to customers through their personal AI agent.”
+–
+Vishak Kumar, Chief Executive Officer, Aditya Birla Lifestyle Brands
+“From sending forgotten essentials to delivering gifts and collecting purchases, the everyday uses for Uber Parcel in India keep expanding. Bringing Uber Parcel into Meta’s Muse makes it easier for people to act on these needs as they come up in a conversation. It’s another way we’re making local deliveries a convenient part of everyday life.”
+–
+Rishant Ghosh, Director, Consumer Growth, Uber India
+“At cult, we leverage technology and AI to reduce friction for our members. Our integration with Meta’s Muse builds on that work by making it easier for people to start their fitness journey.”
+–
+Santhosh Kumar, Chief Technology Officer, cult.fit
+“Our vision at Practo is to make quality healthcare accessible to everyone, wherever they are. Partnering with Muse is a natural extension of that vision, enabling consumers to move seamlessly from a healthcare need to discovering and booking the right doctor through a simple conversation.”
+–
+Anant Patel, Head of Marketing, Practo
+“For decades, health research has largely been about understanding populations. We believe the next frontier is understanding the individual. With Muse and Ultrahuman, we’re empowering people to become researchers of their own health: to ask questions, explore their physiology and make discoveries grounded in their own biological data. And it’s built with privacy at its core, so users decide what they share and stay in control of their data.”
+–
+Mohit Kumar, CEO & Founder, Ultrahuman
+“We’re proud to be one of the earliest quick-commerce players to adopt Muse. It will help us unlock multiple use cases, starting with smarter product discovery, so our customers can find exactly what they need, faster and more intuitively. This is a meaningful step in our commitment to making everyday shopping simpler and more personalised for every Indian household.”
+–
+Keshav Kumar, Chief Product and Technology Officer, BigBasket
+You’re Always In Control
+You choose which brands to connect to Muse and can disconnect them whenever you want. Muse runs on the Muse Secure VM, a dedicated cloud-based computer that keeps your data and service credentials protected. The agent never sees your passwords or payment information and always asks for your approval before completing a purchase or booking.
+To find out more about the controls you have, read our newsroom post,
+Muse Does the Work, You Stay in Control
+and for more technical detail on how we built safety and control into Muse from the start, see
+How We Built Safety Into Muse
+.
+Getting Started on Muse
+Muse is available in India on iOS and will be coming soon on Android. It’s free for most of what people need, with subscription plans for people who want to do more.
+To use a connector, simply mention the brand in your conversation or check the full list of available connectors in the app settings. New connectors and features will continue to be introduced over time, bringing more everyday experiences into your conversations with Muse.
+Category
+:
+India Newsroom
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-16,Meta-Newsroom,company_rss,,ok,aa7c1ce83a0e10d768a68665aa9f33eb1e5b597ff3aa96be1d31bf72569f7abd,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-16 20:29:02,2026-12-16 20:29:34,corporate_blog,tech,Meta,产品发布
+865a244aa5a17c6e36cfb3f625949d5be0955a7bc7faaa8ab5156a1d28ce7039,Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone,https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/,"Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .","Muse, Meta’s personal AI agent is now available in India.
+From planning your New Year’s to keeping up with the festivities this wedding season, Muse can help with your goals, suggest ideas and get it all done for you.
+What Your Muse Can Do
+Muse works straight away, with no technical experience needed. Unlike other agents, Muse was built to work for billions of people worldwide, so there’s no learning curve.
+With your oversight, it can handle tasks like sending an email or booking travel, and taking on bigger goals: share one, and it will build a personalised plan, coordinate your time and resources, then advance the work itself – opening a browser, filling out forms, even chasing a refund negotiating on your behalf. Muse can build a tracker, an itinerary, a study guide, a dashboard – describe the tool your life is missing and it will make it.
+For tasks that take more time, Muse keeps working after you close the app, coming back when something changes or it needs your approval, like before it sends an email or makes a purchase. It can get better results with less effort: finding you the perfect outfit at a discount, lowering a bill, adjusting a training plan when life shifts.
+Muse remembers what matters to you, so it can proactively make suggestions and act on details you’ve only mentioned once, like suggesting a menu for your dinner party before it sends the invites. We’ve set a high bar for these messages so they’re genuinely helpful and worth the interruption, and you can always tell your Muse to turn them off, dial them down or dial them up.
+Each Muse is unique. You choose a name, an appearance, and a personality for yours, and it gets more efficient the more you use it. Talk to it wherever is most convenient – in the Muse app or on WhatsApp.
+Muse is designed around the way people already communicate, so you can also sign up for and chat with Muse right inside WhatsApp without downloading any additional app. Once you’re set up, your Muse appears alongside your other WhatsApp chats, and Muse can only see what you choose to share with it in that chat.
+It’s your Muse wherever you activate it, with the same memory of how you like things done.
+Connectors and Brand Partners That Make Actions Easy
+Muse works best when connected to your world. That’s why we’re bringing some of the most loved Indian brands onboard as partners so that you can let Muse handle the things you would do in your daily life. At launch, we’ll have nearly
+20 brand partners
+as connectors and website experiences, with Zomato, Blinkit, Swiggy, Instamart, Dineout, BookMyShow, District, MakeMyTrip, ixigo, Paytm Travel, Urban Company, Aditya Birla Lifestyle Brands [which includes Van Heusen, Louis Philippe, Allen Solly, Peter England, American Eagle, Reebok and Simon Carter], Uber Parcel, BigBasket, Practo, cult.fit, Ultrahuman, Orange Health Labs, and Woohoo by Pine Labs, among others, with Shop by Razorpay coming soon.
+In addition to our local connectors in India, people can connect their Muse to apps they already use, including Gmail, Google Calendar and Instagram, so it can help them manage email, coordinate schedules and draw on saved content to get everyday tasks done.
+You decide which Connectors your Muse can use, and how much access each one gets. You can add, or disconnect, a service whenever you want in your settings. You can see the full list of partners in the Muse app settings, and we’ll continue to add more.
+Built to be private, safe and secure
+Meta built Muse from the ground up to be a
+safe, secure, private
+, and widely available personal AI agent.
+Muse runs on Muse Secure VM, a dedicated computer in the cloud that securely stores the data and credentials for the services you connect, while having no visibility into people’s passwords or payment methods, and it cannot see passwords a person types into the browser themselves.
+You’re in control at every step: you decide which apps Muse connects to and what access it gets, you can see everything it’s done and plans to do next, and you can decide what it remembers. Above all, Muse asks for your go-ahead before important actions, like sending an email or making a purchase.
+You also decide whether we can use your interactions with Muse to train and improve AI at Meta, and you can switch this off at any time in Settings.
+To find out more about the controls you have, read our newsroom post,
+Muse Does the Work, You Stay in Control
+and for more technical detail on how we built safety and control into Muse from the start, see
+How We Built Safety Into Muse
+.
+More ways to use Muse
+Spaces:
+With this launch, spaces are also arriving in India, offering an interactive way to make Muse even more personalized. A space is an experience you create within Muse, describing your idea – like a holiday gift organizer, a daily word game, or a planning board for your next DIY project. It adapts to your routine, goals, and interests, and can be as practical or fun as you want. Each space you create becomes part of Muse, so you can keep it wherever you prefer and return to it at any time.
+Available Now
+Meta thinks personal superintelligence will be one of the most transformative technologies of a lifetime. Muse is a first step: an agent that takes on more of the work so people can focus on what matters to them.
+Muse is available in India on iOS and will be coming soon on Android. It’s free for most of what people need, with subscription plans for people who want to do more.
+Category
+:
+India Newsroom
+DOWNLOAD ALL IMAGES",GLOBAL,全球（企业信号）,企业,Meta,企业博客,en,2026-12-16,Meta-Newsroom,company_rss,"AI, agent",ok,4cc6c9141a4b4f93e22c425270c8dc9dc3c807d12313e93491402c517644b7e4,"{""blog"": ""https://about.fb.com/news/"", ""feed"": ""https://about.fb.com/news/feed/""}",2026-12-16 20:29:02,2026-12-16 20:29:35,corporate_blog,tech,Meta,产品发布
 33d702c678ecd55e8eef388bed213ee75bf151b45f79f3825444dde12f361ed9,Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy,https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/,"In the latest chapter of Meta's Scam Se Bacho initiative, we teamed up with Yuvaa and singer and composer Adnan Sami to turn scam awareness into a musical showdown. The post Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy appeared first on Meta Newsroom .","In the latest chapter of
 Meta’s Scam Se Bacho
 initiative, we teamed up with Yuvaa and singer and composer Adnan Sami to turn scam awareness into a
@@ -23907,6 +24326,94 @@ Oct 13, 2026
 AI
 NVIDIA Announces New Investments in France’s Startups
 Oct 12, 2026",GLOBAL,全球（企业信号）,企业,NVIDIA,企业博客,en,2026-10-01,NVIDIA-Blog,company_rss,,ok,7e115f2fd3d01809812d701eff4c35e8735e00b8f0250131058b555db167cb99,"{""blog"": ""https://blogs.nvidia.com/"", ""feed"": ""https://blogs.nvidia.com/feed/""}",2026-10-18 15:53:38,2026-10-18 16:17:00,corporate_blog,tech,NVIDIA,"政策法规, 产品发布, 模型能力, 芯片算力"
+43d20b629f6c199c569bbe7c93ec78f4b25b23e8cf7533a82c15ded7e33deb6f,How Deutsche Telekom turns conversation into connection,https://openai.com/business/customer-stories/deutsche-telekom-iaw,"Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.","December 16, 2026
+How Deutsche Telekom turns conversation into connection
+Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.
+Contact sales
+Connected but not understood
+For decades,
+Deutsche Telekom
+⁠
+(opens in a new window)
+has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.
+“We've had communication where people could hear each other, but they couldn't understand each other. That’s where the new product comes in: real-time translation”
+—Mladen Mitic | Chief Product & Digital Officer, Deutsche Telekom
+The problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate.
+“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”
+The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed.  Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time.
+The service went live in December 2026
+.
+Putting intelligence into the network
+Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.
+“The ability to put it in the network, without installing an app or even having a smartphone, opened up our thinking about what we could do with voice for customers.”
+—Kartik Sheth, Chief AI Officer, Deutsche Telekom
+For Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature.
+Developing a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic.
+This time, things were different. While Deutsche Telekom worked on bringing the experience into its network, OpenAI continued improving the underlying model in parallel. The teams worked closely together, sharing engineering expertise, testing jointly and refining parameters to move the work forward quickly.
+“The evolution has been phenomenal: falling latency, improving translation quality, full-duplex conversations, the ability to talk and listen at the same time,” says Sheth. “That journey has been magical.”
+The human potential became tangible for Sheth during a stay in Prague. He encountered a traveller from Saudi Arabia who spoke neither English nor Czech. The traveller hadn’t received the key to his Airbnb because he couldn’t understand the instructions for uploading his documents. Using the translation prototype, Sheth helped him connect with the Czech-speaking host and complete the conversation.
+“That’s the kind of thing it unlocks,” says Sheth. It was a small interaction, but it showed how embedded translation could remove a very real barrier from everyday life.
+Making AI feel like a natural conversation
+A successful prototype isn’t the same as a dependable telecommunications product. Speech is messy: people have different accents, hesitate, interrupt one another, abandon sentences and use expressions that don’t translate literally.
+All this needs to be solved. “The AI has to understand what’s going on underneath, and do it very fast,” says Jakub Hermanek, Product Manager for the Magenta AI Assistant. “Keeping it natural and seamless is the hardest part.”
+For example, he says, time behaves differently in a phone call. A delay of several seconds is acceptable when you message someone. In a conversation, it feels like silence. Repeated across a call, those pauses interrupt its rhythm and leave people wondering whether something has gone wrong. Julia Blankenheim puts her finger on the challenge to solve for:
+“Real-time translation becomes a good product when it feels like a natural conversation. You want to participate in a human conversation, not feel that you’re interacting with an AI translation service.”
+—Julia Blankenheim, Product Director, Deutsche Telekom
+Starting the translation sooner can reduce that delay, but it also gives the model less context. Deutsche Telekom’s product team therefore has to balance two competing goals: speed and accuracy. “You want high-quality translation, but you also want speed,” explains Product Manager Khaoula Ben Chabaane. “You don’t want something fast enough that it outputs nonsense and loses customers’ trust.”
+Faster testing with Codex
+Testing the complete experience inside a telecommunications network takes time. To learn faster, Ben Chabaane uses Codex to build smaller working prototypes that reproduce the essential elements of a call.
+Using Codex, some prototypes that previously took a day or longer to create can now be built and tested in hours. This allows the team to explore ideas, identify problems and involve customers earlier — before committing changes to the wider product.
+She begins by describing the desired output to Codex in detail: a call running from one laptop to another, the OpenAI model and version she wants to use, how the connection should work and the experience she wants the tester to have.
+Codex generates a working version. Ben Chabaane treats it as the beginning of a product-development loop. She might ask for a simple interface that displays the transcription in real time, or expose the system prompt so colleagues can see how the model has been instructed and experiment with it themselves.
+“We stress-test the model,” she says. “When does it fail, why does it break, and what edge cases might ruin the journey? We need to be aware of those so we can put the right guardrails in place.”
+In one test, she asked the model to book a restaurant. Rather than translating the request for the other caller, it attempted to complete the task itself. That behaviour might be useful for an AI agent, but it was wrong for a product whose defined role was translation.
+Deutsche Telekom shared the finding with OpenAI and worked with the team on ways to keep the model within the intended experience. It is an example of how the partnership extends beyond access to models: product feedback helps the teams identify unexpected behaviours, improve safeguards and refine how the technology operates in real-world situations.
+Faster prototyping has another benefit — it means they can get something into customers’ hands earlier. “We’ll always have blind spots,” Ben Chabaane admits. “That’s why it’s fundamental to include customers and testers early, let them use it in daily life as they would normally make calls, and see what feedback they bring back. That helps us understand failure modes and edge cases we might have missed.”
+Building with Codex, says Ben Chabaane has “broken a barrier in my brain.”
+“We can deploy products and prototypes, put them in front of customers, see their reactions and get a feedback loop in days or weeks.”
+—Mladen Mitic, Chief Product & Digital Officer, Deutsche Telekom
+The ultimate test isn’t whether people are impressed by the AI. It’s whether they stop thinking about it. “I want our future customers, when they try the product, to forget AI is in the call,” says Ben Chabaane. “I want them to have a normal conversation,
+knowing in the back of their minds that they have the additional benefit of speaking any language they’d like.”
+Results at a glance
+Approximately 12 months
+from the first OpenAI demonstration to a working network-integrated translation experience.
+A day or more → hours
+to build and test some translation prototypes using Codex.
+50,000 employees
+using ChatGPT Enterprise, up from 18,000 within weeks.
+Real-time translation integrated into a working telecommunications-network experience
+, without requiring customers to install a separate application.
+Earlier customer testing and faster feedback loops
+, allowing the team to identify failure modes and edge cases sooner.
+Leadership lessons
+Start with the human problem, not the technology.
+AI capabilities will continue to evolve, but a clear customer need provides a consistent direction for product development.
+Bring intelligence into familiar experiences.
+Embedding AI into everyday interactions can make advanced capabilities accessible without requiring customers to learn entirely new behaviours.
+Use AI to accelerate learning, not just development.
+Tools like Codex help teams prototype faster, test assumptions and gather feedback earlier in the product lifecycle.
+Engineer for the complete experience.
+Model performance alone isn't enough. Reliability, latency, context and natural interaction determine whether AI becomes a dependable product.
+Build trust through testing and collaboration.
+Real-world evaluation, clear safeguards and close collaboration between model providers and product teams are essential to bringing AI into trusted services.
+What’s next
+Deutsche Telekom has shown that it can bring AI natively into its network and make it part of a shared conversation. The next opportunity is to use that foundation for more personalised services.
+Mitic sees that intelligence extending across the different ways customers interact with Deutsche Telekom. A conversation might begin in one channel and continue through a call, an app, a television or another device. “We believe we can develop as a personal assistant,” he says. “Knowing the context and being trusted, we can offer services for things customers won’t need to take care of themselves. They can spend time on what matters, and we’ll take care of the rest.”
+That customer-facing ambition is matched by a broader transformation inside Deutsche Telekom. ChatGPT Enterprise use grew from 18,000 to 50,000 employees within weeks, reflecting the grassroots enthusiasm for AI that Sheth is seeing across the company. “There’s so much grassroots movement and positivity. It’s up to us to channel that, build skills and human capital, and provide the right tools so we don’t become bottlenecks.” says Sheth.
+Julia Blankenheim, Product Director, brings it back to the place they started — the customer. “Trust is important in telecommunications, and always has been, because customers trust us with their most private conversations,” she says. “We’re proud that Deutsche Telekom is a trusted brand. I believe that if there’s a company people trust to take them safely into the age of AI, it’s Deutsche Telekom.”
+For Deutsche Telekom, the future of connectivity is not just about bringing people together. It is about helping them be understood.
+Join the new era of work
+More than 1 million businesses around the world are achieving meaningful results with OpenAI.
+Contact sales
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Keep reading
+How Deutsche Telekom is rewiring telecommunications with AI
+Jul 10, 2026
+Ringg’s AI agents resolve up to 65% of customer calls with OpenAI
+Sep 23, 2026
+Three lessons for creating a sustainable AI advantage
+Jul 30, 2025",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2026-12-16,OpenAI-Blog,company_rss,AI,ok,069161ecc8b0ebe22e01c7f4489c1f347d7404b01c87c18d2eb2d61dadb357d5,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-12-16 20:29:01,2026-12-16 20:29:33,corporate_blog,tech,OpenAI,模型能力
 c413b7552e75d99a661c3cc3cb81603f820bfaa2b7a3e66fe071d1630dd45e47,The judgement bubble,https://openai.com/index/the-judgement-bubble,"Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.","December 15, 2026
 Intelligence Age
 The judgement bubble
@@ -91478,7 +91985,7 @@ OpenAI
 Keep reading
 View all
 Teaching students to think and learn through questions",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,"AI, AI-",ok,62137af99c49c36264bac4ce9b418b7431b497e9e9589a08d5b1bb7455caf039,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力, 合作生态"
-73331906da7ed6af3f7356f471bce8b542ac05ccc363ef5eddaeb5a8d16baefd,How OpenAI uses ChatGPT Atlas at work,https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work,Watch a webinar on how OpenAI uses ChatGPT Atlas at work.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),12b5a14bcbcc39869d86c2301434f824c4fca93967b304fd8eb26c87a936623b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:14,corporate_blog,tech,OpenAI,模型能力
+73331906da7ed6af3f7356f471bce8b542ac05ccc363ef5eddaeb5a8d16baefd,How OpenAI uses ChatGPT Atlas at work,https://openai.com/business/learn/how-openai-uses-chatgpt-atlas-at-work,Watch a webinar on how OpenAI uses ChatGPT Atlas at work.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-11-18,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),12b5a14bcbcc39869d86c2301434f824c4fca93967b304fd8eb26c87a936623b,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:03,corporate_blog,tech,OpenAI,模型能力
 5aa25ba60b34471323c6e9ea8cb7c745628175d9570aade963920eb41d4de227,OpenAI named Emerging Leader in Generative AI,https://openai.com/index/gartner-2025-emerging-leader,"OpenAI has been named an Emerging Leader in Gartner’s 2025 Innovation Guide for Generative AI Model Providers. The recognition reflects our enterprise momentum, with over 1 million companies building with ChatGPT.","November 17, 2025
 Company
 OpenAI named Emerging Leader in Generative AI
@@ -99667,10 +100174,10 @@ OpenAI
 Keep reading
 View all
 Introducing the Rosalind Academic Plan",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,ok,484380626f2de8e582cf628e96f62f8160435395c0544554eb6ed22b9dcec9a3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,"产品发布, 模型能力"
-58be587423b944d2a9b2bc76adae6826670eab7bca618f6a498b63717256218f,Coding and design with GPT-5,https://openai.com/index/gpt-5-coding-design,Learn how GPT-5 unlocks new possibilities in coding and design.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ff625bc07479508b68e20f22405d3441370a8d839b76b275c54eaaac3a2339c6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:17,corporate_blog,tech,OpenAI,模型能力
-77c7a8f01c9296137fee7abb08aa98979a61a68a87baed6482289ac30ee0bf36,Creative writing with GPT-5,https://openai.com/index/gpt-5-creative-writing,Learn how GPT-5 assists with creative writing.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),a3e712284d39234b15ddd7154d18ea59a7f85bcb9556688bf3a7f2e9944c3577,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:19,corporate_blog,tech,OpenAI,模型能力
-9ee66b751b8416c685c1be170c78ce1ddbd61c3f0a9bb66c65856e9b5bf03606,Medical research with GPT-5,https://openai.com/index/gpt-5-medical-research,Learn how GPT-5 is used for medical research.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),95d5aa938bdc26d411cb5c72f540c1e284f305fc0f51953864cf35ac0b27f1f3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:22,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-4ed0fef73380a7efe8717225b8a548549f4528f086f40f83e6b3461469efe510,First look at GPT-5,https://openai.com/index/gpt-5-first-look,See how a group of leading developers use GPT-5 for the first time.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),7c6a6038f5866b98d2118c33de22f01f5178395b1a87f49d7f27c32bcb9eca83,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:24,corporate_blog,tech,OpenAI,模型能力
+58be587423b944d2a9b2bc76adae6826670eab7bca618f6a498b63717256218f,Coding and design with GPT-5,https://openai.com/index/gpt-5-coding-design,Learn how GPT-5 unlocks new possibilities in coding and design.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),ff625bc07479508b68e20f22405d3441370a8d839b76b275c54eaaac3a2339c6,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:06,corporate_blog,tech,OpenAI,模型能力
+77c7a8f01c9296137fee7abb08aa98979a61a68a87baed6482289ac30ee0bf36,Creative writing with GPT-5,https://openai.com/index/gpt-5-creative-writing,Learn how GPT-5 assists with creative writing.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),a3e712284d39234b15ddd7154d18ea59a7f85bcb9556688bf3a7f2e9944c3577,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:08,corporate_blog,tech,OpenAI,模型能力
+9ee66b751b8416c685c1be170c78ce1ddbd61c3f0a9bb66c65856e9b5bf03606,Medical research with GPT-5,https://openai.com/index/gpt-5-medical-research,Learn how GPT-5 is used for medical research.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),95d5aa938bdc26d411cb5c72f540c1e284f305fc0f51953864cf35ac0b27f1f3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:11,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
+4ed0fef73380a7efe8717225b8a548549f4528f086f40f83e6b3461469efe510,First look at GPT-5,https://openai.com/index/gpt-5-first-look,See how a group of leading developers use GPT-5 for the first time.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),7c6a6038f5866b98d2118c33de22f01f5178395b1a87f49d7f27c32bcb9eca83,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:13,corporate_blog,tech,OpenAI,模型能力
 7b1a6c28489a9f4c23eadbade8d9afedd3c6d95b89b4e68b0f339ff4da46b4ab,Introducing GPT-5,https://openai.com/index/introducing-gpt-5,"We are introducing GPT‑5, our best AI system yet. GPT‑5 is a significant leap in intelligence over all our previous models, featuring state-of-the-art performance across coding, math, writing, health, visual perception, and more.","August 7, 2025
 Release
 Product
@@ -99834,8 +100341,8 @@ Aaditya Singh, Adam Fry, Adam Perelman, Adam Tart, Adi Ganesh, Ahmed El-Kishky, 
 Keep reading
 View all
 Introducing the Rosalind Academic Plan",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,AI,ok,a914ffa52178c697b51dfa19a40482ea2d345c7a55ca554c46b430e997c61e88,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:24:05,corporate_blog,tech,OpenAI,模型能力
-8ec5884dd3149b7fd66f5d611094ee8c4e5a15110dfb02a538f6914759ca00af,How Amgen uses GPT-5,https://openai.com/index/gpt-5-amgen,Learn how Amgen uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),14d24893393082b24dc78f9a8a4e68f625f3aa4a0e785119ddcd97f8f624d0ea,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:27,corporate_blog,tech,OpenAI,模型能力
-4536831826e1b4ed849b5c9db2ff0f6162f32b1f7f5acff1e32582001789e05f,How Cursor uses GPT-5,https://openai.com/index/gpt-5-cursor,Learn how Cursor uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),296584607d82464b5c153ed20968338e0fd704c4e141620e89ec4c4110bc0736,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:29,corporate_blog,tech,OpenAI,模型能力
+8ec5884dd3149b7fd66f5d611094ee8c4e5a15110dfb02a538f6914759ca00af,How Amgen uses GPT-5,https://openai.com/index/gpt-5-amgen,Learn how Amgen uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),14d24893393082b24dc78f9a8a4e68f625f3aa4a0e785119ddcd97f8f624d0ea,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:16,corporate_blog,tech,OpenAI,模型能力
+4536831826e1b4ed849b5c9db2ff0f6162f32b1f7f5acff1e32582001789e05f,How Cursor uses GPT-5,https://openai.com/index/gpt-5-cursor,Learn how Cursor uses GPT-5.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2025-08-07,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),296584607d82464b5c153ed20968338e0fd704c4e141620e89ec4c4110bc0736,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:18,corporate_blog,tech,OpenAI,模型能力
 5cfd818f5f77de72f7daf9fbeb9e459248b960a22e9f8c75129a85a257a52beb,From hard refusals to safe-completions: toward output-centric safety training,https://openai.com/index/gpt-5-safe-completions,"Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.","August 7, 2025
 Safety
 Release
@@ -111989,8 +112496,8 @@ Lyndon Barrois & Sora
 As of April 26, 2026, the Sora product is no longer available.
 ""It’s allowing you to make content to bypass the traditional ways of having to go through a studio and go through all these things. You can do this now just sitting there, having your vision and your imagination just run wild.""
 Lyndon Barrois, Artist",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,ok,bcb37af21096444ef7fbc7cf5a97cad2f9f989fd98ddb5af1c4b9bca06bf0e58,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,其他
-37b4d783b3065b5e238fb331c3af5eae623c42bf7303a712bbc3fbae8774b753,Vallée Duhamel & Sora,https://openai.com/index/sora-vallee-duhamel,Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3527cc2a0597ce2c9f2f22d98fd3dbf9ed05c4be430025b9a86f2423ba5f4e73,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:32,corporate_blog,tech,OpenAI,其他
-e88556624ba9683edfb3b04349989e2814ca66fd5a72d67430798bf6961cf5f3,Put AI to work for your product team,https://openai.com/index/put-ai-to-work-for-your-product-team,Put AI to work for your product team,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),9bd37abef4a51d7787507dc5f5799958df07d4adea79893e8a3eafb0bee75453,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:34,corporate_blog,tech,OpenAI,产品发布
+37b4d783b3065b5e238fb331c3af5eae623c42bf7303a712bbc3fbae8774b753,Vallée Duhamel & Sora,https://openai.com/index/sora-vallee-duhamel,Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),3527cc2a0597ce2c9f2f22d98fd3dbf9ed05c4be430025b9a86f2423ba5f4e73,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:21,corporate_blog,tech,OpenAI,其他
+e88556624ba9683edfb3b04349989e2814ca66fd5a72d67430798bf6961cf5f3,Put AI to work for your product team,https://openai.com/index/put-ai-to-work-for-your-product-team,Put AI to work for your product team,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-12-09,OpenAI-Blog,company_rss,AI,failed:正文过短(疑似反爬或空页),9bd37abef4a51d7787507dc5f5799958df07d4adea79893e8a3eafb0bee75453,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:23,corporate_blog,tech,OpenAI,产品发布
 ba311d26efdbde13681ebf1f099cfe1cc610473ba14fdb2a1b8a6066486048c3,Sora System Card,https://openai.com/index/sora-system-card,"Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is designed to give people expanded tools for storytelling and creative expression.","December 9, 2024
 Publication
 Safety
@@ -116060,8 +116567,8 @@ Practitioners across disciplines meet regularly to share work on digital trust, 
 This mindset has translated to even more opportunities for students. “After seeing the impact of AI, we have introduced degrees at both the undergraduate and graduate level. We’ll soon start graduating students that will have the AI aptitude to make an immediate impact in whatever work they pursue,” says Gonick.
 Bring ChatGPT Edu to your campus
 Talk with our team",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,ok,95d55d3ea3de4e5ee179f3d96d29287ed930210343dd904f003d643114f61f26,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,"模型能力, 科学研究"
-d7dcfd363d0702ea2e08e7012c5f0456d5fb9b3c04487ca674d8f12ac1abfa90,Fine-tuning GPT-4o webinar,https://openai.com/business/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 04:25:37,corporate_blog,tech,OpenAI,模型能力
-45108b5d56985b94a29807b0bb4c00374860e3306d153f9c2a04d79adfd4c463,Fine-tuning GPT-4o webinar,https://openai.com/business/learn/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-16 04:25:42,corporate_blog,tech,OpenAI,模型能力
+d7dcfd363d0702ea2e08e7012c5f0456d5fb9b3c04487ca674d8f12ac1abfa90,Fine-tuning GPT-4o webinar,https://openai.com/business/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:02,2026-12-16 20:29:26,corporate_blog,tech,OpenAI,模型能力
+45108b5d56985b94a29807b0bb4c00374860e3306d153f9c2a04d79adfd4c463,Fine-tuning GPT-4o webinar,https://openai.com/business/learn/fine-tuning-gpt-4o-webinar,Fine-Tuning GPT-4o Webinar,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2024-08-26,OpenAI-Blog,company_rss,,failed:正文过短(疑似反爬或空页),cb06d90aee7d1cad08ed962cae34f9db1c9b6ea26df1d185ac255ec3006ebce3,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-11-13 13:58:48,2026-12-16 20:29:31,corporate_blog,tech,OpenAI,模型能力
 2c660ca72b3857ed254d310bbf19778cf20355029fd0c82bb98d2f8099904748,OpenAI partners with Condé Nast,https://openai.com/index/conde-nast,Condé Nast,"August 20, 2024
 Company
 OpenAI partners with Condé Nast
@@ -127857,4 +128364,4 @@ Creating websites in minutes with AI Website Builder
 May 29, 2025
 Delivering LLM-powered health solutions
 Jan 4, 2024",GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-03,OpenAI-Blog,company_rss,,ok,92051a82a7c898dbbd4a8d6c4c088e3540a936f49411ae3b2ea4c95951f2dc40,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-10-18 16:19:35,corporate_blog,tech,OpenAI,模型能力
-15c5de2221f2be6bfe21da14d42b35f4b0849919d2222f0e6b1bcc947753b467,Creating next-gen characters,https://openai.com/index/inworld-ai-DO-NOT-PUBLISH,Using GPT-3 to create the next generation of AI-powered characters.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-01,OpenAI-Blog,company_rss,"AI, AI-",failed:HTTP404,6cb36a3fb17bed700cfff2638a2abd18be7fe4f4f3e067ef6a4db43ae1185f49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-12-16 04:25:39,corporate_blog,tech,OpenAI,模型能力
+15c5de2221f2be6bfe21da14d42b35f4b0849919d2222f0e6b1bcc947753b467,Creating next-gen characters,https://openai.com/index/inworld-ai-DO-NOT-PUBLISH,Using GPT-3 to create the next generation of AI-powered characters.,,GLOBAL,全球（企业信号）,企业,OpenAI,企业博客,en,2023-01-01,OpenAI-Blog,company_rss,"AI, AI-",failed:HTTP404,6cb36a3fb17bed700cfff2638a2abd18be7fe4f4f3e067ef6a4db43ae1185f49,"{""blog"": ""https://openai.com/news/"", ""feed"": ""https://openai.com/news/rss.xml""}",2026-10-18 15:52:03,2026-12-16 20:29:28,corporate_blog,tech,OpenAI,模型能力
